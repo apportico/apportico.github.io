@@ -11,6 +11,7 @@ class Check(HTMLParser):
   a=dict(attrs)
   if 'id' in a:self.ids.append(a['id'])
   if tag=='h1':self.h1+=1
+  if tag=='img':assert 'alt' in a, a
   for name in ('href','src'):
    if name in a:self.links.append(a[name])
 for path in sitemap_paths():
@@ -26,9 +27,17 @@ for path in sitemap_paths():
   assert dest.exists(),(file,link)
   if u.fragment and dest.suffix=='.html':
    q=Check();q.feed(dest.read_text());assert u.fragment in q.ids,(dest,u.fragment)
+assert len({app['slug'] for app in apps}) == len(apps), 'Duplicate catalog slug'
 for a in apps:
  assert a['store'].startswith('https://apps.apple.com/')
  assert (root/'apps'/a['slug']/'index.html').exists()
+ seen = {a['screenshot']}
+ for entry in a.get('gallery', []):
+  src = entry['src']
+  assert src.startswith('/apps/assets/') and src not in seen and entry['alt'].strip(), (a['slug'], entry)
+  asset = (root / src.lstrip('/')).resolve()
+  assert asset.is_relative_to(root / 'apps/assets') and asset.is_file(), asset
+  seen.add(src)
 sitemap=ElementTree.parse(root/'sitemap.xml')
 locations=[node.text for node in sitemap.findall('{*}url/{*}loc')]
 expected=[SITE+path for path in sitemap_paths()]
