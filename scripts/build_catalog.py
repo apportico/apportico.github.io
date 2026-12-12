@@ -97,6 +97,8 @@ def detail(app, index):
     headline = "<br>".join(map(escape, app["headline"].split("<br>")))
     use_cases = "".join(f"<li>{escape(use)}</li>" for use in app["use_cases"])
     device = escape(app["screenshot_device"])
+    screenshot_layout = " detail-visual-tv" if app["screenshot_device"] == "Apple TV" else ""
+    gallery = screenshot_gallery(app)
     return f"""<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -121,18 +123,37 @@ def detail(app, index):
       <span class="publisher">Published by {escape(app["publisher"])}</span>
       <p class="detail-availability">Check the App Store for pricing, device requirements and availability in your country.</p>{support_links(app)}
     </div>
-    <div class="detail-visual">
+    <div class="detail-visual{screenshot_layout}">
       <span class="visual-label">{device} screenshot</span>
       <a class="screenshot-link" href="{app["screenshot"]}" aria-label="View full-size {name} screenshot">
         <img class="detail-screen" src="{app["screenshot"]}" alt="{name} on {device}" width="600">
       </a><span class="screenshot-caption">Tap to view full size</span>
     </div>
-  </section>
+  </section>{gallery}
   <section class="more-apps" aria-labelledby="more-heading"><div class="section-top">
     <h2 id="more-heading">Explore more apps</h2><a href="/#apps" class="details-link">All apps →</a>
   </div><div class="related-grid">{related_links(app)}</div></section>
 </main>{FOOTER}</body></html>
 """
+
+
+def screenshot_gallery(app):
+    images = app.get("gallery", [])
+    if not images:
+        return ""
+    items = []
+    for image in images:
+        src = escape(image["src"])
+        alt = escape(image["alt"])
+        items.append(
+            f'<li><a href="{src}"><img src="{src}" alt="{alt}" loading="lazy" decoding="async"></a></li>'
+        )
+    layout = " screenshot-gallery-tv" if app["screenshot_device"] == "Apple TV" else ""
+    return (
+        '\n  <section class="detail-gallery" aria-labelledby="screenshots-heading">'
+        '<h2 id="screenshots-heading">Screenshots</h2>'
+        f'<ul class="screenshot-gallery{layout}">{"".join(items)}</ul></section>'
+    )
 
 
 def write_discovery_files():

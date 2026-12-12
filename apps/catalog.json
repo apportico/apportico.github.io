@@ -19,6 +19,16 @@
     "devices": [
       "iPhone",
       "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6831935705-screen-2.jpg",
+        "alt": "Whenlet on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6831935705-screen-3.jpg",
+        "alt": "Whenlet on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -41,6 +51,16 @@
     "devices": [
       "iPhone",
       "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6831661912-screen-2.jpg",
+        "alt": "Dimensions Planner on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6831661912-screen-3.jpg",
+        "alt": "Dimensions Planner on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -64,6 +84,12 @@
       "iPhone",
       "iPad",
       "Apple TV"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6831902087-screen-2.jpg",
+        "alt": "Spin Sprout on iPhone, screenshot 2"
+      }
     ]
   },
   {
@@ -86,6 +112,16 @@
     "devices": [
       "iPhone",
       "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6832012323-screen-2.jpg",
+        "alt": "Daycue on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6832012323-screen-3.jpg",
+        "alt": "Daycue on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -109,6 +145,16 @@
       "iPhone",
       "iPad",
       "Apple Watch"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6832109392-screen-2.jpg",
+        "alt": "Note Porch on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6832109392-screen-3.jpg",
+        "alt": "Note Porch on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -131,6 +177,16 @@
     "devices": [
       "iPhone",
       "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6832112459-screen-2.jpg",
+        "alt": "Pivotile on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6832112459-screen-3.jpg",
+        "alt": "Pivotile on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -153,6 +209,16 @@
     "devices": [
       "iPhone",
       "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6832247736-screen-2.jpg",
+        "alt": "Tumblepatch on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6832247736-screen-3.jpg",
+        "alt": "Tumblepatch on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -176,6 +242,16 @@
       "iPhone",
       "iPad",
       "Mac"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6833964231-screen-2.jpg",
+        "alt": "Whisper Live on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6833964231-screen-3.jpg",
+        "alt": "Whisper Live on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -199,6 +275,16 @@
       "iPhone",
       "iPad",
       "Apple Watch"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6832005164-screen-2.jpg",
+        "alt": "WalkLedger on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6832005164-screen-3.jpg",
+        "alt": "WalkLedger on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -223,6 +309,16 @@
       "iPhone",
       "iPad",
       "Apple Watch"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6832641002-screen-2.jpg",
+        "alt": "Motoring Shelf on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6832641002-screen-3.jpg",
+        "alt": "Motoring Shelf on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -246,6 +342,16 @@
     "screenshot_device": "iPhone",
     "devices": [
       "iPhone"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6834916645-screen-2.jpg",
+        "alt": "Night Signal on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6834916645-screen-3.jpg",
+        "alt": "Night Signal on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -269,6 +375,16 @@
     "screenshot_device": "iPhone",
     "devices": [
       "iPhone"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6835032536-screen-2.jpg",
+        "alt": "Shadow Cast on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6835032536-screen-3.jpg",
+        "alt": "Shadow Cast on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -316,6 +432,16 @@
     "devices": [
       "iPhone",
       "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6835101315-screen-2.jpg",
+        "alt": "Snowball Yard on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6835101315-screen-3.jpg",
+        "alt": "Snowball Yard on iPhone, screenshot 3"
+      }
     ]
   },
   {
@@ -338,6 +464,16 @@
     "screenshot_device": "Apple TV",
     "devices": [
       "Apple TV"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6834780119-screen-2.jpg",
+        "alt": "A second puzzle with linked lifts"
+      },
+      {
+        "src": "/apps/assets/6834780119-screen-3.jpg",
+        "alt": "A later Counterlift route puzzle"
+      }
     ]
   },
   {
@@ -345,7 +481,7 @@
     "name": "The Quiet Wild",
     "category": "GAMES",
     "icon": "/apps/assets/6836061138.jpg",
-    "screenshot": "/apps/assets/6836061138-screen.jpg",
+    "screenshot": "/apps/assets/6836061138-screen-2.jpg",
     "seo_title": "Wildlife jigsaw puzzles",
     "headline": "Piece together illustrated wildlife.",
     "description": "Place and rotate illustrated pieces with the Siri Remote. Complete each animal jigsaw and open its field notes to learn about the wildlife.",
@@ -360,6 +496,16 @@
     "screenshot_device": "Apple TV",
     "devices": [
       "Apple TV"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6836061138-screen.jpg",
+        "alt": "The Quiet Wild opening screen on Apple TV"
+      },
+      {
+        "src": "/apps/assets/6836061138-screen-3.jpg",
+        "alt": "Expedition overview and wildlife puzzle list"
+      }
     ]
   },
   {
@@ -404,6 +550,12 @@
     "screenshot_device": "Apple TV",
     "devices": [
       "Apple TV"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6835648838-screen-2.jpg",
+        "alt": "Candle Gremlins: Haunted Manor on Apple TV, screenshot 2"
+      }
     ]
   },
   {
@@ -449,6 +601,38 @@
     "devices": [
       "iPhone",
       "iPad"
+    ]
+  },
+  {
+    "slug": "drawbright",
+    "name": "Drawbright",
+    "category": "EDUCATION · KIDS",
+    "icon": "/apps/assets/6835473298.jpg",
+    "headline": "One line at a time.<br>Make it yours.",
+    "description": "Follow Brighty the pencil, trace each step, then color in your own drawing. Explore 81 lessons in eight worlds, from dinosaurs to space.",
+    "store": "https://apps.apple.com/us/app/drawbright-learn-to-draw/id6835473298",
+    "publisher": "Eduard Simonyan",
+    "screenshot": "/apps/assets/6835473298-screen.jpg",
+    "label": "Step-by-step drawing",
+    "seo_title": "Step-by-step drawing lessons",
+    "use_cases": [
+      "Trace each line of a drawing lesson, then color it in on the canvas.",
+      "Practice writing numbers and letters with guided tracing."
+    ],
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "screenshot_device": "iPhone",
+    "gallery": [
+      {
+        "src": "/apps/assets/6835473298-screen-2.jpg",
+        "alt": "Drawbright on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6835473298-screen-3.jpg",
+        "alt": "Drawbright on iPhone, screenshot 3"
+      }
     ]
   }
 ]

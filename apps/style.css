@@ -34,3 +34,13 @@
 .detail-identity h1 span{display:block;color:#b6bdc5;font-size:.45em;font-weight:550;letter-spacing:0;margin-top:7px}
 .detail-use-cases{color:#d0d2d7;line-height:1.55;margin:0 0 23px;padding-left:20px}
 .detail-use-cases li+li{margin-top:6px}
+
+.detail-visual-tv .screenshot-link{width:100%}
+.detail-visual-tv .detail-screen{border-width:3px;border-radius:12px}
+.detail-gallery{border-top:1px solid var(--line);padding:32px 0 44px}
+.detail-gallery h2{margin:0 0 20px}
+.screenshot-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:16px;list-style:none;margin:0;padding:0}
+.screenshot-gallery-tv{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.screenshot-gallery li{display:grid;place-items:center;min-width:0;padding:12px;background:#191a1f;border:1px solid #303138;border-radius:16px}
+.screenshot-gallery a{display:block;max-width:100%;border-radius:10px}
+.screenshot-gallery img{display:block;max-width:100%;max-height:440px;width:auto;height:auto;border-radius:10px}
