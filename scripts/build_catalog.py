@@ -9,6 +9,9 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://apportico.com"
 APPS = json.loads((ROOT / "apps/catalog.json").read_text())
+STANDALONE_APP_PAGES = {
+    "/apps/basketball-streaks/": "https://apps.apple.com/app/id6838932033",
+}
 ARROW = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>'
 HEADER = '''<header class="wrap"><a class="brand" href="/" aria-label="Apportico home"><img class="official-logo" src="/apps/assets/apportico-logo.png" alt="" width="56" height="56">apportico</a><nav aria-label="Main navigation"><a href="/#about">The studio</a><a href="/#apps" class="nav-pill">All apps <span aria-hidden="true">→</span></a></nav></header>'''
 FOOTER = '''<footer class="wrap"><a href="/" class="brand"><img class="official-logo" src="/apps/assets/apportico-logo.png" alt="" width="44" height="44">apportico</a><span>Small apps. More possibility.</span><a href="/#apps">Back to the collection ↑</a></footer>'''
@@ -16,6 +19,10 @@ FOOTER = '''<footer class="wrap"><a href="/" class="brand"><img class="official-
 
 def route(app):
     return f'/apps/{app["slug"]}/'
+
+
+def sitemap_paths():
+    return ["/", *(route(app) for app in APPS), *STANDALONE_APP_PAGES]
 
 
 def support_links(app):
@@ -130,7 +137,7 @@ def detail(app, index):
 
 def write_discovery_files():
     sitemap = ElementTree.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
-    for path in ["/", *(route(app) for app in APPS)]:
+    for path in sitemap_paths():
         url = ElementTree.SubElement(sitemap, "url")
         ElementTree.SubElement(url, "loc").text = SITE + path
     ElementTree.indent(sitemap)
