@@ -1,11 +1,10 @@
 """Check generated HTML, links, assets and preservation of existing support routes."""
-from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 from xml.etree import ElementTree
 import json
-root=Path(__file__).resolve().parent.parent
-apps=json.loads((root/'apps/catalog.json').read_text())
+
+from build_catalog import APPS as apps, ROOT as root, SITE, STANDALONE_APP_PAGES, sitemap_paths
 class Check(HTMLParser):
  def __init__(self): super().__init__(); self.links=[];self.ids=[];self.h1=0
  def handle_starttag(self,tag,attrs):
@@ -14,7 +13,8 @@ class Check(HTMLParser):
   if tag=='h1':self.h1+=1
   for name in ('href','src'):
    if name in a:self.links.append(a[name])
-for file in [root/'index.html']+[root/'apps'/a['slug']/'index.html' for a in apps]:
+for path in sitemap_paths():
+ file=root/path.lstrip('/')/'index.html'
  p=Check();p.feed(file.read_text());assert p.h1==1,(file,p.h1);assert len(p.ids)==len(set(p.ids)),file
  assert '{{' not in file.read_text() and '{arrow}' not in file.read_text()
  for link in p.links:
@@ -31,7 +31,7 @@ for a in apps:
  assert (root/'apps'/a['slug']/'index.html').exists()
 sitemap=ElementTree.parse(root/'sitemap.xml')
 locations=[node.text for node in sitemap.findall('{*}url/{*}loc')]
-expected=['https://apportico.com/']+[f'https://apportico.com/apps/{a["slug"]}/' for a in apps]
+expected=[SITE+path for path in sitemap_paths()]
 assert locations==expected and len(locations)==len(set(locations))
 assert 'Sitemap: https://apportico.com/sitemap.xml' in (root/'robots.txt').read_text()
 for a, canonical in zip(apps, expected[1:]):
@@ -43,6 +43,13 @@ for a, canonical in zip(apps, expected[1:]):
  assert a['screenshot_device'] in a['devices'] and len(a['use_cases'])==2
  support=a.get('support')
  assert not support or support.startswith('https://') or (support.startswith('/') and not support.startswith('//'))
+for path, store in STANDALONE_APP_PAGES.items():
+ page=(root/path.lstrip('/')/'index.html').read_text()
+ canonical=SITE+path
+ assert f'rel="canonical" href="{canonical}"' in page
+ assert f'href="{store}"' in page
+ schema=json.loads(page.split('<script type="application/ld+json">',1)[1].split('</script>',1)[0])
+ assert schema['url']==canonical
 assert (root/'CNAME').read_text().strip()=='apportico.com'
 assert 'window.location.replace' in (root/'apps/index.html').read_text()
-print(f'PASS: {len(apps)} app routes, local links and assets, canonical URLs, sitemap, structured data, CNAME and legacy redirect')
+print(f'PASS: {len(expected)-1} app routes, local links and assets, canonical URLs, sitemap, structured data, CNAME and legacy redirect')

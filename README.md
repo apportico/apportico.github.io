@@ -22,4 +22,6 @@ The homepage has compact cards with separate detail and App Store links. Each ve
 
 To add or update an app, edit `apps/catalog.json` using verified public listing information and add its official assets in `apps/assets/`. The shared home layout is `apps/home-template.html` and the detail layout is in `scripts/build_catalog.py`.
 
+For a hand-authored app page, register its canonical path and App Store link in `STANDALONE_APP_PAGES` in `scripts/build_catalog.py`. The sitemap generator and catalog checker both use that list.
+
 Run `python scripts/build_catalog.py` then `python scripts/check_catalog.py`. Commit the catalog, generated `index.html`, and generated app detail pages together. Serving is still buildless: no runtime JavaScript or framework needed. Test desktop and narrow phone widths before publication.
