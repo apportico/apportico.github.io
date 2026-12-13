@@ -61,7 +61,9 @@
         "src": "/apps/assets/6831661912-screen-3.jpg",
         "alt": "Dimensions Planner on iPhone, screenshot 3"
       }
-    ]
+    ],
+    "support": "https://syymza.github.io/dimensions-planner-support/",
+    "privacy": "https://syymza.github.io/dimensions-planner-support/privacy.html"
   },
   {
     "slug": "spin-sprout",
@@ -155,7 +157,9 @@
         "src": "/apps/assets/6832109392-screen-3.jpg",
         "alt": "Note Porch on iPhone, screenshot 3"
       }
-    ]
+    ],
+    "support": "https://syymza.github.io/note-porch/support.html",
+    "privacy": "https://syymza.github.io/note-porch/privacy.html"
   },
   {
     "slug": "pivotile",
@@ -319,7 +323,8 @@
         "src": "/apps/assets/6832641002-screen-3.jpg",
         "alt": "Motoring Shelf on iPhone, screenshot 3"
       }
-    ]
+    ],
+    "support": "https://syymza.github.io/motoring-shelf/"
   },
   {
     "slug": "night-signal",
@@ -409,7 +414,8 @@
       "iPhone",
       "iPad",
       "Apple Watch"
-    ]
+    ],
+    "privacy": "https://apportico.com/done-and-dated/privacy.html"
   },
   {
     "slug": "snowball-yard",
@@ -442,7 +448,8 @@
         "src": "/apps/assets/6835101315-screen-3.jpg",
         "alt": "Snowball Yard on iPhone, screenshot 3"
       }
-    ]
+    ],
+    "privacy": "/snowball-yard/en/privacy.html"
   },
   {
     "slug": "counterlift",
@@ -506,7 +513,8 @@
         "src": "/apps/assets/6836061138-screen-3.jpg",
         "alt": "Expedition overview and wildlife puzzle list"
       }
-    ]
+    ],
+    "privacy": "/quiet-wild/en/privacy.html"
   },
   {
     "slug": "the-great-cheese-heist",
