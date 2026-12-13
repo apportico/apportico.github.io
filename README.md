@@ -22,6 +22,8 @@ The homepage has compact cards with separate detail and App Store links. Each ve
 
 To add or update an app, edit `apps/catalog.json` using verified public listing information and add its official assets in `apps/assets/`. The shared home layout is `apps/home-template.html` and the detail layout is in `scripts/build_catalog.py`.
 
+Storefront choices on verified portfolio pages come from `apps/storefronts.json`. Refresh the checked date, territory names and excluded countries when an updated portfolio audit verifies public listings. The direct links open Apple’s regional product pages. Customers still download through their Apple Account region.
+
 For a hand-authored app page, register its canonical path and App Store link in `STANDALONE_APP_PAGES` in `scripts/build_catalog.py`. The sitemap generator and catalog checker both use that list.
 
 Run `python scripts/build_catalog.py` then `python scripts/check_catalog.py`. Commit the catalog, generated `index.html`, and generated app detail pages together. Serving is still buildless: no runtime JavaScript or framework needed. Test desktop and narrow phone widths before publication.

@@ -3,8 +3,9 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 from xml.etree import ElementTree
 import json
+import re
 
-from build_catalog import APPS as apps, ROOT as root, SITE, STANDALONE_APP_PAGES, route, sitemap_paths
+from build_catalog import APPS as apps, ROOT as root, SITE, STANDALONE_APP_PAGES, STOREFRONTS, route, sitemap_paths
 class Check(HTMLParser):
  def __init__(self): super().__init__(); self.links=[];self.ids=[];self.h1=0
  def handle_starttag(self,tag,attrs):
@@ -28,9 +29,22 @@ for path in sitemap_paths():
   if u.fragment and dest.suffix=='.html':
    q=Check();q.feed(dest.read_text());assert u.fragment in q.ids,(dest,u.fragment)
 assert len({app['slug'] for app in apps}) == len(apps), 'Duplicate catalog slug'
+territories = STOREFRONTS['territories']
+for code, name in territories.items():
+ assert re.fullmatch(r'[a-z]{2}', code) and name.strip(), (code, name)
+picker_apps = set()
 for a in apps:
  assert a['store'].startswith('https://apps.apple.com/')
- assert (root/'apps'/a['slug']/'index.html').exists()
+ detail = root/'apps'/a['slug']/'index.html'
+ assert detail.exists()
+ app_id = a['store'].rsplit('/id', 1)[-1]
+ if app_id in STOREFRONTS['apps']:
+  picker_apps.add(app_id)
+  excluded = STOREFRONTS['apps'][app_id]
+  assert len(excluded) == len(set(excluded)) and set(excluded) < set(territories), app_id
+  assert a['store'] == f'https://apps.apple.com/app/id{app_id}', app_id
+  page = detail.read_text()
+  assert f'data-storefront-app="{app_id}"' in page and '/apps/storefront-picker.js' in page, detail
  seen = {a['screenshot']}
  for entry in a.get('gallery', []):
   src = entry['src']
@@ -38,6 +52,7 @@ for a in apps:
   asset = (root / src.lstrip('/')).resolve()
   assert asset.is_relative_to(root / 'apps/assets') and asset.is_file(), asset
   seen.add(src)
+assert picker_apps == STOREFRONTS['apps'].keys(), 'Storefront choices must belong to a public catalog app'
 sitemap=ElementTree.parse(root/'sitemap.xml')
 locations=[node.text for node in sitemap.findall('{*}url/{*}loc')]
 expected=[SITE+path for path in sitemap_paths()]
