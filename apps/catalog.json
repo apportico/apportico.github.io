@@ -634,5 +634,292 @@
         "alt": "Drawbright on iPhone, screenshot 3"
       }
     ]
+  },
+  {
+    "slug": "basketball-streaks",
+    "name": "Basketball Streaks",
+    "category": "GAMES",
+    "icon": "/apps/assets/6838932033.jpg",
+    "screenshot": "/apps/assets/6838932033-screen.jpg",
+    "label": "Swipe basketball",
+    "description": "Aim with one thumb, swipe to shoot, and build a streak of consecutive baskets across six courts.",
+    "store": "https://apps.apple.com/app/id6838932033",
+    "publisher": "Daniele Zanni",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ]
+  },
+  {
+    "slug": "flag-detective",
+    "category": "GAMES",
+    "label": "Flags, capitals and outlines",
+    "seo_title": "World geography quiz",
+    "headline": "See a flag. Find the country.",
+    "description": "Guess countries from their flags, outlines, or capitals and fill in a world atlas as you master each clue type.",
+    "use_cases": [
+      "Play the five daily rounds.",
+      "Study cards for 195 countries and practice recognizing their outlines."
+    ],
+    "support": "/flag-detective/",
+    "privacy": "/flag-detective/privacy.html",
+    "name": "Flag Detective",
+    "icon": "/apps/assets/6839762060.jpg",
+    "screenshot": "/apps/assets/6839762060-screen.jpg",
+    "store": "https://apps.apple.com/us/app/flag-detective/id6839762060",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6839762060-screen-2.jpg",
+        "alt": "Answer a country clue based on its flag"
+      },
+      {
+        "src": "/apps/assets/6839762060-screen-3.jpg",
+        "alt": "Identify the country from its outline"
+      }
+    ]
+  },
+  {
+    "slug": "rain-garden",
+    "category": "GAMES",
+    "label": "Rainwater routing",
+    "seo_title": "Water-routing puzzle",
+    "headline": "Get each drop to the right plant.",
+    "description": "Rotate gutters and splitters on a city rooftop so every plant gets the right amount of rainwater.",
+    "use_cases": [
+      "Turn a gutter to send rain to a different planter.",
+      "Use the splitter’s next-outlet marker to work out where the next drop should go."
+    ],
+    "support": "/rain-garden/support.html",
+    "privacy": "/rain-garden/privacy.html",
+    "name": "Rooftop Rain Garden",
+    "icon": "/apps/assets/6834855770.jpg",
+    "screenshot": "/apps/assets/6834855770-screen.jpg",
+    "store": "https://apps.apple.com/us/app/rooftop-rain-garden/id6834855770",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6834855770-screen-2.jpg",
+        "alt": "Route rainwater to two pots on a rooftop"
+      },
+      {
+        "src": "/apps/assets/6834855770-screen-3.jpg",
+        "alt": "Solve a larger rooftop garden puzzle"
+      }
+    ]
+  },
+  {
+    "slug": "ink-and-block",
+    "category": "GAMES",
+    "label": "Block printing puzzles",
+    "seo_title": "Block-printing puzzle",
+    "headline": "Make a picture one block at a time.",
+    "description": "Rotate carved blocks and stamp overlapping inks onto paper to recreate each picture.",
+    "use_cases": [
+      "Try a different stamp angle with Undo.",
+      "Revisit finished prints in your album."
+    ],
+    "support": "/ink-and-block/en/support.html",
+    "privacy": "/ink-and-block/en/privacy.html",
+    "name": "Ink & Block",
+    "icon": "/apps/assets/6835069167.jpg",
+    "screenshot": "/apps/assets/6835069167-screen.jpg",
+    "store": "https://apps.apple.com/us/app/ink-block/id6835069167",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6835069167-screen-2.jpg",
+        "alt": "Assemble a fox print from colored blocks"
+      },
+      {
+        "src": "/apps/assets/6835069167-screen-3.jpg",
+        "alt": "Browse prints in the collection"
+      }
+    ]
+  },
+  {
+    "slug": "every-cat",
+    "category": "GAMES",
+    "label": "Color by number",
+    "seo_title": "Cat coloring by number",
+    "headline": "Bring a cat picture to life.",
+    "description": "Choose a numbered color and fill the matching shapes to reveal illustrations of cats and their surroundings.",
+    "use_cases": [
+      "Resume an unfinished picture after a break.",
+      "Share a finished picture or a replay of the coloring process."
+    ],
+    "support": "/every-cat/",
+    "privacy": "/every-cat/privacy.html",
+    "name": "Every Cat: Color by Number",
+    "icon": "/apps/assets/6839476346.jpg",
+    "screenshot": "/apps/assets/6839476346-screen.jpg",
+    "store": "https://apps.apple.com/us/app/every-cat-color-by-number/id6839476346",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6839476346-screen-2.jpg",
+        "alt": "Every Cat coloring activity on iPhone"
+      },
+      {
+        "src": "/apps/assets/6839476346-screen-3.jpg",
+        "alt": "Rainy Window picture from Every Cat"
+      }
+    ]
+  },
+  {
+    "slug": "field-atlas",
+    "category": "TRAVEL",
+    "label": "Map and record your trips",
+    "seo_title": "Travel journal and visited-country map",
+    "headline": "See everywhere you’ve been.",
+    "description": "Mark countries, cities, and UNESCO World Heritage sites on a personal map. Add photos and notes to remember each stop.",
+    "use_cases": [
+      "Record a visit even when you only remember the month or year.",
+      "Open your virtual passport for stamps from visited countries."
+    ],
+    "support": "/field-atlas/support.html",
+    "privacy": "/field-atlas/privacy.html",
+    "name": "Field Atlas: Travel Journal",
+    "icon": "/apps/assets/6835041439.jpg",
+    "screenshot": "/apps/assets/6835041439-screen.jpg",
+    "store": "https://apps.apple.com/us/app/field-atlas-travel-journal/id6835041439",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6835041439-screen-2.jpg",
+        "alt": "Field Atlas travel journal on iPhone"
+      },
+      {
+        "src": "/apps/assets/6835041439-screen-3.jpg",
+        "alt": "Field Atlas trip details on iPhone"
+      }
+    ]
+  },
+  {
+    "slug": "minuteloom",
+    "category": "PRODUCTIVITY",
+    "label": "Project hours and daily timeline",
+    "seo_title": "Project time tracker",
+    "headline": "See where your working hours went.",
+    "description": "Track project hours on a daily timeline. Start a timer or log a session later, with rates and notes kept alongside your entries.",
+    "use_cases": [
+      "Start a timer when you begin a project.",
+      "Review time by project in reports."
+    ],
+    "support": "https://syymza.github.io/minuteloom/support.html",
+    "privacy": "https://syymza.github.io/minuteloom/privacy.html",
+    "name": "MinuteLoom",
+    "icon": "/apps/assets/6834464941.jpg",
+    "screenshot": "/apps/assets/6834464941-screen.jpg",
+    "store": "https://apps.apple.com/us/app/minuteloom/id6834464941",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6834464941-screen-2.jpg",
+        "alt": "Recorded time entries on the MinuteLoom timeline"
+      },
+      {
+        "src": "/apps/assets/6834464941-screen-3.jpg",
+        "alt": "Project time reports in MinuteLoom"
+      }
+    ]
+  },
+  {
+    "slug": "puppy-hours",
+    "category": "PRODUCTIVITY",
+    "label": "Focus timer with a puppy",
+    "seo_title": "Pomodoro timer with a puppy companion",
+    "headline": "Set a timer and settle in with your puppy.",
+    "description": "Work through timed or open-ended focus sessions with an illustrated puppy that naps while you work and plays during breaks.",
+    "use_cases": [
+      "Choose a puppy and set up your room.",
+      "Start a timed focus session or add a task to work on."
+    ],
+    "support": "/puppy-hours/support.html",
+    "privacy": "/puppy-hours/privacy.html",
+    "name": "Puppy Hours: Pomodoro Timer",
+    "icon": "/apps/assets/6837931761.jpg",
+    "screenshot": "/apps/assets/6837931761-screen.jpg",
+    "store": "https://apps.apple.com/us/app/puppy-hours-pomodoro-timer/id6837931761",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6837931761-screen-2.jpg",
+        "alt": "Choose a puppy companion in Puppy Hours"
+      },
+      {
+        "src": "/apps/assets/6837931761-screen-3.jpg",
+        "alt": "The focus timer in Puppy Hours"
+      }
+    ]
+  },
+  {
+    "slug": "midnight-bakery",
+    "category": "GAMES",
+    "label": "Pastry tray puzzles",
+    "seo_title": "Gravity-based pastry puzzles",
+    "headline": "Send each pastry to the right box.",
+    "description": "Slide trays so gravity carries croissants, pies, and éclairs into matching orders in a late-night bakery.",
+    "use_cases": [
+      "Solve orders with shelves, switches, and linked trays.",
+      "Replay a puzzle for three stars or try the daily special."
+    ],
+    "support": "/midnight-bakery/support.html",
+    "privacy": "/midnight-bakery/privacy.html",
+    "name": "Midnight Bakery: Tray Puzzles",
+    "icon": "/apps/assets/6837791836.jpg",
+    "screenshot": "/apps/assets/6837791836-screen.jpg",
+    "store": "https://apps.apple.com/us/app/midnight-bakery-tray-puzzles/id6837791836",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad",
+      "Apple TV"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6837791836-screen-2.jpg",
+        "alt": "Midnight Bakery pastry tray puzzle on iPhone"
+      },
+      {
+        "src": "/apps/assets/6837791836-screen-3.jpg",
+        "alt": "An order to complete in Midnight Bakery"
+      }
+    ]
   }
 ]

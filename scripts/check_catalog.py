@@ -4,7 +4,7 @@ from urllib.parse import urlsplit,unquote
 from xml.etree import ElementTree
 import json
 
-from build_catalog import APPS as apps, ROOT as root, SITE, STANDALONE_APP_PAGES, sitemap_paths
+from build_catalog import APPS as apps, ROOT as root, SITE, STANDALONE_APP_PAGES, route, sitemap_paths
 class Check(HTMLParser):
  def __init__(self): super().__init__(); self.links=[];self.ids=[];self.h1=0
  def handle_starttag(self,tag,attrs):
@@ -43,7 +43,12 @@ locations=[node.text for node in sitemap.findall('{*}url/{*}loc')]
 expected=[SITE+path for path in sitemap_paths()]
 assert locations==expected and len(locations)==len(set(locations))
 assert 'Sitemap: https://apportico.com/sitemap.xml' in (root/'robots.txt').read_text()
-for a, canonical in zip(apps, expected[1:]):
+for a in apps:
+ path=route(a)
+ canonical=SITE+path
+ if path in STANDALONE_APP_PAGES:
+  assert a['store']==STANDALONE_APP_PAGES[path]
+  continue
  page=(root/'apps'/a['slug']/'index.html').read_text()
  assert f'rel="canonical" href="{canonical}"' in page
  schema=json.loads(page.split('<script type="application/ld+json">',1)[1].split('</script>',1)[0])

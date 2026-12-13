@@ -41,3 +41,12 @@ Use the app ID in each filename with the Apple catalog lookup endpoint,
 `https://itunes.apple.com/lookup?id=APP_ID&country=us&entity=software`.
 The response provides artwork under `artworkUrl512` and device screenshots
 under `screenshotUrls` and `appletvScreenshotUrls` where available.
+
+## Released portfolio · 13 December 2026
+
+Added Flag Detective, Rooftop Rain Garden, Ink & Block, Every Cat, Field Atlas,
+MinuteLoom, Puppy Hours, and Midnight Bakery from their live U.S. App Store
+listings. Each page uses the official 512-pixel icon and the first three iPhone
+screenshots from Apple’s public Lookup API. Device labels reflect the verified
+public platforms. The homepage also links to the existing Basketball Streaks
+page, which the generator preserves.
