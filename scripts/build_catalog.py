@@ -9,6 +9,7 @@ from xml.etree import ElementTree
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://apportico.com"
 APPS = json.loads((ROOT / "apps/catalog.json").read_text())
+STOREFRONTS = json.loads((ROOT / "apps/storefronts.json").read_text())
 STANDALONE_APP_PAGES = {
     "/apps/basketball-streaks/": "https://apps.apple.com/app/id6838932033",
 }
@@ -40,6 +41,21 @@ def store_link(app, css_class, label):
         f'<a class="{css_class}" href="{escape(app["store"])}" target="_blank" rel="noopener" '
         f'aria-label="View {escape(app["name"])} on the App Store (opens in new tab)">{label} {ARROW}</a>'
     )
+
+
+def storefront_picker(app):
+    app_id = app["store"].rsplit("/id", 1)[-1]
+    if app_id not in STOREFRONTS["apps"]:
+        return ""
+    return f'''
+      <details class="storefront-picker" data-storefront-app="{app_id}">
+      <summary>Choose an App Store country or region</summary>
+      <div class="storefront-picker-actions">
+        <select aria-label="App Store country or region" disabled><option value="">Select a country or region</option></select>
+        <a class="card-store" hidden>Open storefront</a>
+      </div>
+      <p class="storefront-picker-status" role="status"></p>
+    </details><script src="/apps/storefront-picker.js" defer></script>'''
 
 
 def card(app, index):
@@ -119,7 +135,7 @@ def detail(app, index):
       </div>
       <p class="detail-headline">{headline}</p><p class="detail-description">{description}</p>
       <ul class="detail-use-cases">{use_cases}</ul>
-      {store_link(app, "store", "View on the App Store")}
+      {store_link(app, "store", "View on the App Store")}{storefront_picker(app)}
       <span class="publisher">Published by {escape(app["publisher"])}</span>
       <p class="detail-availability">Check the App Store for pricing, device requirements and availability in your country.</p>{support_links(app)}
     </div>

@@ -44,3 +44,11 @@
 .screenshot-gallery li{display:grid;place-items:center;min-width:0;padding:12px;background:#191a1f;border:1px solid #303138;border-radius:16px}
 .screenshot-gallery a{display:block;max-width:100%;border-radius:10px}
 .screenshot-gallery img{display:block;max-width:100%;max-height:440px;width:auto;height:auto;border-radius:10px}
+
+.storefront-picker{margin-top:16px;max-width:440px;color:#c2c4ce}
+.storefront-picker summary{cursor:pointer;min-height:44px;display:list-item;padding-block:10px;font-size:14px}
+.storefront-picker-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px}
+.storefront-picker select{font:inherit;color:inherit;background:#1c1d23;border:1px solid #51535d;border-radius:8px;padding:0 10px;min-height:44px;min-width:0;max-width:100%}
+.storefront-picker .card-store{min-height:44px;color:var(--lime)}
+.storefront-picker-status{font-size:12px;margin:8px 0 0}
+.storefront-picker-status:empty{display:none}
