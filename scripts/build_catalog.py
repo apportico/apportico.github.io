@@ -22,7 +22,7 @@ def route(app):
 
 
 def sitemap_paths():
-    return ["/", *(route(app) for app in APPS), *STANDALONE_APP_PAGES]
+    return list(dict.fromkeys(("/", *(route(app) for app in APPS), *STANDALONE_APP_PAGES)))
 
 
 def support_links(app):
@@ -170,6 +170,8 @@ def main():
     cards = []
     for index, app in enumerate(APPS):
         cards.append(card(app, index))
+        if route(app) in STANDALONE_APP_PAGES:
+            continue
         destination = ROOT / route(app).strip("/")
         destination.mkdir(exist_ok=True)
         (destination / "index.html").write_text(detail(app, index))
@@ -178,7 +180,7 @@ def main():
     home = home.replace("THE COLLECTION / 01—06", f"THE COLLECTION / {len(APPS):02} APPS")
     (ROOT / "index.html").write_text(home + "\n")
     write_discovery_files()
-    print(f"Generated homepage, sitemap and {len(APPS)} app pages")
+    print(f"Generated homepage with {len(APPS)} app cards and sitemap with {len(sitemap_paths())-1} app pages")
 
 
 if __name__ == "__main__":
