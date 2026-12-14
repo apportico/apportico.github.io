@@ -1,0 +1,420 @@
+{
+  "version": "1.0",
+  "build": "17",
+  "bundleLanguage": "en",
+  "sourceCommit": "e383801dd5ec6fdefa626638757dfb5ea060e8ca",
+  "storeCopyCommit": "01d8b2cf3c14d415e2bfa97d22c2fadb3593a88e",
+  "appExecutableSHA256": "16821d364392b15e5cde7935354f061e15a5a1b6a854f6a9513494a473944848",
+  "englishControlLabels": [
+    "Messages",
+    "Photos",
+    "Voice Memos",
+    "Pin",
+    "Case Notes",
+    "Unlock full case",
+    "Restore Purchases",
+    "Settings"
+  ],
+  "locales": {
+    "ar-SA": {
+      "support": "الدعم",
+      "privacy": "سياسة الخصوصية",
+      "language": "اللغة",
+      "languageName": "العربية",
+      "contact": "التواصل",
+      "gameLanguageDisclosure": "اللعبة باللغة الإنجليزية"
+    },
+    "bn-BD": {
+      "support": "সহায়তা",
+      "privacy": "গোপনীয়তা নীতি",
+      "language": "ভাষা",
+      "languageName": "বাংলা",
+      "contact": "সহায়তার সঙ্গে যোগাযোগ করুন",
+      "gameLanguageDisclosure": "গেমটি ইংরেজিতে"
+    },
+    "ca": {
+      "support": "Assistència",
+      "privacy": "Política de privadesa",
+      "language": "Idioma",
+      "languageName": "Català",
+      "contact": "Contacta amb el suport",
+      "gameLanguageDisclosure": "Joc en anglès"
+    },
+    "cs": {
+      "support": "Podpora",
+      "privacy": "Zásady ochrany osobních údajů",
+      "language": "Jazyk",
+      "languageName": "Čeština",
+      "contact": "Kontaktovat podporu",
+      "gameLanguageDisclosure": "Hra je v angličtině"
+    },
+    "da": {
+      "support": "Support",
+      "privacy": "Privatlivspolitik",
+      "language": "Sprog",
+      "languageName": "Dansk",
+      "contact": "Kontakt support",
+      "gameLanguageDisclosure": "Spillet er på engelsk"
+    },
+    "de-DE": {
+      "support": "Support",
+      "privacy": "Datenschutzerklärung",
+      "language": "Sprache",
+      "languageName": "Deutsch",
+      "contact": "Kontakt",
+      "gameLanguageDisclosure": "Spiel auf Englisch"
+    },
+    "el": {
+      "support": "Υποστήριξη",
+      "privacy": "Πολιτική απορρήτου",
+      "language": "Γλώσσα",
+      "languageName": "Ελληνικά",
+      "contact": "Επικοινωνία με την υποστήριξη",
+      "gameLanguageDisclosure": "Το παιχνίδι είναι στα αγγλικά"
+    },
+    "en-AU": {
+      "support": "Support",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "languageName": "English (Australia)",
+      "contact": "Contact",
+      "gameLanguageDisclosure": "The story, interface, and audio are in English."
+    },
+    "en-CA": {
+      "support": "Support",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "languageName": "English (Canada)",
+      "contact": "Contact",
+      "gameLanguageDisclosure": "The story, interface, and audio are in English."
+    },
+    "en-GB": {
+      "support": "Support",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "languageName": "English (U.K.)",
+      "contact": "Contact",
+      "gameLanguageDisclosure": "The story, interface, and audio are in English."
+    },
+    "en-US": {
+      "support": "Support",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "languageName": "English (U.S.)",
+      "contact": "Contact",
+      "gameLanguageDisclosure": "The story, interface, and audio are in English."
+    },
+    "es-ES": {
+      "support": "Soporte",
+      "privacy": "Política de privacidad",
+      "language": "Idioma",
+      "languageName": "Español (España)",
+      "contact": "Contacto",
+      "gameLanguageDisclosure": "Juego en inglés"
+    },
+    "es-MX": {
+      "support": "Soporte",
+      "privacy": "Política de privacidad",
+      "language": "Idioma",
+      "languageName": "Español (México)",
+      "contact": "Contactar con soporte",
+      "gameLanguageDisclosure": "Juego en inglés"
+    },
+    "fi": {
+      "support": "Tuki",
+      "privacy": "Tietosuojakäytäntö",
+      "language": "Kieli",
+      "languageName": "Suomi",
+      "contact": "Ota yhteyttä tukeen",
+      "gameLanguageDisclosure": "Peli on englanninkielinen"
+    },
+    "fr-CA": {
+      "support": "Assistance",
+      "privacy": "Politique de confidentialité",
+      "language": "Langue",
+      "languageName": "Français (Canada)",
+      "contact": "Contacter l’assistance",
+      "gameLanguageDisclosure": "Jeu en anglais"
+    },
+    "fr-FR": {
+      "support": "Assistance",
+      "privacy": "Politique de confidentialité",
+      "language": "Langue",
+      "languageName": "Français (France)",
+      "contact": "Contact",
+      "gameLanguageDisclosure": "Jeu en anglais"
+    },
+    "gu-IN": {
+      "support": "સહાય",
+      "privacy": "ગોપનીયતા નીતિ",
+      "language": "ભાષા",
+      "languageName": "ગુજરાતી",
+      "contact": "સહાય માટે સંપર્ક કરો",
+      "gameLanguageDisclosure": "ગેમ અંગ્રેજીમાં છે"
+    },
+    "he": {
+      "support": "תמיכה",
+      "privacy": "מדיניות פרטיות",
+      "language": "שפה",
+      "languageName": "עברית",
+      "contact": "יצירת קשר עם התמיכה",
+      "gameLanguageDisclosure": "המשחק באנגלית"
+    },
+    "hi": {
+      "support": "सहायता",
+      "privacy": "गोपनीयता नीति",
+      "language": "भाषा",
+      "languageName": "हिन्दी",
+      "contact": "सहायता से संपर्क करें",
+      "gameLanguageDisclosure": "गेम अंग्रेज़ी में है"
+    },
+    "hr": {
+      "support": "Podrška",
+      "privacy": "Pravila o privatnosti",
+      "language": "Jezik",
+      "languageName": "Hrvatski",
+      "contact": "Obrati se podršci",
+      "gameLanguageDisclosure": "Igra je na engleskom"
+    },
+    "hu": {
+      "support": "Támogatás",
+      "privacy": "Adatvédelmi tájékoztató",
+      "language": "Nyelv",
+      "languageName": "Magyar",
+      "contact": "Kapcsolat az ügyfélszolgálattal",
+      "gameLanguageDisclosure": "A játék angol nyelvű"
+    },
+    "id": {
+      "support": "Dukungan",
+      "privacy": "Kebijakan Privasi",
+      "language": "Bahasa",
+      "languageName": "Bahasa Indonesia",
+      "contact": "Hubungi dukungan",
+      "gameLanguageDisclosure": "Game berbahasa Inggris"
+    },
+    "it": {
+      "support": "Assistenza",
+      "privacy": "Informativa sulla privacy",
+      "language": "Lingua",
+      "languageName": "Italiano",
+      "contact": "Contatta l’assistenza",
+      "gameLanguageDisclosure": "Gioco in inglese"
+    },
+    "ja": {
+      "support": "サポート",
+      "privacy": "プライバシーポリシー",
+      "language": "言語",
+      "languageName": "日本語",
+      "contact": "お問い合わせ",
+      "gameLanguageDisclosure": "ゲームは英語です"
+    },
+    "kn-IN": {
+      "support": "ಬೆಂಬಲ",
+      "privacy": "ಗೌಪ್ಯತಾ ನೀತಿ",
+      "language": "ಭಾಷೆ",
+      "languageName": "ಕನ್ನಡ",
+      "contact": "ಬೆಂಬಲವನ್ನು ಸಂಪರ್ಕಿಸಿ",
+      "gameLanguageDisclosure": "ಆಟ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿದೆ"
+    },
+    "ko": {
+      "support": "지원",
+      "privacy": "개인정보 처리방침",
+      "language": "언어",
+      "languageName": "한국어",
+      "contact": "지원 문의",
+      "gameLanguageDisclosure": "게임은 영어로 제공됩니다"
+    },
+    "ml-IN": {
+      "support": "സഹായം",
+      "privacy": "സ്വകാര്യതാ നയം",
+      "language": "ഭാഷ",
+      "languageName": "മലയാളം",
+      "contact": "സഹായത്തിനായി ബന്ധപ്പെടുക",
+      "gameLanguageDisclosure": "ഗെയിം ഇംഗ്ലീഷിലാണ്"
+    },
+    "mr-IN": {
+      "support": "सहाय्य",
+      "privacy": "गोपनीयता धोरण",
+      "language": "भाषा",
+      "languageName": "मराठी",
+      "contact": "मदतीसाठी संपर्क करा",
+      "gameLanguageDisclosure": "खेळ इंग्रजीत आहे"
+    },
+    "ms": {
+      "support": "Sokongan",
+      "privacy": "Dasar Privasi",
+      "language": "Bahasa",
+      "languageName": "Bahasa Melayu",
+      "contact": "Hubungi sokongan",
+      "gameLanguageDisclosure": "Permainan dalam bahasa Inggeris"
+    },
+    "nl-NL": {
+      "support": "Ondersteuning",
+      "privacy": "Privacybeleid",
+      "language": "Taal",
+      "languageName": "Nederlands",
+      "contact": "Neem contact op met ondersteuning",
+      "gameLanguageDisclosure": "Game in het Engels"
+    },
+    "no": {
+      "support": "Kundestøtte",
+      "privacy": "Personvernerklæring",
+      "language": "Språk",
+      "languageName": "Norsk bokmål",
+      "contact": "Kontakt kundestøtte",
+      "gameLanguageDisclosure": "Spillet er på engelsk"
+    },
+    "or-IN": {
+      "support": "ସହାୟତା",
+      "privacy": "ଗୋପନୀୟତା ନୀତି",
+      "language": "ଭାଷା",
+      "languageName": "ଓଡ଼ିଆ",
+      "contact": "ସହାୟତା ପାଇଁ ଯୋଗାଯୋଗ କରନ୍ତୁ",
+      "gameLanguageDisclosure": "ଖେଳଟି ଇଂରାଜୀରେ"
+    },
+    "pa-IN": {
+      "support": "ਸਹਾਇਤਾ",
+      "privacy": "ਪਰਦੇਦਾਰੀ ਨੀਤੀ",
+      "language": "ਭਾਸ਼ਾ",
+      "languageName": "ਪੰਜਾਬੀ",
+      "contact": "ਸਹਾਇਤਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ",
+      "gameLanguageDisclosure": "ਗੇਮ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹੈ"
+    },
+    "pl": {
+      "support": "Pomoc",
+      "privacy": "Polityka prywatności",
+      "language": "Język",
+      "languageName": "Polski",
+      "contact": "Skontaktuj się z pomocą",
+      "gameLanguageDisclosure": "Gra w języku angielskim"
+    },
+    "pt-BR": {
+      "support": "Suporte",
+      "privacy": "Política de privacidade",
+      "language": "Idioma",
+      "languageName": "Português (Brasil)",
+      "contact": "Falar com o suporte",
+      "gameLanguageDisclosure": "Jogo em inglês"
+    },
+    "pt-PT": {
+      "support": "Apoio ao utilizador",
+      "privacy": "Política de privacidade",
+      "language": "Idioma",
+      "languageName": "Português (Portugal)",
+      "contact": "Contactar o suporte",
+      "gameLanguageDisclosure": "Jogo em inglês"
+    },
+    "ro": {
+      "support": "Asistență",
+      "privacy": "Politică de confidențialitate",
+      "language": "Limbă",
+      "languageName": "Română",
+      "contact": "Contactează asistența",
+      "gameLanguageDisclosure": "Jocul este în limba engleză"
+    },
+    "ru": {
+      "support": "Поддержка",
+      "privacy": "Политика конфиденциальности",
+      "language": "Язык",
+      "languageName": "Русский",
+      "contact": "Связаться с поддержкой",
+      "gameLanguageDisclosure": "Игра на английском"
+    },
+    "sk": {
+      "support": "Podpora",
+      "privacy": "Zásady ochrany osobných údajov",
+      "language": "Jazyk",
+      "languageName": "Slovenčina",
+      "contact": "Kontaktovať podporu",
+      "gameLanguageDisclosure": "Hra je v angličtine"
+    },
+    "sl-SI": {
+      "support": "Podpora",
+      "privacy": "Pravilnik o zasebnosti",
+      "language": "Jezik",
+      "languageName": "Slovenščina",
+      "contact": "Obrni se na podporo",
+      "gameLanguageDisclosure": "Igra je v angleščini"
+    },
+    "sv": {
+      "support": "Support",
+      "privacy": "Integritetspolicy",
+      "language": "Språk",
+      "languageName": "Svenska",
+      "contact": "Kontakta support",
+      "gameLanguageDisclosure": "Spelet är på engelska"
+    },
+    "ta-IN": {
+      "support": "உதவி",
+      "privacy": "தனியுரிமைக் கொள்கை",
+      "language": "மொழி",
+      "languageName": "தமிழ்",
+      "contact": "ஆதரவைத் தொடர்புகொள்",
+      "gameLanguageDisclosure": "விளையாட்டு ஆங்கிலத்தில் உள்ளது"
+    },
+    "te-IN": {
+      "support": "సహాయం",
+      "privacy": "గోప్యతా విధానం",
+      "language": "భాష",
+      "languageName": "తెలుగు",
+      "contact": "సహాయాన్ని సంప్రదించండి",
+      "gameLanguageDisclosure": "ఆట ఆంగ్లంలో ఉంది"
+    },
+    "th": {
+      "support": "ความช่วยเหลือ",
+      "privacy": "นโยบายความเป็นส่วนตัว",
+      "language": "ภาษา",
+      "languageName": "ไทย",
+      "contact": "ติดต่อฝ่ายสนับสนุน",
+      "gameLanguageDisclosure": "เกมเป็นภาษาอังกฤษ"
+    },
+    "tr": {
+      "support": "Destek",
+      "privacy": "Gizlilik Politikası",
+      "language": "Dil",
+      "languageName": "Türkçe",
+      "contact": "Destekle iletişime geç",
+      "gameLanguageDisclosure": "Oyun İngilizcedir"
+    },
+    "uk": {
+      "support": "Підтримка",
+      "privacy": "Політика конфіденційності",
+      "language": "Мова",
+      "languageName": "Українська",
+      "contact": "Зв’язатися з підтримкою",
+      "gameLanguageDisclosure": "Гра англійською мовою"
+    },
+    "ur-PK": {
+      "support": "معاونت",
+      "privacy": "رازداری کی پالیسی",
+      "language": "زبان",
+      "languageName": "اردو",
+      "contact": "معاونت سے رابطہ کریں",
+      "gameLanguageDisclosure": "گیم انگریزی میں ہے"
+    },
+    "vi": {
+      "support": "Hỗ trợ",
+      "privacy": "Chính sách quyền riêng tư",
+      "language": "Ngôn ngữ",
+      "languageName": "Tiếng Việt",
+      "contact": "Liên hệ hỗ trợ",
+      "gameLanguageDisclosure": "Trò chơi bằng tiếng Anh"
+    },
+    "zh-Hans": {
+      "support": "支持",
+      "privacy": "隐私政策",
+      "language": "语言",
+      "languageName": "简体中文",
+      "contact": "联系支持",
+      "gameLanguageDisclosure": "游戏内容为英文"
+    },
+    "zh-Hant": {
+      "support": "支援",
+      "privacy": "隱私權政策",
+      "language": "語言",
+      "languageName": "繁體中文",
+      "contact": "聯絡支援",
+      "gameLanguageDisclosure": "遊戲內容為英文"
+    }
+  }
+}
