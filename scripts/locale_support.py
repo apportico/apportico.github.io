@@ -14,7 +14,7 @@ def tag_for(locale):
 
 
 def support_page(locale, labels, app_name, public_url, sections, contact, *,
-                 default_path="support.html", privacy_path="privacy.html", app_path=None, fallback=False):
+                 default_path="support.html", privacy_path="privacy.html", app_path=None, footer_links=(), fallback=False):
     row = labels[locale]
     lang = tag_for(locale)
     direction = "rtl" if locale in RTL else "ltr"
@@ -22,6 +22,7 @@ def support_page(locale, labels, app_name, public_url, sections, contact, *,
     base = ("../" if "/" in default_path else "./") if fallback else "../"
     privacy_href = base + privacy_path
     product_link = f'<a href="{escape(base + app_path)}">{escape(app_name)}</a> · ' if app_path else ""
+    extra_links = "".join(f' · <a href="{escape(href)}">{escape(label)}</a>' for href, label in footer_links)
     contact_subject = quote(app_name + " support")
     canonical = public_url + (default_path if fallback else path_for(locale))
     privacy_notice = "" if locale.startswith("en-") else ' <span lang="en" dir="ltr">(English)</span>'
@@ -61,7 +62,7 @@ def support_page(locale, labels, app_name, public_url, sections, contact, *,
   <p><a href="mailto:daniele@duck.com?subject={contact_subject}" dir="ltr">daniele@duck.com</a></p>
 </section>
 </main>
-<footer>{product_link}<a href="{privacy_href}">{escape(row["privacy"])}{privacy_notice}</a></footer>
+<footer>{product_link}<a href="{privacy_href}">{escape(row["privacy"])}{privacy_notice}</a>{extra_links}</footer>
 </body>
 </html>
 """
