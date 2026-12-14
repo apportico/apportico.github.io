@@ -13,7 +13,8 @@ PUBLIC_URL = "https://apportico.com/snowball-yard/"
 DEFAULT_PATH = "en/support.html"
 PRIVACY_PATH = "en/privacy.html"
 REGIONAL_ENGLISH = ("en-AU", "en-CA", "en-GB")
-GUIDE_FIELDS = {"purchase": {"full", "restore"}, "trophy": {"achievements"}, "contact": set()}
+GUIDE_FIELDS = {"purchase": {"full", "restore"}, "trophy": {"achievements"},
+                "contact": set(), "snow": set(), "stack": set()}
 
 
 def read_guides():
@@ -35,7 +36,7 @@ def page(locale, guide, labels, *, fallback=False):
     sections = [
         ("iPhone · iPad", (label["tap"], label["swipe"])),
         ("Apple TV", (label["remote"],)),
-        (label["help"], (label["snow"], label["stack"])),
+        (label["help"], (guide["snow"], guide["stack"])),
         (label["restore"], (guide["purchase"].format_map(label),)),
         (label["achievements"], (guide["trophy"].format_map(label), label["signIn"])),
     ]
