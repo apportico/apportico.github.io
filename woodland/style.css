@@ -1,0 +1,14 @@
+:root {
+  color-scheme: light;
+  font: 1.0625rem/1.6 system-ui, sans-serif;
+  background: #f8f8f8;
+  color: #26362d;
+}
+
+body { margin: 0; }
+main { max-width: 39rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+nav { border-bottom: 1px solid #d7dfd8; padding-bottom: 1rem; }
+h1, h2 { line-height: 1.2; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 1.5rem 0; }
+h2 { font-size: 1.17rem; margin-top: 2rem; }
+a { color: #315b43; text-underline-offset: .18em; }
