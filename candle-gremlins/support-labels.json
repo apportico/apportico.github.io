@@ -1,0 +1,532 @@
+{
+  "appId": "6835648838",
+  "tvOS": {
+    "version": "1.0.2",
+    "build": "4",
+    "sourceCommit": "9b30df5b61c37fd0a83b8d618c27149fd7f4e974",
+    "ipaSHA256": "dc89a7bb9527d3214ce05891b7414e905f6f125669f5139324b2ae0740df2eb4"
+  },
+  "privateTVOS": {
+    "version": "1.0.3",
+    "build": "5",
+    "sourceCommit": "9b30df5b61c37fd0a83b8d618c27149fd7f4e974",
+    "ipaSHA256": "0d537b1d470635b63d043dc266d788a7f02775f5c227b91314e53f2d307e2741"
+  },
+  "iosReviewSource": {
+    "sourceCommit": "21c251f5f28c8eaa6585358d5df3bb08b043dbe8",
+    "version": "1.0",
+    "build": "17",
+    "inGameLanguage": "en",
+    "expectedReviewId": "245ca306-ed75-488a-a856-83e220223eac"
+  },
+  "verifiedTranslatedBundleComparisons": 276,
+  "runtimeKeys": {
+    "tvOS": {
+      "rooms": "Rooms",
+      "restore": "Restore Purchases",
+      "achievements": "Achievements"
+    }
+  },
+  "locales": {
+    "ar-SA": {
+      "rooms": "الغرف",
+      "restore": "استعادة المشتريات",
+      "achievements": "الإنجازات",
+      "support": "الدعم",
+      "privacy": "سياسة الخصوصية",
+      "language": "اللغة",
+      "languageName": "العربية",
+      "contact": "التواصل"
+    },
+    "bn-BD": {
+      "rooms": "ঘর",
+      "restore": "কেনাকাটা পুনরুদ্ধার করুন",
+      "achievements": "অর্জন",
+      "support": "সহায়তা",
+      "privacy": "গোপনীয়তা নীতি",
+      "language": "ভাষা",
+      "languageName": "বাংলা",
+      "contact": "সহায়তার সঙ্গে যোগাযোগ করুন"
+    },
+    "ca": {
+      "rooms": "Sales",
+      "restore": "Restaura les compres",
+      "achievements": "Assoliments",
+      "support": "Assistència",
+      "privacy": "Política de privadesa",
+      "language": "Idioma",
+      "languageName": "Català",
+      "contact": "Contacta amb el suport"
+    },
+    "cs": {
+      "rooms": "Místnosti",
+      "restore": "Obnovit nákupy",
+      "achievements": "Úspěchy",
+      "support": "Podpora",
+      "privacy": "Zásady ochrany osobních údajů",
+      "language": "Jazyk",
+      "languageName": "Čeština",
+      "contact": "Kontaktovat podporu"
+    },
+    "da": {
+      "rooms": "Rum",
+      "restore": "Gendan køb",
+      "achievements": "Præstationer",
+      "support": "Support",
+      "privacy": "Privatlivspolitik",
+      "language": "Sprog",
+      "languageName": "Dansk",
+      "contact": "Kontakt support"
+    },
+    "de-DE": {
+      "rooms": "Räume",
+      "restore": "Käufe wiederherstellen",
+      "achievements": "Erfolge",
+      "support": "Support",
+      "privacy": "Datenschutzerklärung",
+      "language": "Sprache",
+      "languageName": "Deutsch",
+      "contact": "Kontakt"
+    },
+    "el": {
+      "rooms": "Δωμάτια",
+      "restore": "Επαναφορά αγορών",
+      "achievements": "Επιτεύγματα",
+      "support": "Υποστήριξη",
+      "privacy": "Πολιτική απορρήτου",
+      "language": "Γλώσσα",
+      "languageName": "Ελληνικά",
+      "contact": "Επικοινωνία με την υποστήριξη"
+    },
+    "en-AU": {
+      "rooms": "Rooms",
+      "restore": "Restore Purchases",
+      "achievements": "Achievements",
+      "support": "Support",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "languageName": "English (Australia)",
+      "contact": "Contact"
+    },
+    "en-CA": {
+      "rooms": "Rooms",
+      "restore": "Restore Purchases",
+      "achievements": "Achievements",
+      "support": "Support",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "languageName": "English (Canada)",
+      "contact": "Contact"
+    },
+    "en-GB": {
+      "rooms": "Rooms",
+      "restore": "Restore Purchases",
+      "achievements": "Achievements",
+      "support": "Support",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "languageName": "English (U.K.)",
+      "contact": "Contact"
+    },
+    "en-US": {
+      "rooms": "Rooms",
+      "restore": "Restore Purchases",
+      "achievements": "Achievements",
+      "support": "Support",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "languageName": "English (U.S.)",
+      "contact": "Contact"
+    },
+    "es-ES": {
+      "rooms": "Salas",
+      "restore": "Restaurar compras",
+      "achievements": "Logros",
+      "support": "Soporte",
+      "privacy": "Política de privacidad",
+      "language": "Idioma",
+      "languageName": "Español (España)",
+      "contact": "Contacto"
+    },
+    "es-MX": {
+      "rooms": "Salas",
+      "restore": "Restaurar compras",
+      "achievements": "Logros",
+      "support": "Soporte",
+      "privacy": "Política de privacidad",
+      "language": "Idioma",
+      "languageName": "Español (México)",
+      "contact": "Contactar con soporte"
+    },
+    "fi": {
+      "rooms": "Huoneet",
+      "restore": "Palauta ostokset",
+      "achievements": "Saavutukset",
+      "support": "Tuki",
+      "privacy": "Tietosuojakäytäntö",
+      "language": "Kieli",
+      "languageName": "Suomi",
+      "contact": "Ota yhteyttä tukeen"
+    },
+    "fr-CA": {
+      "rooms": "Salles",
+      "restore": "Restaurer les achats",
+      "achievements": "Succès",
+      "support": "Assistance",
+      "privacy": "Politique de confidentialité",
+      "language": "Langue",
+      "languageName": "Français (Canada)",
+      "contact": "Contacter l’assistance"
+    },
+    "fr-FR": {
+      "rooms": "Salles",
+      "restore": "Restaurer les achats",
+      "achievements": "Succès",
+      "support": "Assistance",
+      "privacy": "Politique de confidentialité",
+      "language": "Langue",
+      "languageName": "Français (France)",
+      "contact": "Contact"
+    },
+    "gu-IN": {
+      "rooms": "ઓરડા",
+      "restore": "ખરીદીઓ પુનઃસ્થાપિત કરો",
+      "achievements": "સિદ્ધિઓ",
+      "support": "સહાય",
+      "privacy": "ગોપનીયતા નીતિ",
+      "language": "ભાષા",
+      "languageName": "ગુજરાતી",
+      "contact": "સહાય માટે સંપર્ક કરો"
+    },
+    "he": {
+      "rooms": "חדרים",
+      "restore": "שחזור רכישות",
+      "achievements": "הישגים",
+      "support": "תמיכה",
+      "privacy": "מדיניות פרטיות",
+      "language": "שפה",
+      "languageName": "עברית",
+      "contact": "יצירת קשר עם התמיכה"
+    },
+    "hi": {
+      "rooms": "कमरे",
+      "restore": "खरीदारियाँ बहाल करें",
+      "achievements": "उपलब्धियाँ",
+      "support": "सहायता",
+      "privacy": "गोपनीयता नीति",
+      "language": "भाषा",
+      "languageName": "हिन्दी",
+      "contact": "सहायता से संपर्क करें"
+    },
+    "hr": {
+      "rooms": "Sobe",
+      "restore": "Obnovi kupnje",
+      "achievements": "Postignuća",
+      "support": "Podrška",
+      "privacy": "Pravila o privatnosti",
+      "language": "Jezik",
+      "languageName": "Hrvatski",
+      "contact": "Obrati se podršci"
+    },
+    "hu": {
+      "rooms": "Szobák",
+      "restore": "Vásárlások visszaállítása",
+      "achievements": "Eredmények",
+      "support": "Támogatás",
+      "privacy": "Adatvédelmi tájékoztató",
+      "language": "Nyelv",
+      "languageName": "Magyar",
+      "contact": "Kapcsolat az ügyfélszolgálattal"
+    },
+    "id": {
+      "rooms": "Ruangan",
+      "restore": "Pulihkan pembelian",
+      "achievements": "Pencapaian",
+      "support": "Dukungan",
+      "privacy": "Kebijakan Privasi",
+      "language": "Bahasa",
+      "languageName": "Bahasa Indonesia",
+      "contact": "Hubungi dukungan"
+    },
+    "it": {
+      "rooms": "Stanze",
+      "restore": "Ripristina acquisti",
+      "achievements": "Obiettivi",
+      "support": "Assistenza",
+      "privacy": "Informativa sulla privacy",
+      "language": "Lingua",
+      "languageName": "Italiano",
+      "contact": "Contatta l’assistenza"
+    },
+    "ja": {
+      "rooms": "部屋",
+      "restore": "購入を復元",
+      "achievements": "実績",
+      "support": "サポート",
+      "privacy": "プライバシーポリシー",
+      "language": "言語",
+      "languageName": "日本語",
+      "contact": "お問い合わせ"
+    },
+    "kn-IN": {
+      "rooms": "ಕೊಠಡಿಗಳು",
+      "restore": "ಖರೀದಿಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ",
+      "achievements": "ಸಾಧನೆಗಳು",
+      "support": "ಬೆಂಬಲ",
+      "privacy": "ಗೌಪ್ಯತಾ ನೀತಿ",
+      "language": "ಭಾಷೆ",
+      "languageName": "ಕನ್ನಡ",
+      "contact": "ಬೆಂಬಲವನ್ನು ಸಂಪರ್ಕಿಸಿ"
+    },
+    "ko": {
+      "rooms": "방",
+      "restore": "구입 항목 복원",
+      "achievements": "업적",
+      "support": "지원",
+      "privacy": "개인정보 처리방침",
+      "language": "언어",
+      "languageName": "한국어",
+      "contact": "지원 문의"
+    },
+    "ml-IN": {
+      "rooms": "മുറികൾ",
+      "restore": "വാങ്ങലുകൾ പുനഃസ്ഥാപിക്കുക",
+      "achievements": "നേട്ടങ്ങൾ",
+      "support": "സഹായം",
+      "privacy": "സ്വകാര്യതാ നയം",
+      "language": "ഭാഷ",
+      "languageName": "മലയാളം",
+      "contact": "സഹായത്തിനായി ബന്ധപ്പെടുക"
+    },
+    "mr-IN": {
+      "rooms": "खोल्या",
+      "restore": "खरेदी पुनर्स्थापित करा",
+      "achievements": "कामगिरी",
+      "support": "सहाय्य",
+      "privacy": "गोपनीयता धोरण",
+      "language": "भाषा",
+      "languageName": "मराठी",
+      "contact": "मदतीसाठी संपर्क करा"
+    },
+    "ms": {
+      "rooms": "Bilik",
+      "restore": "Pulihkan pembelian",
+      "achievements": "Pencapaian",
+      "support": "Sokongan",
+      "privacy": "Dasar Privasi",
+      "language": "Bahasa",
+      "languageName": "Bahasa Melayu",
+      "contact": "Hubungi sokongan"
+    },
+    "nl-NL": {
+      "rooms": "Kamers",
+      "restore": "Aankopen herstellen",
+      "achievements": "Prestaties",
+      "support": "Ondersteuning",
+      "privacy": "Privacybeleid",
+      "language": "Taal",
+      "languageName": "Nederlands",
+      "contact": "Neem contact op met ondersteuning"
+    },
+    "no": {
+      "rooms": "Rom",
+      "restore": "Gjenopprett kjøp",
+      "achievements": "Prestasjoner",
+      "support": "Kundestøtte",
+      "privacy": "Personvernerklæring",
+      "language": "Språk",
+      "languageName": "Norsk bokmål",
+      "contact": "Kontakt kundestøtte"
+    },
+    "or-IN": {
+      "rooms": "କୋଠରିଗୁଡ଼ିକ",
+      "restore": "କ୍ରୟ ପୁନଃସ୍ଥାପନ କରନ୍ତୁ",
+      "achievements": "ସଫଳତା",
+      "support": "ସହାୟତା",
+      "privacy": "ଗୋପନୀୟତା ନୀତି",
+      "language": "ଭାଷା",
+      "languageName": "ଓଡ଼ିଆ",
+      "contact": "ସହାୟତା ପାଇଁ ଯୋଗାଯୋଗ କରନ୍ତୁ"
+    },
+    "pa-IN": {
+      "rooms": "ਕਮਰੇ",
+      "restore": "ਖਰੀਦਾਂ ਬਹਾਲ ਕਰੋ",
+      "achievements": "ਪ੍ਰਾਪਤੀਆਂ",
+      "support": "ਸਹਾਇਤਾ",
+      "privacy": "ਪਰਦੇਦਾਰੀ ਨੀਤੀ",
+      "language": "ਭਾਸ਼ਾ",
+      "languageName": "ਪੰਜਾਬੀ",
+      "contact": "ਸਹਾਇਤਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ"
+    },
+    "pl": {
+      "rooms": "Pokoje",
+      "restore": "Przywróć zakupy",
+      "achievements": "Osiągnięcia",
+      "support": "Pomoc",
+      "privacy": "Polityka prywatności",
+      "language": "Język",
+      "languageName": "Polski",
+      "contact": "Skontaktuj się z pomocą"
+    },
+    "pt-BR": {
+      "rooms": "Salas",
+      "restore": "Restaurar compras",
+      "achievements": "Conquistas",
+      "support": "Suporte",
+      "privacy": "Política de privacidade",
+      "language": "Idioma",
+      "languageName": "Português (Brasil)",
+      "contact": "Falar com o suporte"
+    },
+    "pt-PT": {
+      "rooms": "Salas",
+      "restore": "Restaurar compras",
+      "achievements": "Conquistas",
+      "support": "Apoio ao utilizador",
+      "privacy": "Política de privacidade",
+      "language": "Idioma",
+      "languageName": "Português (Portugal)",
+      "contact": "Contactar o suporte"
+    },
+    "ro": {
+      "rooms": "Camere",
+      "restore": "Restabilește achizițiile",
+      "achievements": "Realizări",
+      "support": "Asistență",
+      "privacy": "Politică de confidențialitate",
+      "language": "Limbă",
+      "languageName": "Română",
+      "contact": "Contactează asistența"
+    },
+    "ru": {
+      "rooms": "Комнаты",
+      "restore": "Восстановить покупки",
+      "achievements": "Достижения",
+      "support": "Поддержка",
+      "privacy": "Политика конфиденциальности",
+      "language": "Язык",
+      "languageName": "Русский",
+      "contact": "Связаться с поддержкой"
+    },
+    "sk": {
+      "rooms": "Miestnosti",
+      "restore": "Obnoviť nákupy",
+      "achievements": "Úspechy",
+      "support": "Podpora",
+      "privacy": "Zásady ochrany osobných údajov",
+      "language": "Jazyk",
+      "languageName": "Slovenčina",
+      "contact": "Kontaktovať podporu"
+    },
+    "sl-SI": {
+      "rooms": "Sobe",
+      "restore": "Obnovi nakupe",
+      "achievements": "Dosežki",
+      "support": "Podpora",
+      "privacy": "Pravilnik o zasebnosti",
+      "language": "Jezik",
+      "languageName": "Slovenščina",
+      "contact": "Obrni se na podporo"
+    },
+    "sv": {
+      "rooms": "Rum",
+      "restore": "Återställ köp",
+      "achievements": "Prestationer",
+      "support": "Support",
+      "privacy": "Integritetspolicy",
+      "language": "Språk",
+      "languageName": "Svenska",
+      "contact": "Kontakta support"
+    },
+    "ta-IN": {
+      "rooms": "அறைகள்",
+      "restore": "வாங்கியவற்றை மீட்டமை",
+      "achievements": "சாதனைகள்",
+      "support": "உதவி",
+      "privacy": "தனியுரிமைக் கொள்கை",
+      "language": "மொழி",
+      "languageName": "தமிழ்",
+      "contact": "ஆதரவைத் தொடர்புகொள்"
+    },
+    "te-IN": {
+      "rooms": "గదులు",
+      "restore": "కొనుగోళ్లను పునరుద్ధరించండి",
+      "achievements": "సాధనలు",
+      "support": "సహాయం",
+      "privacy": "గోప్యతా విధానం",
+      "language": "భాష",
+      "languageName": "తెలుగు",
+      "contact": "సహాయాన్ని సంప్రదించండి"
+    },
+    "th": {
+      "rooms": "ห้อง",
+      "restore": "กู้คืนการซื้อ",
+      "achievements": "ความสำเร็จ",
+      "support": "ความช่วยเหลือ",
+      "privacy": "นโยบายความเป็นส่วนตัว",
+      "language": "ภาษา",
+      "languageName": "ไทย",
+      "contact": "ติดต่อฝ่ายสนับสนุน"
+    },
+    "tr": {
+      "rooms": "Odalar",
+      "restore": "Satın alımları geri yükle",
+      "achievements": "Başarılar",
+      "support": "Destek",
+      "privacy": "Gizlilik Politikası",
+      "language": "Dil",
+      "languageName": "Türkçe",
+      "contact": "Destekle iletişime geç"
+    },
+    "uk": {
+      "rooms": "Кімнати",
+      "restore": "Відновити покупки",
+      "achievements": "Досягнення",
+      "support": "Підтримка",
+      "privacy": "Політика конфіденційності",
+      "language": "Мова",
+      "languageName": "Українська",
+      "contact": "Зв’язатися з підтримкою"
+    },
+    "ur-PK": {
+      "rooms": "کمرے",
+      "restore": "خریداریاں بحال کریں",
+      "achievements": "کامیابیاں",
+      "support": "معاونت",
+      "privacy": "رازداری کی پالیسی",
+      "language": "زبان",
+      "languageName": "اردو",
+      "contact": "معاونت سے رابطہ کریں"
+    },
+    "vi": {
+      "rooms": "Phòng",
+      "restore": "Khôi phục mục đã mua",
+      "achievements": "Thành tích",
+      "support": "Hỗ trợ",
+      "privacy": "Chính sách quyền riêng tư",
+      "language": "Ngôn ngữ",
+      "languageName": "Tiếng Việt",
+      "contact": "Liên hệ hỗ trợ"
+    },
+    "zh-Hans": {
+      "rooms": "房间",
+      "restore": "恢复购买",
+      "achievements": "成就",
+      "support": "支持",
+      "privacy": "隐私政策",
+      "language": "语言",
+      "languageName": "简体中文",
+      "contact": "联系支持"
+    },
+    "zh-Hant": {
+      "rooms": "房間",
+      "restore": "回復購買項目",
+      "achievements": "成就",
+      "support": "支援",
+      "privacy": "隱私權政策",
+      "language": "語言",
+      "languageName": "繁體中文",
+      "contact": "聯絡支援"
+    }
+  }
+}
