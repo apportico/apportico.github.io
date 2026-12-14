@@ -39,3 +39,5 @@ Snowball Yard support uses `snowball-yard/support-copy.tsv` and labels verified 
 The Quiet Wild support uses `quiet-wild/support-copy.tsv` and labels verified against its signed iOS and Apple TV versions in `quiet-wild/support-labels.json`. Run `python scripts/build_quiet_wild_support.py` after changing either file. The `--check` option verifies the original Support URL and all 50 locale pages.
 
 The Great Cheese Heist support uses `the-great-cheese-heist/support-copy.tsv` and labels from the signed iOS and Apple TV builds in `the-great-cheese-heist/support-labels.json`. Run `python scripts/build_cheese_heist_support.py` after editing either source. The `--check` option verifies the original Support URL and all 50 locale pages.
+
+Midnight Bakery support uses `midnight-bakery/support-copy.tsv` and app labels verified against the shipped builds in `midnight-bakery/support-labels.json`. Run `python scripts/build_midnight_bakery_support.py` after changing either source. The `--check` option verifies all 50 locales and the original Support URL.
