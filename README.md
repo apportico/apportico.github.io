@@ -37,3 +37,5 @@ Field Atlas support uses `field-atlas/support-copy.tsv` and the signed-build lab
 Snowball Yard support uses `snowball-yard/support-copy.tsv` and labels verified against the shipped iOS and Apple TV versions in `snowball-yard/support-labels.json`. Run `python scripts/build_snowball_yard_support.py` after changing either file. Run it with `--check` to verify the original URL and all 50 locale pages.
 
 The Quiet Wild support uses `quiet-wild/support-copy.tsv` and labels verified against its signed iOS and Apple TV versions in `quiet-wild/support-labels.json`. Run `python scripts/build_quiet_wild_support.py` after changing either file. The `--check` option verifies the original Support URL and all 50 locale pages.
+
+The Great Cheese Heist support uses `the-great-cheese-heist/support-copy.tsv` and labels from the signed iOS and Apple TV builds in `the-great-cheese-heist/support-labels.json`. Run `python scripts/build_cheese_heist_support.py` after editing either source. The `--check` option verifies the original Support URL and all 50 locale pages.
