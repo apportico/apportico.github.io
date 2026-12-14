@@ -7,3 +7,7 @@ h1, h2 { font-family: Georgia, serif; line-height: 1.15; }
 h1 { font-size: clamp(2.25rem, 8vw, 4.5rem); letter-spacing: -.035em; }
 h2 { margin-top: 1.7em; }
 a { color: #255062; text-underline-offset: .15em; }
+.support-languages summary { color: #255062; cursor: pointer; overflow-wrap: anywhere; }
+.support-languages ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr)); gap: .35rem .8rem; list-style: none; padding: 0; }
+.support-languages a { display: flex; align-items: center; min-block-size: 2.75rem; padding-block: .35rem; overflow-wrap: anywhere; }
+.support-languages a[aria-current="page"] { font-weight: 700; }
