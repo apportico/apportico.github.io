@@ -28,9 +28,13 @@ function preferredSupportLocale(preferredLanguages, supported) {
 }
 
 const requested = new URLSearchParams(location.search).get('lang')?.toLowerCase();
-const preferred = preferredSupportLocale(navigator.languages || [navigator.language], localeLinks);
+const { lang, dataset } = document.documentElement;
+const currentLocale = lang.toLowerCase();
+const languages = navigator.languages || [navigator.language];
+const family = dataset.supportFamily;
+const candidates = family ? languages.filter(code => code.toLowerCase().split(/[-_]/, 1)[0] === family) : languages;
+const preferred = family && candidates.length === 0 ? currentLocale : preferredSupportLocale(candidates, localeLinks);
 const match = localeLinks.has(requested) ? requested : preferred;
-const currentLocale = document.documentElement.lang.toLowerCase();
 const selectedLink = match !== currentLocale ? localeLinks.get(match) : undefined;
 const destination = new URL(selectedLink?.href || location.href);
 if (destination.hostname === 'apportico.com' && destination.protocol === 'http:') {
