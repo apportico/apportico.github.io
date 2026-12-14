@@ -43,3 +43,5 @@ The Great Cheese Heist support uses `the-great-cheese-heist/support-copy.tsv` an
 Midnight Bakery support uses `midnight-bakery/support-copy.tsv` and app labels verified against the shipped builds in `midnight-bakery/support-labels.json`. Run `python scripts/build_midnight_bakery_support.py` after changing either source. The `--check` option verifies all 50 locales and the original Support URL.
 
 Puppy Hours support uses `puppy-hours/support-copy.tsv` and labels checked against the signed iOS and Mac builds in `puppy-hours/support-labels.json`. Run `python scripts/build_puppy_hours_support.py` after changing either source. The `--check` option verifies the current link and all 50 locale pages.
+
+Candle Gremlins support uses `candle-gremlins/support-copy.tsv` and the verified Apple TV labels in `candle-gremlins/support-labels.json`. Run `python scripts/build_candle_gremlins_support.py` after changing either source. The `--check` option also verifies the legacy Pocket Poltergeist support redirect.
