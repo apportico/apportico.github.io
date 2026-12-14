@@ -33,3 +33,5 @@ Flag Detective support uses `flag-detective/support-copy.tsv` and the app labels
 Spin Sprout support uses `spin-sprout/support-copy.json`, which records the verified app string source and the existing localized guides. Run `python scripts/build_spin_sprout_support.py` after editing the copy and `python scripts/build_spin_sprout_support.py --check` to verify the generated pages.
 
 Field Atlas support uses `field-atlas/support-copy.tsv` and the signed-build labels in `field-atlas/support-labels.json`. Run `python scripts/build_field_atlas_support.py` after editing them and commit the generated pages. The `--check` option verifies all 50 locale pages and the existing support URL.
+
+Snowball Yard support uses `snowball-yard/support-copy.tsv` and labels verified against the shipped iOS and Apple TV versions in `snowball-yard/support-labels.json`. Run `python scripts/build_snowball_yard_support.py` after changing either file. Run it with `--check` to verify the original URL and all 50 locale pages.

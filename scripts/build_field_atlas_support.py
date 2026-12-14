@@ -1,16 +1,16 @@
 from csv import DictReader
-from html import escape
 import json
 from pathlib import Path
 from string import Formatter
 import sys
+
+from locale_support import path_for, support_page
 
 
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = ROOT / "field-atlas"
 PUBLIC_URL = "https://apportico.com/field-atlas/"
 REGIONAL_ENGLISH = ("en-AU", "en-CA", "en-GB")
-RTL = {"ar-SA", "he", "ur-PK"}
 SECTIONS = {
     "journal": {"journal", "add"},
     "sync": {"settings", "export", "backup", "sync"},
@@ -18,14 +18,6 @@ SECTIONS = {
     "contact": set(),
 }
 HEADINGS = {"journal": "journal", "sync": "backup", "purchase": "restore"}
-
-
-def path_for(locale):
-    return f"{locale}/support.html"
-
-
-def tag_for(locale):
-    return "nb" if locale == "no" else locale
 
 
 def read_guides():
@@ -44,52 +36,8 @@ def read_guides():
 
 def page(locale, guide, labels, *, fallback=False):
     row = labels[locale]
-    lang = tag_for(locale)
-    direction = "rtl" if locale in RTL else "ltr"
-    title = f'Field Atlas · {row["support"]}'
-    base = "./" if fallback else "../"
-    canonical = PUBLIC_URL + ("support.html" if fallback else path_for(locale))
-    privacy_notice = "" if locale.startswith("en-") else ' <span lang="en" dir="ltr">(English)</span>'
-    links, alternates = [], []
-    for code, text in sorted(labels.items()):
-        current = ' aria-current="page"' if code == locale and not fallback else ""
-        links.append(f'<li><a href="{base}{path_for(code)}" data-locale="{code}" lang="{tag_for(code)}" '
-                     f'dir="auto"{current}>{escape(text["languageName"])}</a></li>')
-        alternates.append(f'<link rel="alternate" hreflang="{tag_for(code)}" href="{PUBLIC_URL}{path_for(code)}">')
-    browser_language = '  <script src="/apps/support-language.js" defer></script>\n' if fallback else ""
-    content = []
-    for section, key in HEADINGS.items():
-        instructions = escape(guide[section].format_map(row))
-        content.append(f'<section><h2>{escape(row[key])}</h2><p>{instructions}</p></section>')
-    return f"""<!doctype html>
-<html lang="{lang}" dir="{direction}">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{escape(title)}</title>
-  <link rel="canonical" href="{canonical}">
-  <link rel="alternate" hreflang="x-default" href="{PUBLIC_URL}support.html">
-  {"\n  ".join(alternates)}
-  <link rel="stylesheet" href="/spin-sprout/support.css">
-{browser_language}</head>
-<body>
-<main>
-<h1>{escape(title)}</h1>
-<details class="support-languages">
-  <summary>{escape(row["language"])} · <span dir="auto">{escape(row["languageName"])}</span></summary>
-  <nav aria-label="{escape(row["language"])}"><ul>{"\n".join(links)}</ul></nav>
-</details>
-{"\n".join(content)}
-<section>
-  <h2>{escape(row["contact"])}</h2>
-  <p>{escape(guide["contact"])}</p>
-  <p><a href="mailto:daniele@duck.com?subject=Field%20Atlas%20support" dir="ltr">daniele@duck.com</a></p>
-</section>
-</main>
-<footer><a href="{base}privacy.html">{escape(row["privacy"])}{privacy_notice}</a></footer>
-</body>
-</html>
-"""
+    sections = [(row[key], [guide[section].format_map(row)]) for section, key in HEADINGS.items()]
+    return support_page(locale, labels, "Field Atlas", PUBLIC_URL, sections, guide["contact"], fallback=fallback)
 
 
 def build(*, check=False):
