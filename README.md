@@ -35,3 +35,5 @@ Spin Sprout support uses `spin-sprout/support-copy.json`, which records the veri
 Field Atlas support uses `field-atlas/support-copy.tsv` and the signed-build labels in `field-atlas/support-labels.json`. Run `python scripts/build_field_atlas_support.py` after editing them and commit the generated pages. The `--check` option verifies all 50 locale pages and the existing support URL.
 
 Snowball Yard support uses `snowball-yard/support-copy.tsv` and labels verified against the shipped iOS and Apple TV versions in `snowball-yard/support-labels.json`. Run `python scripts/build_snowball_yard_support.py` after changing either file. Run it with `--check` to verify the original URL and all 50 locale pages.
+
+The Quiet Wild support uses `quiet-wild/support-copy.tsv` and labels verified against its signed iOS and Apple TV versions in `quiet-wild/support-labels.json`. Run `python scripts/build_quiet_wild_support.py` after changing either file. The `--check` option verifies the original Support URL and all 50 locale pages.
