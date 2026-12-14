@@ -1,0 +1,406 @@
+{
+  "source": "https://github.com/apportico/flag-detective/blob/d54a183c84b07efb6b2470fe7c5b9720a85e0adb/FlagDetective/GameStrings.xcstrings",
+  "locales": {
+    "ar-SA": {
+      "support": "الدعم",
+      "restore": "استعادة الشراء",
+      "privacy": "سياسة الخصوصية",
+      "language": "اللغة",
+      "today": "تحدي اليوم",
+      "unlock": "افتح العالم"
+    },
+    "bn-BD": {
+      "support": "সহায়তা",
+      "restore": "ক্রয় পুনরুদ্ধার করুন",
+      "privacy": "গোপনীয়তা নীতি",
+      "language": "ভাষা",
+      "today": "আজকের ধাঁধা",
+      "unlock": "বিশ্বের তালা খুলুন"
+    },
+    "ca": {
+      "support": "Assistència",
+      "restore": "Restaura la compra",
+      "privacy": "Política de privadesa",
+      "language": "Idioma",
+      "today": "Repte del dia",
+      "unlock": "Desbloqueja el món"
+    },
+    "cs": {
+      "support": "Podpora",
+      "restore": "Obnovit nákup",
+      "privacy": "Zásady ochrany osobních údajů",
+      "language": "Jazyk",
+      "today": "Hádanka dne",
+      "unlock": "Odemknout svět"
+    },
+    "da": {
+      "support": "Support",
+      "restore": "Gendan køb",
+      "privacy": "Privatlivspolitik",
+      "language": "Sprog",
+      "today": "Dagens quiz",
+      "unlock": "Lås op for verden"
+    },
+    "de-DE": {
+      "support": "Support",
+      "restore": "Kauf wiederherstellen",
+      "privacy": "Datenschutzerklärung",
+      "language": "Sprache",
+      "today": "Tagesrätsel",
+      "unlock": "Welt freischalten"
+    },
+    "el": {
+      "support": "Υποστήριξη",
+      "restore": "Επαναφορά της αγοράς",
+      "privacy": "Πολιτική απορρήτου",
+      "language": "Γλώσσα",
+      "today": "Ο γρίφος της ημέρας",
+      "unlock": "Ξεκλειδώστε τον κόσμο"
+    },
+    "en-AU": {
+      "support": "Support",
+      "restore": "Restore purchase",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "today": "Today’s puzzle",
+      "unlock": "Unlock the World"
+    },
+    "en-CA": {
+      "support": "Support",
+      "restore": "Restore purchase",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "today": "Today’s puzzle",
+      "unlock": "Unlock the World"
+    },
+    "en-GB": {
+      "support": "Support",
+      "restore": "Restore purchase",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "today": "Today’s puzzle",
+      "unlock": "Unlock the World"
+    },
+    "en-US": {
+      "support": "Support",
+      "restore": "Restore purchase",
+      "privacy": "Privacy Policy",
+      "language": "Language",
+      "today": "Today’s puzzle",
+      "unlock": "Unlock the World"
+    },
+    "es-ES": {
+      "support": "Soporte",
+      "restore": "Restaurar compra",
+      "privacy": "Política de privacidad",
+      "language": "Idioma",
+      "today": "Reto de hoy",
+      "unlock": "Desbloquea el mundo"
+    },
+    "es-MX": {
+      "support": "Soporte",
+      "restore": "Restaurar la compra",
+      "privacy": "Política de privacidad",
+      "language": "Idioma",
+      "today": "Reto de hoy",
+      "unlock": "Desbloquea el mundo"
+    },
+    "fi": {
+      "support": "Tuki",
+      "restore": "Palauta osto",
+      "privacy": "Tietosuojakäytäntö",
+      "language": "Kieli",
+      "today": "Päivän pulma",
+      "unlock": "Avaa maailma"
+    },
+    "fr-CA": {
+      "support": "Assistance",
+      "restore": "Restaurer l’achat",
+      "privacy": "Politique de confidentialité",
+      "language": "Langue",
+      "today": "Défi du jour",
+      "unlock": "Déverrouiller le monde"
+    },
+    "fr-FR": {
+      "support": "Assistance",
+      "restore": "Restaurer l’achat",
+      "privacy": "Politique de confidentialité",
+      "language": "Langue",
+      "today": "Défi du jour",
+      "unlock": "Débloquer le monde"
+    },
+    "gu-IN": {
+      "support": "સહાય",
+      "restore": "ખરીદી પુનઃસંગ્રહો",
+      "privacy": "ગોપનીયતા નીતિ",
+      "language": "ભાષા",
+      "today": "આજનો કોયડો",
+      "unlock": "દુનિયાનું તાળુ ખોલો"
+    },
+    "he": {
+      "support": "תמיכה",
+      "restore": "שחזר את הרכישה",
+      "privacy": "מדיניות פרטיות",
+      "language": "שפה",
+      "today": "חידת היום",
+      "unlock": "פתחו את העולם"
+    },
+    "hi": {
+      "support": "सहायता",
+      "restore": "खरीदारी बहाल करें",
+      "privacy": "गोपनीयता नीति",
+      "language": "भाषा",
+      "today": "आज की पहेली",
+      "unlock": "दुनिया अनलॉक करें"
+    },
+    "hr": {
+      "support": "Podrška",
+      "restore": "Obnovi kupnju",
+      "privacy": "Pravila o privatnosti",
+      "language": "Jezik",
+      "today": "Dnevni kviz",
+      "unlock": "Otključaj svijet"
+    },
+    "hu": {
+      "support": "Támogatás",
+      "restore": "A vásárlás visszaállítása",
+      "privacy": "Adatvédelmi tájékoztató",
+      "language": "Nyelv",
+      "today": "A nap rejtvénye",
+      "unlock": "Nyisd ki a világot"
+    },
+    "id": {
+      "support": "Dukungan",
+      "restore": "Pulihkan pembelian",
+      "privacy": "Kebijakan Privasi",
+      "language": "Bahasa",
+      "today": "Teka-teki hari ini",
+      "unlock": "Buka Dunia"
+    },
+    "it": {
+      "support": "Assistenza",
+      "restore": "Ripristina acquisto",
+      "privacy": "Informativa sulla privacy",
+      "language": "Lingua",
+      "today": "Sfida del giorno",
+      "unlock": "Sblocca il mondo"
+    },
+    "ja": {
+      "support": "サポート",
+      "restore": "購入を復元",
+      "privacy": "プライバシーポリシー",
+      "language": "言語",
+      "today": "今日のクイズ",
+      "unlock": "世界をアンロック"
+    },
+    "kn-IN": {
+      "support": "ಬೆಂಬಲ",
+      "restore": "ಖರೀದಿಯನ್ನು ಮರಳಿ ಸ್ಥಾಪಿಸು",
+      "privacy": "ಗೌಪ್ಯತಾ ನೀತಿ",
+      "language": "ಭಾಷೆ",
+      "today": "ಇಂದಿನ ಒಗಟು",
+      "unlock": "ವಿಶ್ವವನ್ನು ಅನ್ ಲಾಕ್ ಮಾಡು"
+    },
+    "ko": {
+      "support": "지원",
+      "restore": "구매 복원",
+      "privacy": "개인정보 처리방침",
+      "language": "언어",
+      "today": "오늘의 퀴즈",
+      "unlock": "세계 잠금 해제"
+    },
+    "ml-IN": {
+      "support": "സഹായം",
+      "restore": "വാങ്ങല്‍ പുനഃസ്ഥാപിക്കുക",
+      "privacy": "സ്വകാര്യതാ നയം",
+      "language": "ഭാഷ",
+      "today": "ഇന്നത്തെ കടങ്കഥ",
+      "unlock": "ലോകം തുറക്കുക"
+    },
+    "mr-IN": {
+      "support": "सहाय्य",
+      "restore": "खरेदी पुनर्स्थापित करा",
+      "privacy": "गोपनीयता धोरण",
+      "language": "भाषा",
+      "today": "आजचे कोडे",
+      "unlock": "जगाचे कुलूप उघडा"
+    },
+    "ms": {
+      "support": "Sokongan",
+      "restore": "Pulihkan pembelian",
+      "privacy": "Dasar Privasi",
+      "language": "Bahasa",
+      "today": "Teka-teki hari ini",
+      "unlock": "Buka Dunia"
+    },
+    "nl-NL": {
+      "support": "Ondersteuning",
+      "restore": "Aankoop herstellen",
+      "privacy": "Privacybeleid",
+      "language": "Taal",
+      "today": "Puzzel van vandaag",
+      "unlock": "Ontgrendel de wereld"
+    },
+    "no": {
+      "support": "Kundestøtte",
+      "restore": "Gjenopprett kjøp",
+      "privacy": "Personvernerklæring",
+      "language": "Språk",
+      "today": "Dagens quiz",
+      "unlock": "Lås opp verden"
+    },
+    "or-IN": {
+      "support": "ସହାୟତା",
+      "restore": "କ୍ରୟକୁ ପୁନଃସ୍ଥାପନ କରନ୍ତୁ",
+      "privacy": "ଗୋପନୀୟତା ନୀତି",
+      "language": "ଭାଷା",
+      "today": "ଆଜିର ପହେଳି",
+      "unlock": "ବିଶ୍ୱକୁ ଅନଲକ୍ କରନ୍ତୁ"
+    },
+    "pa-IN": {
+      "support": "ਸਹਾਇਤਾ",
+      "restore": "ਖਰੀਦ ਬਹਾਲ ਕਰੋ",
+      "privacy": "ਪਰਦੇਦਾਰੀ ਨੀਤੀ",
+      "language": "ਭਾਸ਼ਾ",
+      "today": "ਅੱਜ ਦੀ ਬੁਝਾਰਤ",
+      "unlock": "ਦੁਨੀਆ ਖੋਲ੍ਹੋ"
+    },
+    "pl": {
+      "support": "Pomoc",
+      "restore": "Przywróć zakup",
+      "privacy": "Polityka prywatności",
+      "language": "Język",
+      "today": "Zagadka dnia",
+      "unlock": "Odblokuj świat"
+    },
+    "pt-BR": {
+      "support": "Suporte",
+      "restore": "Restaurar compra",
+      "privacy": "Política de privacidade",
+      "language": "Idioma",
+      "today": "Desafio do dia",
+      "unlock": "Desbloquear o mundo"
+    },
+    "pt-PT": {
+      "support": "Apoio ao utilizador",
+      "restore": "Restaurar a compra",
+      "privacy": "Política de privacidade",
+      "language": "Idioma",
+      "today": "Desafio do dia",
+      "unlock": "Desbloquear o mundo"
+    },
+    "ro": {
+      "support": "Asistență",
+      "restore": "Restaurați achiziția",
+      "privacy": "Politică de confidențialitate",
+      "language": "Limbă",
+      "today": "Enigma zilei",
+      "unlock": "Deblochează lumea"
+    },
+    "ru": {
+      "support": "Поддержка",
+      "restore": "Восстановить покупку",
+      "privacy": "Политика конфиденциальности",
+      "language": "Язык",
+      "today": "Загадка дня",
+      "unlock": "Разблокируйте мир"
+    },
+    "sk": {
+      "support": "Podpora",
+      "restore": "Obnoviť nákup",
+      "privacy": "Zásady ochrany osobných údajov",
+      "language": "Jazyk",
+      "today": "Hádanka dňa",
+      "unlock": "Odomknúť svet"
+    },
+    "sl-SI": {
+      "support": "Podpora",
+      "restore": "Obnovi nakup",
+      "privacy": "Pravilnik o zasebnosti",
+      "language": "Jezik",
+      "today": "Uganka dneva",
+      "unlock": "Odkleni svet"
+    },
+    "sv": {
+      "support": "Support",
+      "restore": "Återställ köp",
+      "privacy": "Integritetspolicy",
+      "language": "Språk",
+      "today": "Dagens quiz",
+      "unlock": "Lås upp världen"
+    },
+    "ta-IN": {
+      "support": "உதவி",
+      "restore": "வாங்குதலை மீட்டெடு",
+      "privacy": "தனியுரிமைக் கொள்கை",
+      "language": "மொழி",
+      "today": "இன்றைய புதிர்",
+      "unlock": "உலகத்தைத் திற"
+    },
+    "te-IN": {
+      "support": "సహాయం",
+      "restore": "కొనుగోలును తిరిగివుంచుము",
+      "privacy": "గోప్యతా విధానం",
+      "language": "భాష",
+      "today": "నేటి పజిల్",
+      "unlock": "ప్రపంచాన్ని అన్‌లాక్ చేయండి"
+    },
+    "th": {
+      "support": "ความช่วยเหลือ",
+      "restore": "เรียกคืนการซื้อ",
+      "privacy": "นโยบายความเป็นส่วนตัว",
+      "language": "ภาษา",
+      "today": "ปริศนาประจำวัน",
+      "unlock": "ปลดล็อกโลก"
+    },
+    "tr": {
+      "support": "Destek",
+      "restore": "Alışverişi geri yükle",
+      "privacy": "Gizlilik Politikası",
+      "language": "Dil",
+      "today": "Günün bulmacası",
+      "unlock": "Dünyanın Kilidini Aç"
+    },
+    "uk": {
+      "support": "Підтримка",
+      "restore": "Відновити покупку",
+      "privacy": "Політика конфіденційності",
+      "language": "Мова",
+      "today": "Виклик дня",
+      "unlock": "Розблокувати світ"
+    },
+    "ur-PK": {
+      "support": "معاونت",
+      "restore": "خريداري واپس لائیں",
+      "privacy": "رازداری کی پالیسی",
+      "language": "زبان",
+      "today": "آج کی پہیلی",
+      "unlock": "دنيا کو کوليں"
+    },
+    "vi": {
+      "support": "Hỗ trợ",
+      "restore": "Khôi phục giao dịch mua",
+      "privacy": "Chính sách quyền riêng tư",
+      "language": "Ngôn ngữ",
+      "today": "Câu đố hôm nay",
+      "unlock": "Mở khóa thế giới"
+    },
+    "zh-Hans": {
+      "support": "支持",
+      "restore": "恢复购买",
+      "privacy": "隐私政策",
+      "language": "语言",
+      "today": "今日挑战",
+      "unlock": "解锁世界"
+    },
+    "zh-Hant": {
+      "support": "支援",
+      "restore": "恢復購買",
+      "privacy": "隱私權政策",
+      "language": "語言",
+      "today": "今日挑戰",
+      "unlock": "解鎖世界"
+    }
+  },
+  "sourceNote": "Support, purchase and game labels come from the app. Language is the label for this website’s picker."
+}

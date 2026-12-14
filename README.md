@@ -27,3 +27,5 @@ Storefront choices on verified portfolio pages come from `apps/storefronts.json`
 For a hand-authored app page, register its canonical path and App Store link in `STANDALONE_APP_PAGES` in `scripts/build_catalog.py`. The sitemap generator and catalog checker both use that list.
 
 Run `python scripts/build_catalog.py` then `python scripts/check_catalog.py`. Commit the catalog, generated `index.html`, and generated app detail pages together. Serving is still buildless: no runtime JavaScript or framework needed. Test desktop and narrow phone widths before publication.
+
+Flag Detective support uses `flag-detective/support-copy.tsv` and the app labels recorded in `flag-detective/support-labels.json`. Run `python scripts/build_flag_detective_support.py` after editing either file and commit the regenerated pages. `python scripts/build_flag_detective_support.py --check` verifies the fallback and all 50 locale pages.
