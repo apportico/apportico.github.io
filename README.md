@@ -45,3 +45,5 @@ Midnight Bakery support uses `midnight-bakery/support-copy.tsv` and app labels v
 Puppy Hours support uses `puppy-hours/support-copy.tsv` and labels checked against the signed iOS and Mac builds in `puppy-hours/support-labels.json`. Run `python scripts/build_puppy_hours_support.py` after changing either source. The `--check` option verifies the current link and all 50 locale pages.
 
 Candle Gremlins support uses `candle-gremlins/support-copy.tsv` and the verified Apple TV labels in `candle-gremlins/support-labels.json`. Run `python scripts/build_candle_gremlins_support.py` after changing either source. The `--check` option also verifies the legacy Pocket Poltergeist support redirect.
+
+Night Garden support uses `night-garden/support-copy.tsv` and the app labels in `night-garden/support-labels.json`. Run `python scripts/build_night_garden_support.py` after changing either source. Run it with `--check` to verify all 50 locale pages and the existing support URL.
