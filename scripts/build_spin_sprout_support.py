@@ -3,6 +3,8 @@ import json
 from pathlib import Path
 import sys
 
+from locale_support import support_heading
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SUPPORT = ROOT / "spin-sprout"
@@ -34,6 +36,7 @@ def page(locale, copy, policies, *, fallback=False):
     lang = language_tag(locale)
     direction = "rtl" if locale in RTL else "ltr"
     title = f'{row["support"]} · Spin Sprout'
+    title_markup = support_heading(title, "Spin Sprout", row["support"], direction)
     policy_locale = locale if locale in policies else "en-US"
     english_notice = ' <span lang="en" dir="ltr">(English)</span>' if not locale.startswith("en-") and policy_locale == "en-US" else ""
     links = []
@@ -68,7 +71,7 @@ def page(locale, copy, policies, *, fallback=False):
 <body>
 <nav><a href="{base_path}index.html">Spin Sprout</a><a href="{base_path}{policy_locale}/privacy.html">{escape(row['privacy'])}{english_notice}</a></nav>
 <main>
-<h1>{escape(title)}</h1>
+<h1>{title_markup}</h1>
 <details class="support-languages">
   <summary>{escape(row['language'])} · <span dir="auto">{escape(row['languageName'])}</span></summary>
   <nav aria-label="{escape(row['language'])}"><ul>{choices}</ul></nav>

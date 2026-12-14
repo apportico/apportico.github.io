@@ -12,3 +12,16 @@ a:focus-visible, summary:focus-visible { outline: 3px solid #08646b; outline-off
 .support-languages a { display: flex; align-items: center; min-block-size: 2.75rem; padding-block: .35rem; overflow-wrap: anywhere; }
 .support-languages a[aria-current="page"] { font-weight: 700; }
 .support-platform { display: inline-block; font-size: .88rem; font-weight: 500; opacity: .8; }
+
+html[dir="rtl"] h1 bdi,
+html[dir="rtl"] h1 .support-heading-label {
+  display: block;
+}
+
+html[dir="rtl"] h1 bdi {
+  text-align: right;
+}
+
+html[dir="rtl"] h1 .support-heading-label {
+  font-size: 0.72em;
+}

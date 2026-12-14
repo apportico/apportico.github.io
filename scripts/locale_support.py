@@ -13,12 +13,19 @@ def tag_for(locale):
     return "nb" if locale == "no" else locale
 
 
+def support_heading(title, app_name, label, direction):
+    if direction != "rtl":
+        return escape(title)
+    return f'<bdi dir="auto">{escape(app_name)}</bdi> <span class="support-heading-label">{escape(label)}</span>'
+
+
 def support_page(locale, labels, app_name, public_url, sections, contact, *,
                  default_path="support.html", privacy_path="privacy.html", app_path=None, footer_links=(), fallback=False):
     row = labels[locale]
     lang = tag_for(locale)
     direction = "rtl" if locale in RTL else "ltr"
     title = f'{app_name} · {row["support"]}'
+    title_markup = support_heading(title, app_name, row["support"], direction)
     base = ("../" if "/" in default_path else "./") if fallback else "../"
     privacy_href = base + privacy_path
     product_link = f'<a href="{escape(base + app_path)}">{escape(app_name)}</a> · ' if app_path else ""
@@ -50,7 +57,7 @@ def support_page(locale, labels, app_name, public_url, sections, contact, *,
 {browser_language}</head>
 <body>
 <main>
-<h1>{escape(title)}</h1>
+<h1>{title_markup}</h1>
 <details class="support-languages">
   <summary>{escape(row["language"])} · <span dir="auto">{escape(row["languageName"])}</span></summary>
   <nav aria-label="{escape(row["language"])}"><ul>{"\n".join(links)}</ul></nav>
