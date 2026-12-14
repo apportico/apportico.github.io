@@ -12,3 +12,19 @@ h1, h2 { line-height: 1.2; }
 h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 1.5rem 0; }
 h2 { font-size: 1.17rem; margin-top: 2rem; }
 a { color: #315b43; text-underline-offset: .18em; }
+
+.language-picker {
+  background: #fff;
+  border: 1px solid #d7dfd8;
+  border-radius: .6rem;
+  margin-block-end: 1.5rem;
+  padding: .65rem .95rem;
+}
+.language-picker summary { cursor: pointer; }
+.language-picker nav { border: 0; max-block-size: 20rem; overflow: auto; padding-block: .5rem 0; }
+.language-picker ul { list-style: none; padding: 0; margin: 0; }
+.language-picker a { display: block; padding: .26rem .3rem; }
+.language-picker a[aria-current] { font-weight: 650; }
+main > nav { text-align: end; }
+main ul { padding-inline-start: 1.3rem; }
+main a { overflow-wrap: anywhere; }

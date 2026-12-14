@@ -49,3 +49,5 @@ Candle Gremlins support uses `candle-gremlins/support-copy.tsv` and the verified
 Night Garden support uses `night-garden/support-copy.tsv` and the app labels in `night-garden/support-labels.json`. Run `python scripts/build_night_garden_support.py` after changing either source. Run it with `--check` to verify all 50 locale pages and the existing support URL.
 
 Last Fare support uses `last-fare/support-copy.tsv` and the verified English game-language disclosures in `last-fare/support-labels.json`. Run `python scripts/build_last_fare_support.py` after either source changes. Run it with `--check` to verify the 50 locale pages and the existing support URL.
+
+Woodland support and privacy use `woodland/help-copy.tsv` and the build 4 strings in `woodland/help-labels.json`. Run `python scripts/build_woodland_help.py` to regenerate all 50 locale pairs. `--check` verifies them and the original support and privacy URLs.
