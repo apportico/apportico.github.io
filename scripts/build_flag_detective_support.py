@@ -20,7 +20,8 @@ def read_copy():
     with (SUPPORT / "support-copy.tsv").open(encoding="utf-8", newline="") as stream:
         rows = list(DictReader(stream, delimiter="\t"))
     copy = {row.pop("locale"): row for row in rows}
-    if len(copy) != len(rows) or any(not all(row.values()) or set(row) != {"language", "play", "purchase", "gameCenter"}
+    if len(copy) != len(rows) or any(not all(row.values()) or set(row) != {
+                                        "language", "play", "purchase", "gameCenter", "atlasHeading", "atlas"}
                                     for row in copy.values()):
         raise ValueError("Incomplete or duplicate Flag Detective support copy")
     for locale, language in REGIONAL_ENGLISH.items():
@@ -71,6 +72,10 @@ def page(locale, copy, labels, *, fallback=False):
   <section>
     <h2>{escape(label['today'])}</h2>
     <p>{escape(row['play'])}</p>
+  </section>
+  <section id="atlas-regions">
+    <h2>{escape(row['atlasHeading'])}</h2>
+    <p>{escape(row['atlas'])}</p>
   </section>
   <section>
     <h2>{escape(label['unlock'])}</h2>
