@@ -1,0 +1,13 @@
+:root {
+  color-scheme: light dark;
+  color: #223047;
+  color: light-dark(#223047, #e7ecf4);
+  background: #f7f8fb;
+  background: light-dark(#f7f8fb, #141923);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+body { margin: 0; }
+main { max-width: 42rem; margin: 3rem auto; padding-inline: 1.15rem; }
+h1, h2 { font-family: ui-serif, Georgia, serif; line-height: 1.15; }
+h2 { margin-top: 2rem; }
+a { color: #294873; color: light-dark(#294873, #b0c8ec); text-underline-offset: .17em; }
