@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  background: #f7f7f7;
+  color: #23232c;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  margin: clamp(3rem, 12vw, 8rem) auto;
+  padding: 0 1.5rem;
+  max-width: 42rem;
+}
+
+h1 {
+  margin: 1.1rem 0;
+  font: clamp(2.2rem, 7vw, 4.5rem) Baskerville, Georgia, serif;
+  line-height: 1.02;
+}
+
+p {
+  max-width: 60ch;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+h1,
+p {
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: #853a21;
+  text-underline-offset: .18em;
+}
+
+a:focus-visible {
+  outline: 2px solid #853a21;
+  outline-offset: 4px;
+}
+
+footer {
+  margin: 2rem 0;
+  font-size: .86rem;
+}
+
+.language-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-inline-end: 1rem;
+}
+
+.languages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .25rem 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.languages a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+section[id] {
+  scroll-margin-top: 1.5rem;
+}
+
+#privacy,
+#privacy:target ~ #support {
+  display: none;
+}
+
+#privacy:target {
+  display: block;
+}
