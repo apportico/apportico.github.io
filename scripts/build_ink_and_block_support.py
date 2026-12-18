@@ -46,7 +46,7 @@ def local_page(locale, guide, labels, *, fallback=False):
     ]
     return support_page(
         locale, labels, "Ink & Block", PUBLIC_URL, sections, guide["contact"],
-        default_path=DEFAULT_PATH, privacy_path=PRIVACY_PATH, fallback=fallback,
+        default_path=DEFAULT_PATH, privacy_path=f"{locale}/privacy.html", privacy_in_english=False, fallback=fallback,
     )
 
 

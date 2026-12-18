@@ -77,7 +77,7 @@ def paragraphs(slug, app, locale, text, label):
 
 
 def page(slug, app, locale, labels, copy, *, entry=False, body=None, support_path="support.html",
-         support_locale=None, default_policy_path="privacy.html", entry_path=None):
+         support_locale=None, default_policy_path="privacy.html", entry_path=None, app_path=None):
     label = labels[locale]
     direction = "rtl" if locale in RTL else "ltr"
     title = f'{app["app"]} · {label["privacy"]}'
@@ -101,7 +101,9 @@ def page(slug, app, locale, labels, copy, *, entry=False, body=None, support_pat
     script = '  <script src="/apps/support-language.js" defer></script>\n' if entry else ""
     if body is None:
         body = paragraphs(slug, app, locale, copy, label)
-    app_link = f'<a href="/{slug}/">{escape(app["app"])}</a> · ' if slug != "tight-spot" else ""
+    if app_path is None:
+        app_path = "" if slug == "tight-spot" else f"/{slug}/"
+    app_link = f'<a href="{escape(app_path)}">{escape(app["app"])}</a> · ' if app_path else ""
     support_label = f'{app["app"]} Support' if slug == "tight-spot" and locale.startswith("en-") else label["support"]
     return f"""<!doctype html>
 <html lang="{tag_for(locale)}" dir="{direction}">

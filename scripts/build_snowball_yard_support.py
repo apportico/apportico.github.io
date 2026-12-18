@@ -42,7 +42,7 @@ def page(locale, guide, labels, *, fallback=False):
     ]
     return support_page(
         locale, labels, "Snowball Yard", PUBLIC_URL, sections, guide["contact"],
-        default_path=DEFAULT_PATH, privacy_path=PRIVACY_PATH, app_path="en/index.html", fallback=fallback,
+        default_path=DEFAULT_PATH, privacy_path=f"{locale}/privacy.html", privacy_in_english=False, app_path="en/index.html", fallback=fallback,
     )
 
 

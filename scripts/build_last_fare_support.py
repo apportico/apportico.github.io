@@ -30,7 +30,8 @@ def page(locale, guide, labels, *, fallback=False):
         (guide["start"], (guide["play"],)),
         (guide["purchaseTitle"], (guide["purchase"],)),
     ]
-    return support_page(locale, labels, "Last Fare", PUBLIC_URL, sections, guide["contact"], fallback=fallback)
+    return support_page(locale, labels, "Last Fare", PUBLIC_URL, sections, guide["contact"],
+                        privacy_path=f"{locale}/privacy.html", privacy_in_english=False, fallback=fallback)
 
 
 def build(*, check=False):
