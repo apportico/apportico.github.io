@@ -50,7 +50,7 @@ def page(locale, guide, labels, *, fallback=False):
             sections.append((f'Mac · {mac[heading]}', (guide[section].format_map(mac),)))
     return support_page(
         locale, labels, "Puppy Hours", PUBLIC_URL, sections, guide["contact"],
-        default_path=DEFAULT_PATH, privacy_path=PRIVACY_PATH, fallback=fallback,
+        default_path=DEFAULT_PATH, privacy_path=f"{locale}/privacy.html", privacy_in_english=False, fallback=fallback,
     )
 
 
