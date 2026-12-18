@@ -48,7 +48,7 @@ def page(locale, copy, labels, *, fallback=False):
                        f'dir="auto"{selection}>{escape(value["language"])}</a></li>')
     choices = "\n".join(choices)
     browser_language = '  <script src="support-language.js" defer></script>\n' if fallback else ""
-    privacy_language = ' <span lang="en" dir="ltr">(English)</span>' if not locale.startswith("en-") else ""
+    privacy_href = "./en-US/privacy.html" if fallback else "privacy.html"
     return f'''<!doctype html>
 <html lang="{lang}" dir="{direction}">
 <head>
@@ -63,7 +63,7 @@ def page(locale, copy, labels, *, fallback=False):
 {browser_language}</head>
 <body>
 <main>
-  <header><a href="/">Apportico</a><a href="{relative_root}privacy.html">{escape(label['privacy'])}{privacy_language}</a></header>
+  <header><a href="/">Apportico</a><a href="{privacy_href}">{escape(label['privacy'])}</a></header>
   <h1>Flag Detective</h1>
   <details class="support-languages">
     <summary>{escape(label['language'])} · <span dir="auto">{escape(row['language'])}</span></summary>
@@ -89,7 +89,7 @@ def page(locale, copy, labels, *, fallback=False):
     <h2>{escape(label['support'])}</h2>
     <p><a href="mailto:daniele@duck.com?subject=Flag%20Detective%20support" dir="ltr">daniele@duck.com</a></p>
   </section>
-  <footer><span>© 2026 Daniele Zanni</span><a href="{relative_root}privacy.html">{escape(label['privacy'])}{privacy_language}</a></footer>
+  <footer><span>© 2026 Daniele Zanni</span><a href="{privacy_href}">{escape(label['privacy'])}</a></footer>
 </main>
 </body>
 </html>
