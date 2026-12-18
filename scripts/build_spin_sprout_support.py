@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import sys
 
+from build_spin_sprout_privacy import build as build_privacy
 from locale_support import support_heading
 
 
@@ -87,6 +88,7 @@ def page(locale, copy, policies, *, fallback=False):
 
 
 def build(*, check=False):
+    build_privacy(check=check)
     copy = json.loads((SUPPORT / "support-copy.json").read_text(encoding="utf-8"))["locales"]
     required = {"support", "privacy", "language", "languageName", "contact", *(title for title, _ in SECTIONS),
                 *(key for _, keys in SECTIONS for key in keys)}
