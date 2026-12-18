@@ -45,6 +45,7 @@ def local_page(locale, guide, labels, *, fallback=False):
     ]
     return support_page(
         locale, labels, "Basketball Streaks", PUBLIC_URL, sections, guide["contact"],
+        privacy_path=f"{locale}/privacy.html", privacy_in_english=False,
         app_path="../apps/basketball-streaks/", footer_links=((TERMS, label["terms"]),), fallback=fallback,
     )
 

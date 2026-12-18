@@ -51,3 +51,5 @@ Night Garden support and privacy use `night-garden/support-copy.tsv`, `night-gar
 Last Fare support uses `last-fare/support-copy.tsv` and the verified English game-language disclosures in `last-fare/support-labels.json`. Run `python scripts/build_last_fare_support.py` after either source changes. Run it with `--check` to verify the 50 locale pages and the existing support URL.
 
 Woodland support and privacy use `woodland/help-copy.tsv` and the build 4 strings in `woodland/help-labels.json`. Run `python scripts/build_woodland_help.py` to regenerate all 50 locale pairs. `--check` verifies them and the original support and privacy URLs.
+
+Basketball Streaks support and privacy pages use `basketball-streaks/support-copy.tsv`, `support-labels.json` and `privacy-copy.tsv`. Run `python scripts/build_basketball_streaks_privacy.py` and `python scripts/build_basketball_streaks_support.py` to regenerate the pages. Use `--check` with both scripts to verify all 50 locales and the existing App Store URLs.
