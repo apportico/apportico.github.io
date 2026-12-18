@@ -4,6 +4,7 @@ from pathlib import Path
 from string import Formatter
 import sys
 
+from build_night_garden_privacy import pages as privacy_pages
 from locale_support import path_for, support_page
 
 
@@ -44,7 +45,8 @@ def page(locale, guide, labels, *, fallback=False):
         (f'Apple TV · {label["restore"]}', (guide["restore"].format_map(label), label["tvBilling"])),
     ]
     return support_page(
-        locale, labels, "Night Garden", PUBLIC_URL, sections, guide["contact"], fallback=fallback,
+        locale, labels, "Night Garden", PUBLIC_URL, sections, guide["contact"],
+        fallback=fallback, privacy_path=f"{locale}/privacy.html", privacy_in_english=False,
     )
 
 
@@ -63,6 +65,7 @@ def build(*, check=False):
             raise ValueError(f"Missing support asset: {asset.relative_to(ROOT)}")
     pages = {DIRECTORY / path_for(locale): page(locale, guide, labels) for locale, guide in guides.items()}
     pages[DIRECTORY / "support.html"] = page("en-US", guides["en-US"], labels, fallback=True)
+    pages.update(privacy_pages(labels))
     for path, content in pages.items():
         if check:
             if not path.is_file() or path.read_text(encoding="utf-8") != content:
@@ -70,7 +73,7 @@ def build(*, check=False):
         else:
             path.parent.mkdir(exist_ok=True)
             path.write_text(content, encoding="utf-8")
-    print(f"Verified {len(guides)} Night Garden locale pages and the original Support URL.")
+    print(f"Verified {len(guides)} Night Garden support and privacy pairs and their original URLs.")
 
 
 if __name__ == "__main__":
