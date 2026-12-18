@@ -59,3 +59,5 @@ Tight Spot, Candle Gremlins, and The Great Cheese Heist privacy pages use `apps/
 Run `python scripts/build_additional_privacy.py` to regenerate the privacy pages for Flag Detective, Midnight Bakery, Counterlift, and Rooftop Rain Garden. The English source policies and existing English entry pages are in `apps/additional-privacy-originals.json`. Counterlift and Rain Garden regional routes reuse the existing translated policy text. Use `--check` to verify generated files.
 
 Run `python scripts/build_story_puzzle_privacy.py` to regenerate the privacy pages for Last Fare, Snowball Yard, Ink & Block, and The Quiet Wild. The source files are `apps/story-puzzle-policy-copy.tsv` and `apps/story-puzzle-privacy-english.json`. Use `--check` to verify all 50 locales and the link already saved with Apple for each app.
+
+Run `python scripts/build_puppy_hours_privacy.py` after editing the translation table `puppy-hours/privacy-copy.tsv` or the original English copy in `puppy-hours/privacy-english.json`. Use `--check` to verify all 50 policy locales and the URL already saved in App Store Connect.
