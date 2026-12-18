@@ -76,15 +76,16 @@ def paragraphs(slug, app, locale, text, label):
     return "\n".join(f"<p>{value}</p>" for value in body)
 
 
-def page(slug, app, locale, labels, copy, *, entry=False):
+def page(slug, app, locale, labels, copy, *, entry=False, body=None, support_path="support.html",
+         support_locale=None, default_policy_path="privacy.html", entry_path=None):
     label = labels[locale]
     direction = "rtl" if locale in RTL else "ltr"
     title = f'{app["app"]} · {label["privacy"]}'
     heading = support_heading(title, app["app"], label["privacy"], direction)
     base = HOST + slug + "/"
-    entry_url = base + "privacy.html"
-    canonical = entry_url if entry else f"{base}{locale}/privacy.html"
-    support_url = f"{base}{locale}/support.html"
+    entry_url = base + default_policy_path
+    canonical = base + (entry_path or default_policy_path) if entry else f"{base}{locale}/privacy.html"
+    support_url = f"{base}{support_locale or locale}/{support_path}"
     alternatives = "\n".join(
         f'  <link rel="alternate" hreflang="{tag_for(code)}" href="{base}{code}/privacy.html">'
         for code in sorted(labels)
@@ -98,7 +99,8 @@ def page(slug, app, locale, labels, copy, *, entry=False):
         )
     menu = "\n".join(choices)
     script = '  <script src="/apps/support-language.js" defer></script>\n' if entry else ""
-    body = paragraphs(slug, app, locale, copy, label)
+    if body is None:
+        body = paragraphs(slug, app, locale, copy, label)
     app_link = f'<a href="/{slug}/">{escape(app["app"])}</a> · ' if slug != "tight-spot" else ""
     support_label = f'{app["app"]} Support' if slug == "tight-spot" and locale.startswith("en-") else label["support"]
     return f"""<!doctype html>
