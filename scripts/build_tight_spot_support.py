@@ -43,7 +43,8 @@ def local_page(locale, guide, labels, *, fallback=False):
         ("Game Center", (guide["records"].format_map(label),)),
     ]
     return support_page(
-        locale, labels, "Tight Spot", PUBLIC_URL, sections, guide["contact"], fallback=fallback,
+        locale, labels, "Tight Spot", PUBLIC_URL, sections, guide["contact"],
+        privacy_path=f"{locale}/privacy.html", privacy_in_english=False, fallback=fallback,
     )
 
 

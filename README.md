@@ -53,3 +53,5 @@ Last Fare support uses `last-fare/support-copy.tsv` and the verified English gam
 Woodland support and privacy use `woodland/help-copy.tsv` and the build 4 strings in `woodland/help-labels.json`. Run `python scripts/build_woodland_help.py` to regenerate all 50 locale pairs. `--check` verifies them and the original support and privacy URLs.
 
 Basketball Streaks support and privacy pages use `basketball-streaks/support-copy.tsv`, `support-labels.json` and `privacy-copy.tsv`. Run `python scripts/build_basketball_streaks_privacy.py` and `python scripts/build_basketball_streaks_support.py` to regenerate the pages. Use `--check` with both scripts to verify all 50 locales and the existing App Store URLs.
+
+Tight Spot, Candle Gremlins, and The Great Cheese Heist privacy pages use `apps/game-privacy-copy.tsv` and the existing English policy text in `apps/game-privacy-settings.json`. Run `python scripts/build_game_privacy.py` after editing either source, and use `--check` to verify all locales and their existing App Store addresses, including the Pocket Poltergeist alias. Regenerate the matching support pages with each game's support builder after editing support labels.
