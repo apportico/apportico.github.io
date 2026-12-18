@@ -37,7 +37,8 @@ def read_guides():
 def page(locale, guide, labels, *, fallback=False):
     row = labels[locale]
     sections = [(row[key], [guide[section].format_map(row)]) for section, key in HEADINGS.items()]
-    return support_page(locale, labels, "Field Atlas", PUBLIC_URL, sections, guide["contact"], fallback=fallback)
+    return support_page(locale, labels, "Field Atlas", PUBLIC_URL, sections, guide["contact"],
+                        privacy_path=f"{locale}/privacy.html", privacy_in_english=False, fallback=fallback)
 
 
 def build(*, check=False):

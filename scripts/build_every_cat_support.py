@@ -10,7 +10,6 @@ from locale_support import path_for, support_page
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORY = ROOT / "every-cat"
 PUBLIC_URL = "https://apportico.com/every-cat/"
-SPANISH = {"es-ES", "es-MX"}
 REGIONAL_ENGLISH = ("en-AU", "en-CA", "en-GB")
 GUIDE_FIELDS = {
     "offline": set(),
@@ -36,7 +35,6 @@ def read_guides():
 
 def local_page(locale, guide, labels, *, fallback=False, legacy_spanish=False):
     label = labels[locale]
-    spanish = locale in SPANISH
     sections = [
         (label["play"], (guide["start"].format_map(label), label["color"], label["hard"], label["views"], guide["offline"])),
         (label["purchases"], (label["offer"], guide["restore"].format_map(label))),
@@ -44,8 +42,8 @@ def local_page(locale, guide, labels, *, fallback=False, legacy_spanish=False):
     ]
     return support_page(
         locale, labels, "Every Cat", PUBLIC_URL, sections, guide["contact"],
-        default_path="", privacy_path="es/privacy.html" if spanish else "privacy.html",
-        privacy_in_english=not spanish, copyright_text="© 2026 Daniele Zanni",
+        default_path="", privacy_path=f"{locale}/privacy.html",
+        privacy_in_english=False, copyright_text="© 2026 Daniele Zanni",
         fallback=fallback, entry_path="es/" if legacy_spanish else None,
         language_family="es" if legacy_spanish else None,
     )
