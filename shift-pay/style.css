@@ -1,0 +1,10 @@
+html { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.6; }
+body { margin: 0; background: light-dark(#f5f6fa, #121a2a); color: light-dark(#17223a, #e9edf6); }
+main { max-inline-size: 42rem; margin: 0 auto; padding: clamp(1.2rem, 4vw, 3rem); }
+.brand { color: light-dark(#2656a5, #a0bdff); font-weight: 700; margin-block-end: .1rem; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.2; margin-block: 0 1.2rem; }
+a { color: light-dark(#194788, #a0bdff); overflow-wrap: anywhere; text-underline-offset: .18em; }
+li { margin-block: .35rem; }
+footer { margin-block-start: 2rem; border-block-start: 1px solid light-dark(#c7ced9, #455473); }
+footer ul { padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .15rem 1rem; }
+footer a { display: inline-block; padding-block: .45rem; }
