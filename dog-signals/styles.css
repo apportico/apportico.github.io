@@ -1,0 +1,29 @@
+:root {
+  color-scheme: light;
+  background: #f6f7f5;
+  color: #17211f;
+  font: 1.05rem/1.65 system-ui, sans-serif;
+}
+
+main {
+  max-width: 43rem;
+  margin: 3rem auto;
+  padding: 0 1.25rem;
+}
+
+h1, h2 {
+  line-height: 1.2;
+}
+
+h1 {
+  margin-top: 2rem;
+}
+
+h2 {
+  margin-top: 2rem;
+}
+
+a {
+  color: #0b5550;
+  text-underline-offset: .17em;
+}
