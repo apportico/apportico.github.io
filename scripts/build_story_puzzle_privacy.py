@@ -13,7 +13,7 @@ ASSETS = ROOT / "apps"
 APPLE = "https://www.apple.com/legal/privacy/"
 GAME_CENTER = "https://www.apple.com/legal/privacy/data/en/game-center/"
 FIELDS = {"last-fare": "last_data", "snowball-yard": "snow_data",
-          "ink-and-block": "ink_data", "quiet-wild": "wild_data"}
+          "quiet-wild": "wild_data"}
 PLACEHOLDERS = {"store": {"app", "data"}, "access": {"content"}, "snow_access": {"full"}}
 
 
@@ -45,9 +45,6 @@ def translated(slug, config, values, labels, contact):
     elif slug == "snowball-yard":
         paragraphs = [local, f'{restored} {escape(values["snow_access"].format(full=labels["full"]))}',
                       f'{escape(values["player_id"])} {escape(values["snow_center"])}{apple}']
-    elif slug == "ink-and-block":
-        paragraphs = [local, f'{restored} {escape(values["access"].format(content=labels["full"]))}',
-                      f'{escape(values["player_id"])}{apple}']
     else:
         paragraphs = [local, f'{escape(values["wild_center"])}{game_center}',
                       f'{restored} {escape(values["wild_access"])}{apple}']

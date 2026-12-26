@@ -44,7 +44,7 @@ under `screenshotUrls` and `appletvScreenshotUrls` where available.
 
 ## Released portfolio · 13 December 2026
 
-Added Flag Detective, Ink & Block, Every Cat, Field Atlas,
+Added Flag Detective, Every Cat, Field Atlas,
 MinuteLoom, and Puppy Hours from their live U.S. App Store
 listings. Each page uses the official 512-pixel icon and the first three iPhone
 screenshots from Apple’s public Lookup API. Device labels reflect the verified
