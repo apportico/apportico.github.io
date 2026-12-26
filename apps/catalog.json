@@ -127,41 +127,6 @@
     ]
   },
   {
-    "slug": "note-porch",
-    "name": "Note Porch",
-    "category": "UTILITIES",
-    "icon": "/apps/assets/6832109392.jpg",
-    "headline": "A little note.<br>Always in view.",
-    "description": "Keep useful notes close at hand with Home Screen and Lock Screen widgets. Choose one note or follow a daily plan.",
-    "store": "https://apps.apple.com/app/id6832109392",
-    "publisher": "Daniele Zanni",
-    "screenshot": "/apps/assets/6832109392-screen.jpg",
-    "label": "Notes on your screen",
-    "seo_title": "Sticky note widgets",
-    "use_cases": [
-      "Pin a sticky note to your Home or Lock Screen.",
-      "Rotate the displayed note using a daily plan."
-    ],
-    "screenshot_device": "iPhone",
-    "devices": [
-      "iPhone",
-      "iPad",
-      "Apple Watch"
-    ],
-    "gallery": [
-      {
-        "src": "/apps/assets/6832109392-screen-2.jpg",
-        "alt": "Note Porch on iPhone, screenshot 2"
-      },
-      {
-        "src": "/apps/assets/6832109392-screen-3.jpg",
-        "alt": "Note Porch on iPhone, screenshot 3"
-      }
-    ],
-    "support": "https://syymza.github.io/note-porch/support.html",
-    "privacy": "https://syymza.github.io/note-porch/privacy.html"
-  },
-  {
     "slug": "pivotile",
     "name": "Pivotile",
     "category": "GAMES",
@@ -255,39 +220,6 @@
       {
         "src": "/apps/assets/6833964231-screen-3.jpg",
         "alt": "Whisper Live on iPhone, screenshot 3"
-      }
-    ]
-  },
-  {
-    "slug": "walk-ledger",
-    "name": "WalkLedger",
-    "category": "PRODUCTIVITY",
-    "icon": "/apps/assets/6832005164.jpg",
-    "headline": "Walk the site.<br>Keep the record.",
-    "description": "Log project issues, notes, and before-and-after photos. Mark up images without altering the originals, then share your project as a PDF.",
-    "store": "https://apps.apple.com/app/id6832005164",
-    "publisher": "Daniele Zanni",
-    "screenshot": "/apps/assets/6832005164-screen.jpg",
-    "label": "Site walks & project records",
-    "seo_title": "Site inspections and punch lists",
-    "use_cases": [
-      "Record a site defect with an annotated photo.",
-      "Turn the inspection notes into a punch list and PDF report."
-    ],
-    "screenshot_device": "iPhone",
-    "devices": [
-      "iPhone",
-      "iPad",
-      "Apple Watch"
-    ],
-    "gallery": [
-      {
-        "src": "/apps/assets/6832005164-screen-2.jpg",
-        "alt": "WalkLedger on iPhone, screenshot 2"
-      },
-      {
-        "src": "/apps/assets/6832005164-screen-3.jpg",
-        "alt": "WalkLedger on iPhone, screenshot 3"
       }
     ]
   },
@@ -391,31 +323,6 @@
         "alt": "Shadow Cast on iPhone, screenshot 3"
       }
     ]
-  },
-  {
-    "slug": "done-and-dated",
-    "name": "Done & Dated",
-    "category": "PRODUCTIVITY",
-    "icon": "/apps/assets/6831260604.jpg",
-    "screenshot": "/apps/assets/6831260604-screen.jpg",
-    "seo_title": "Last-done tracker",
-    "headline": "Remember the last time you did something.",
-    "description": "Log chores, maintenance, and routines as you do them. See when each item was last done and how much time has passed.",
-    "store": "https://apps.apple.com/app/id6831260604",
-    "publisher": "Daniele Zanni",
-    "label": "Last-done tracker",
-    "use_cases": [
-      "Log a chore when you finish it.",
-      "Check how long it’s been since you last changed a filter or watered a plant."
-    ],
-    "support": "https://apportico.com/done-and-dated/",
-    "screenshot_device": "iPhone",
-    "devices": [
-      "iPhone",
-      "iPad",
-      "Apple Watch"
-    ],
-    "privacy": "https://apportico.com/done-and-dated/privacy.html"
   },
   {
     "slug": "snowball-yard",
@@ -693,39 +600,6 @@
     ]
   },
   {
-    "slug": "rain-garden",
-    "category": "GAMES",
-    "label": "Rainwater routing",
-    "seo_title": "Water-routing puzzle",
-    "headline": "Get each drop to the right plant.",
-    "description": "Rotate gutters and splitters on a city rooftop so every plant gets the right amount of rainwater.",
-    "use_cases": [
-      "Turn a gutter to send rain to a different planter.",
-      "Use the splitter’s next-outlet marker to work out where the next drop should go."
-    ],
-    "support": "/rain-garden/support.html",
-    "privacy": "/rain-garden/privacy.html",
-    "name": "Rooftop Rain Garden",
-    "icon": "/apps/assets/6834855770.jpg",
-    "screenshot": "/apps/assets/6834855770-screen.jpg",
-    "store": "https://apps.apple.com/app/id6834855770",
-    "publisher": "Daniele Zanni",
-    "screenshot_device": "iPhone",
-    "devices": [
-      "iPhone"
-    ],
-    "gallery": [
-      {
-        "src": "/apps/assets/6834855770-screen-2.jpg",
-        "alt": "Route rainwater to two pots on a rooftop"
-      },
-      {
-        "src": "/apps/assets/6834855770-screen-3.jpg",
-        "alt": "Solve a larger rooftop garden puzzle"
-      }
-    ]
-  },
-  {
     "slug": "ink-and-block",
     "category": "GAMES",
     "label": "Block printing puzzles",
@@ -892,41 +766,6 @@
       {
         "src": "/apps/assets/6837931761-screen-3.jpg",
         "alt": "The focus timer in Puppy Hours"
-      }
-    ]
-  },
-  {
-    "slug": "midnight-bakery",
-    "category": "GAMES",
-    "label": "Pastry tray puzzles",
-    "seo_title": "Gravity-based pastry puzzles",
-    "headline": "Send each pastry to the right box.",
-    "description": "Slide trays so gravity carries croissants, pies, and éclairs into matching orders in a late-night bakery.",
-    "use_cases": [
-      "Solve orders with shelves, switches, and linked trays.",
-      "Replay a puzzle for three stars or try the daily special."
-    ],
-    "support": "/midnight-bakery/support.html",
-    "privacy": "/midnight-bakery/privacy.html",
-    "name": "Midnight Bakery: Tray Puzzles",
-    "icon": "/apps/assets/6837791836.jpg",
-    "screenshot": "/apps/assets/6837791836-screen.jpg",
-    "store": "https://apps.apple.com/app/id6837791836",
-    "publisher": "Daniele Zanni",
-    "screenshot_device": "iPhone",
-    "devices": [
-      "iPhone",
-      "iPad",
-      "Apple TV"
-    ],
-    "gallery": [
-      {
-        "src": "/apps/assets/6837791836-screen-2.jpg",
-        "alt": "Midnight Bakery pastry tray puzzle on iPhone"
-      },
-      {
-        "src": "/apps/assets/6837791836-screen-3.jpg",
-        "alt": "An order to complete in Midnight Bakery"
       }
     ]
   }

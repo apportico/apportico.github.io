@@ -11,17 +11,15 @@ from build_game_privacy import page
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "apps"
-APPLE = "https://www.apple.com/legal/privacy/"
 GAME_CENTER = "https://www.apple.com/legal/privacy/data/en/game-center/"
-MIGRATED = {"counterlift": "Counterlift", "rain-garden": "Rain Garden"}
-NEW = {"flag-detective": "Flag Detective", "midnight-bakery": "Midnight Bakery"}
+MIGRATED = {"counterlift": "Counterlift"}
+NEW = {"flag-detective": "Flag Detective"}
 DISTINCT = {"es-MX", "fr-CA", "pt-BR", "pt-PT", "zh-Hans", "zh-Hant"}
 
 
 def labels_for(slug):
-    if slug in MIGRATED:
-        slug = "midnight-bakery"
-    labels = json.loads((ROOT / slug / "support-labels.json").read_text(encoding="utf-8"))["locales"]
+    source = ASSETS / f"{slug}-policy-labels.json" if slug in MIGRATED else ROOT / slug / "support-labels.json"
+    labels = json.loads(source.read_text(encoding="utf-8"))["locales"]
     if slug == "flag-detective":
         names = flag_support_copy()
         labels = {locale: label | {"languageName": names[locale]["language"]} for locale, label in labels.items()}
@@ -59,7 +57,7 @@ def existing_body(html):
 def migrated(slug, app, entry_sources):
     labels = labels_for(slug)
     directory = ROOT / slug
-    publish = "en/privacy.html" if slug == "rain-garden" else "privacy.html"
+    publish = "privacy.html"
     config = {"app": app}
     files = {}
     expected_sources = {runtime_code(locale) for locale in labels}
@@ -89,20 +87,14 @@ def migrated(slug, app, entry_sources):
 
 def translated_body(slug, row, support, privacy_label):
     mail = "mailto:daniele@duck.com?subject="
-    if slug == "flag-detective":
-        center_link = f'<a href="{GAME_CENTER}" hreflang="en">Game Center · {escape(privacy_label)}</a>'
-        contact = f'<a href="{mail}Flag%20Detective%20privacy" dir="ltr">daniele@duck.com</a>'
-        contents = [
-            escape(row["flag_local"]),
-            f'{escape(row["flag_center"])} {center_link}',
-            escape(row["flag_purchase"]),
-            f'{escape(row["flag_site"])} {escape(support)} {contact}',
-        ]
-    else:
-        apple_link = f'<a href="{APPLE}" hreflang="en">Apple · {escape(privacy_label)}</a>'
-        contact = f'<a href="{mail}Midnight%20Bakery%20privacy" dir="ltr">daniele@duck.com</a>'
-        contents = [escape(row["bakery_intro"]), escape(row["bakery_local"]),
-                    f'{escape(row["bakery_apple"])} {apple_link}', contact]
+    center_link = f'<a href="{GAME_CENTER}" hreflang="en">Game Center · {escape(privacy_label)}</a>'
+    contact = f'<a href="{mail}Flag%20Detective%20privacy" dir="ltr">daniele@duck.com</a>'
+    contents = [
+        escape(row["flag_local"]),
+        f'{escape(row["flag_center"])} {center_link}',
+        escape(row["flag_purchase"]),
+        f'{escape(row["flag_site"])} {escape(support)} {contact}',
+    ]
     return "\n".join(f"<p>{paragraph}</p>" for paragraph in contents)
 
 
@@ -123,7 +115,7 @@ def translated(slug, app, english, copy, contacts):
 
 def build(*, check=False):
     sources = json.loads((ASSETS / "additional-privacy-originals.json").read_text(encoding="utf-8"))
-    copy = read_tsv(ASSETS / "flag-and-bakery-privacy.tsv")
+    copy = read_tsv(ASSETS / "flag-detective-privacy.tsv")
     contacts = read_tsv(ASSETS / "game-privacy-copy.tsv")
     pages = {}
     for slug, name in NEW.items():
@@ -137,7 +129,7 @@ def build(*, check=False):
         else:
             path.parent.mkdir(exist_ok=True)
             path.write_text(html, encoding="utf-8")
-    print(f"Verified {len(pages)} generated policy pages and existing entry points for four apps.")
+    print(f"Verified {len(pages)} generated policy pages and existing entry points for two apps.")
 
 
 if __name__ == "__main__":
