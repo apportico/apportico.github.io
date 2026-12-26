@@ -12,9 +12,9 @@ The showcase is now the root `index.html`, with styles and assets retained in th
 
 To preview, serve the repository with a local static web server and visit `/`. Before updating, check each App Store listing, validate asset paths, and test desktop and phone layouts. Do not add unreleased products or private release information.
 
-- Added on 9 November 2026: Daycue (6832012323), Note Porch (6832109392), and Pivotile (6832112459). Icons and screenshots are official Apple listing assets. Listings verified through Apple’s public lookup API in the US and UAE. Descriptions summarize those public listings.
+- Added on 9 November 2026: Daycue (6832012323) and Pivotile (6832112459). Icons and screenshots are official Apple listing assets. Listings verified through Apple’s public lookup API in the US and UAE. Descriptions summarize those public listings.
 
-As of 9 November 2026, the homepage is a compact gallery. Dedicated marketing pages now live at `/apps/whenlet/`, `/apps/dimensions-planner/`, `/apps/spin-sprout/`, `/apps/daycue/`, `/apps/note-porch/`, and `/apps/pivotile/`. `/apps/` itself still redirects to the homepage. Marketing content is sourced from the existing verified collection; no new product claims or listings were added.
+As of 9 November 2026, the homepage is a compact gallery. Dedicated marketing pages now live at `/apps/whenlet/`, `/apps/dimensions-planner/`, `/apps/spin-sprout/`, `/apps/daycue/`, and `/apps/pivotile/`. `/apps/` itself still redirects to the homepage. Marketing content is sourced from the existing verified collection; no new product claims or listings were added.
 
 ## Tumblepatch — 10 November 2026
 
@@ -23,7 +23,7 @@ Official icon and first iPhone screenshot sourced from Apple Lookup API (US stor
 
 ## Catalog refresh — 16 November 2026
 
-Added Whisper Live (6833964231), WalkLedger (6832005164), Motoring Shelf
+Added Whisper Live (6833964231), Motoring Shelf
 (6832641002), Night Signal (6834916645), and Shadow Cast (6835032536).
 US App Store listings, icons, and first iPhone screenshots were verified
 through Apple's public listings and lookup metadata. Marketing copy describes
@@ -44,8 +44,8 @@ under `screenshotUrls` and `appletvScreenshotUrls` where available.
 
 ## Released portfolio · 13 December 2026
 
-Added Flag Detective, Rooftop Rain Garden, Ink & Block, Every Cat, Field Atlas,
-MinuteLoom, Puppy Hours, and Midnight Bakery from their live U.S. App Store
+Added Flag Detective, Ink & Block, Every Cat, Field Atlas,
+MinuteLoom, and Puppy Hours from their live U.S. App Store
 listings. Each page uses the official 512-pixel icon and the first three iPhone
 screenshots from Apple’s public Lookup API. Device labels reflect the verified
 public platforms. The homepage also links to the existing Basketball Streaks

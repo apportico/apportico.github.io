@@ -1,40 +1,4 @@
 {
-  "appId": "6837791836",
-  "ios": {
-    "version": "1.0.2",
-    "build": "19",
-    "signedIPASHA256": "986768c213673b7221fa347a7c6e403f7b502d32fc5ac72992c928f10c9525fa"
-  },
-  "tvOS": {
-    "version": "1.0.3",
-    "build": "8",
-    "signedIPASHA256": "96db7311d43f5f0d95d8eac7b5ea7e1d3c6fd3cb1e40ff8eb99f7a624aa56f78"
-  },
-  "pendingIOS": {
-    "version": "1.0.3",
-    "build": "20",
-    "signedIPASHA256": "1b73a9903b6e8abff4bed23976d984811761e32150627bf4bae3134ca35b735f"
-  },
-  "verifiedBundleComparisons": 1250,
-  "developmentLanguage": "en",
-  "runtimeKeys": {
-    "all": {
-      "rules": "Rules",
-      "shifts": "Shifts",
-      "campaign": "Full campaign",
-      "restore": "Restore purchase",
-      "audio": "Audio settings",
-      "music": "Music",
-      "effects": "Sound effects"
-    },
-    "iOS": {
-      "touch": "Swipe or drag a tray left or right."
-    },
-    "tvOS": {
-      "remote": "Select a tray arrow to slide it.",
-      "unlock": "Unlock 100 more shifts"
-    }
-  },
   "locales": {
     "ar-SA": {
       "rules": "القواعد",

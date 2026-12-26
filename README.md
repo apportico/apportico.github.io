@@ -40,8 +40,6 @@ The Quiet Wild support uses `quiet-wild/support-copy.tsv` and labels verified ag
 
 The Great Cheese Heist support uses `the-great-cheese-heist/support-copy.tsv` and labels from the signed iOS and Apple TV builds in `the-great-cheese-heist/support-labels.json`. Run `python scripts/build_cheese_heist_support.py` after editing either source. The `--check` option verifies the original Support URL and all 50 locale pages.
 
-Midnight Bakery support uses `midnight-bakery/support-copy.tsv` and app labels verified against the shipped builds in `midnight-bakery/support-labels.json`. Run `python scripts/build_midnight_bakery_support.py` after changing either source. The `--check` option verifies all 50 locales and the original Support URL.
-
 FIRE Horizon support and privacy use `fire-horizon/copy.json` with the English pages as the layout. Run `python scripts/build_fire_horizon_pages.py` after editing either, and with `--check` to verify the 46 translated languages. The app links to these folders by its own language codes.
 
 Puppy Hours support uses `puppy-hours/support-copy.tsv` and labels checked against the signed iOS and Mac builds in `puppy-hours/support-labels.json`. Run `python scripts/build_puppy_hours_support.py` after changing either source. The `--check` option verifies the current link and all 50 locale pages.
@@ -58,7 +56,7 @@ Basketball Streaks support and privacy pages use `basketball-streaks/support-cop
 
 Tight Spot, Candle Gremlins, and The Great Cheese Heist privacy pages use `apps/game-privacy-copy.tsv` and the existing English policy text in `apps/game-privacy-settings.json`. Run `python scripts/build_game_privacy.py` after editing either source, and use `--check` to verify all locales and their existing App Store addresses, including the Pocket Poltergeist alias. Regenerate the matching support pages with each game's support builder after editing support labels.
 
-Run `python scripts/build_additional_privacy.py` to regenerate the privacy pages for Flag Detective, Midnight Bakery, Counterlift, and Rooftop Rain Garden. The English source policies and existing English entry pages are in `apps/additional-privacy-originals.json`. Counterlift and Rain Garden regional routes reuse the existing translated policy text. Use `--check` to verify generated files.
+Run `python scripts/build_additional_privacy.py` to regenerate the privacy pages for Flag Detective and Counterlift. The English source policies and existing English entry pages are in `apps/additional-privacy-originals.json`. Counterlift regional routes reuse the existing translated policy text. Use `--check` to verify generated files.
 
 Run `python scripts/build_story_puzzle_privacy.py` to regenerate the privacy pages for Last Fare, Snowball Yard, Ink & Block, and The Quiet Wild. The source files are `apps/story-puzzle-policy-copy.tsv` and `apps/story-puzzle-privacy-english.json`. Use `--check` to verify all 50 locales and the link already saved with Apple for each app.
 
