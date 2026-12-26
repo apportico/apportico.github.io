@@ -600,40 +600,6 @@
     ]
   },
   {
-    "slug": "ink-and-block",
-    "category": "GAMES",
-    "label": "Block printing puzzles",
-    "seo_title": "Block-printing puzzle",
-    "headline": "Make a picture one block at a time.",
-    "description": "Rotate carved blocks and stamp overlapping inks onto paper to recreate each picture.",
-    "use_cases": [
-      "Try a different stamp angle with Undo.",
-      "Revisit finished prints in your album."
-    ],
-    "support": "/ink-and-block/en/support.html",
-    "privacy": "/ink-and-block/en/privacy.html",
-    "name": "Ink & Block",
-    "icon": "/apps/assets/6835069167.jpg",
-    "screenshot": "/apps/assets/6835069167-screen.jpg",
-    "store": "https://apps.apple.com/app/id6835069167",
-    "publisher": "Daniele Zanni",
-    "screenshot_device": "iPhone",
-    "devices": [
-      "iPhone",
-      "iPad"
-    ],
-    "gallery": [
-      {
-        "src": "/apps/assets/6835069167-screen-2.jpg",
-        "alt": "Assemble a fox print from colored blocks"
-      },
-      {
-        "src": "/apps/assets/6835069167-screen-3.jpg",
-        "alt": "Browse prints in the collection"
-      }
-    ]
-  },
-  {
     "slug": "every-cat",
     "category": "GAMES",
     "label": "Color by number",
