@@ -668,40 +668,6 @@
     ]
   },
   {
-    "slug": "minuteloom",
-    "category": "PRODUCTIVITY",
-    "label": "Project hours and daily timeline",
-    "seo_title": "Project time tracker",
-    "headline": "See where your working hours went.",
-    "description": "Track project hours on a daily timeline. Start a timer or log a session later, with rates and notes kept alongside your entries.",
-    "use_cases": [
-      "Start a timer when you begin a project.",
-      "Review time by project in reports."
-    ],
-    "support": "https://syymza.github.io/minuteloom/support.html",
-    "privacy": "https://syymza.github.io/minuteloom/privacy.html",
-    "name": "MinuteLoom",
-    "icon": "/apps/assets/6834464941.jpg",
-    "screenshot": "/apps/assets/6834464941-screen.jpg",
-    "store": "https://apps.apple.com/app/id6834464941",
-    "publisher": "Daniele Zanni",
-    "screenshot_device": "iPhone",
-    "devices": [
-      "iPhone",
-      "iPad"
-    ],
-    "gallery": [
-      {
-        "src": "/apps/assets/6834464941-screen-2.jpg",
-        "alt": "Recorded time entries on the MinuteLoom timeline"
-      },
-      {
-        "src": "/apps/assets/6834464941-screen-3.jpg",
-        "alt": "Project time reports in MinuteLoom"
-      }
-    ]
-  },
-  {
     "slug": "puppy-hours",
     "category": "PRODUCTIVITY",
     "label": "Focus timer with a puppy",
