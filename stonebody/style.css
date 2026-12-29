@@ -1,0 +1,12 @@
+html { color-scheme: dark; font-family: Baskerville, "Libre Baskerville", Georgia, "Times New Roman", serif; font-size: 112.5%; line-height: 1.6; }
+html:lang(vi), html:lang(ru), html:lang(uk), html:lang(el) { font-family: ui-serif, Georgia, "Times New Roman", serif; font-size: 106%; }
+body { margin: 0; min-height: 100vh; background: #121317 linear-gradient(#22252b, #121317 28rem) no-repeat; color: #c2c7d1; }
+main { max-inline-size: 38rem; margin: 0 auto; padding: clamp(1.4rem, 5vw, 3.5rem); }
+.icon { display: block; border-radius: 22%; margin-block-end: .8rem; }
+.brand { color: #e6c278; font-weight: 600; margin-block: 0 .2rem; }
+h1 { color: #f2f5f7; font-size: clamp(1.9rem, 6vw, 2.6rem); font-weight: 600; line-height: 1.2; margin-block: 0 1.2rem; overflow-wrap: break-word; }
+h2 { color: #e6c278; font-size: 1.2rem; font-weight: 600; line-height: 1.35; margin-block: 2rem .4rem; }
+p { margin-block: .4rem .8rem; }
+strong { color: #f2f5f7; font-weight: 600; }
+a { color: #e6c278; overflow-wrap: anywhere; text-underline-offset: .18em; }
+footer { border-block-start: 1px solid rgb(230 194 120 / .3); margin-block-start: 2.5rem; padding-block-start: 1rem; }
