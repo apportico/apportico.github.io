@@ -292,39 +292,6 @@
     ]
   },
   {
-    "slug": "shadow-cast",
-    "name": "Shadow Cast",
-    "category": "GAMES",
-    "icon": "/apps/assets/6835032536.jpg",
-    "headline": "Move the light.<br>Find the silhouette.",
-    "description": "Rotate pieces on a theatre workbench and move the lamp until their shadows fit the outline. Find cats, bicycles, rooftops and more.",
-    "store": "https://apps.apple.com/app/id6835032536",
-    "publisher": "Daniele Zanni",
-    "screenshot": "/apps/assets/6835032536-screen.jpg",
-    "label": "Light & silhouette puzzles",
-    "support": "/shadow-cast/en/support.html",
-    "privacy": "/shadow-cast/en/privacy.html",
-    "seo_title": "Shadow and silhouette puzzles",
-    "use_cases": [
-      "Rotate and place shapes to fit a target silhouette.",
-      "See the shadow take shape as the pieces line up."
-    ],
-    "screenshot_device": "iPhone",
-    "devices": [
-      "iPhone"
-    ],
-    "gallery": [
-      {
-        "src": "/apps/assets/6835032536-screen-2.jpg",
-        "alt": "Shadow Cast on iPhone, screenshot 2"
-      },
-      {
-        "src": "/apps/assets/6835032536-screen-3.jpg",
-        "alt": "Shadow Cast on iPhone, screenshot 3"
-      }
-    ]
-  },
-  {
     "slug": "snowball-yard",
     "name": "Snowball Yard",
     "category": "GAMES",

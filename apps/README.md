@@ -24,7 +24,7 @@ Official icon and first iPhone screenshot sourced from Apple Lookup API (US stor
 ## Catalog refresh — 16 November 2026
 
 Added Whisper Live (6833964231), Motoring Shelf
-(6832641002), Night Signal (6834916645), and Shadow Cast (6835032536).
+(6832641002), and Night Signal (6834916645).
 US App Store listings, icons, and first iPhone screenshots were verified
 through Apple's public listings and lookup metadata. Marketing copy describes
 public app features; see the App Store for current offers and availability.
