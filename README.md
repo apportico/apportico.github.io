@@ -42,6 +42,8 @@ The Great Cheese Heist support uses `the-great-cheese-heist/support-copy.tsv` an
 
 FIRE Horizon support and privacy use `fire-horizon/copy.json` with the English pages as the layout. Run `python scripts/build_fire_horizon_pages.py` after editing either, and with `--check` to verify the 46 translated languages. The app links to these folders by its own language codes.
 
+Stonebody support and privacy use `stonebody/copy.json` in the same way. Run `python scripts/build_stonebody_pages.py`, with `--check` to verify. Button names in bold must match the app’s own translations.
+
 Puppy Hours support uses `puppy-hours/support-copy.tsv` and labels checked against the signed iOS and Mac builds in `puppy-hours/support-labels.json`. Run `python scripts/build_puppy_hours_support.py` after changing either source. The `--check` option verifies the current link and all 50 locale pages.
 
 Candle Gremlins support uses `candle-gremlins/support-copy.tsv` and the verified Apple TV labels in `candle-gremlins/support-labels.json`. Run `python scripts/build_candle_gremlins_support.py` after changing either source. The `--check` option also verifies the legacy Pocket Poltergeist support redirect.
