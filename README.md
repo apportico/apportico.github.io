@@ -32,7 +32,7 @@ Flag Detective support uses `flag-detective/support-copy.tsv` and the app labels
 
 Spin Sprout support and privacy use `spin-sprout/support-copy.json` and `spin-sprout/privacy-copy.tsv`. Run `python scripts/build_spin_sprout_support.py` after editing either source. Run it with `--check` to verify the 50 support and privacy routes and the original support URL.
 
-Field Atlas support uses `field-atlas/support-copy.tsv` and the signed-build labels in `field-atlas/support-labels.json`. Run `python scripts/build_field_atlas_support.py` after editing them and commit the generated pages. The `--check` option verifies all 50 locale pages and the existing support URL.
+Stampbound (Field Atlas until version 1.4) keeps its `field-atlas/` addresses. Its support and privacy texts are in `field-atlas/page-copy.json` and the app’s button names in `field-atlas/support-labels.json`. After editing them, run `python scripts/build_field_atlas_support.py` and `python scripts/build_field_and_cat_privacy.py` and commit the generated pages. The `--check` option verifies all 50 locale pages and the existing support and privacy URLs.
 
 Snowball Yard support uses `snowball-yard/support-copy.tsv` and labels verified against the shipped iOS and Apple TV versions in `snowball-yard/support-labels.json`. Run `python scripts/build_snowball_yard_support.py` after changing either file. Run it with `--check` to verify the original URL and all 50 locale pages.
 
@@ -64,4 +64,4 @@ Run `python scripts/build_story_puzzle_privacy.py` to regenerate the privacy pag
 
 Run `python scripts/build_puppy_hours_privacy.py` after editing the translation table `puppy-hours/privacy-copy.tsv` or the original English copy in `puppy-hours/privacy-english.json`. Use `--check` to verify all 50 policy locales and the URL already saved in App Store Connect.
 
-Run `python scripts/build_field_and_cat_privacy.py` to regenerate Field Atlas and Every Cat privacy pages from `apps/field-cat-policy-originals.json` and `apps/field-cat-policy-copy.tsv`. Use `--check` to verify all 50 locales for both apps and Every Cat’s original Spanish URL.
+Run `python scripts/build_field_and_cat_privacy.py` to regenerate the Stampbound and Every Cat privacy pages. Every Cat uses `apps/field-cat-policy-originals.json` and `apps/field-cat-policy-copy.tsv`. Use `--check` to verify all 50 locales for both apps and Every Cat’s original Spanish URL.
