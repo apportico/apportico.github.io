@@ -5,3 +5,4 @@ main { max-inline-size: 42rem; margin: 0 auto; padding: clamp(1.2rem, 4vw, 3rem)
 h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.2; margin-block: 0 1.2rem; }
 h2 { font-size: 1.2rem; margin-block: 1.6rem .3rem; }
 a { color: light-dark(#2d4a7c, #a9c1ee); overflow-wrap: anywhere; text-underline-offset: .18em; }
+main > div { margin-block: 1rem; }
