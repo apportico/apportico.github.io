@@ -326,38 +326,6 @@
     "privacy": "/snowball-yard/en/privacy.html"
   },
   {
-    "slug": "counterlift",
-    "name": "Counterlift",
-    "category": "GAMES",
-    "icon": "/apps/assets/6834780119.jpg",
-    "screenshot": "/apps/assets/6834780119-screen.jpg",
-    "seo_title": "Elevator logic puzzle",
-    "headline": "Two lifts, one cable.",
-    "description": "When one elevator goes up, the other goes down. Plan the order of stops and deliver each passenger to the right floor.",
-    "store": "https://apps.apple.com/app/id6834780119",
-    "publisher": "Daniele Zanni",
-    "label": "Elevator logic puzzle",
-    "use_cases": [
-      "Move the linked elevators in opposite directions.",
-      "Pick up passengers and plan a route to their floors."
-    ],
-    "support": "https://apportico.com/counterlift/support.html",
-    "screenshot_device": "Apple TV",
-    "devices": [
-      "Apple TV"
-    ],
-    "gallery": [
-      {
-        "src": "/apps/assets/6834780119-screen-2.jpg",
-        "alt": "A second puzzle with linked lifts"
-      },
-      {
-        "src": "/apps/assets/6834780119-screen-3.jpg",
-        "alt": "A later Counterlift route puzzle"
-      }
-    ]
-  },
-  {
     "slug": "quiet-wild",
     "name": "The Quiet Wild",
     "category": "GAMES",

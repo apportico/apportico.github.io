@@ -1,6 +1,6 @@
 # Apportico
 
-> Apportico publishes 26 apps for iPhone, iPad, Apple Watch, Mac, and Apple TV. Each entry links to the app page on this site.
+> Apportico publishes 25 apps for iPhone, iPad, Apple Watch, Mac, and Apple TV. Each entry links to the app page on this site.
 
 The complete catalog text for each app is in [llms-full.txt](https://apportico.com/llms-full.txt).
 
@@ -23,7 +23,6 @@ The complete catalog text for each app is in [llms-full.txt](https://apportico.c
 - [Pivotile](https://apportico.com/apps/pivotile/): Place blocks, clear lines, and earn pivots to turn a piece when you need it. A calm, offline puzzle with no ads.
 - [Night Signal](https://apportico.com/apps/night-signal/): Plan routes and departure times on a railway after dark. Check the timetable, then send the trains and see whether your plan keeps them clear of one another.
 - [Snowball Yard](https://apportico.com/apps/snowball-yard/): Solve winter puzzles by rolling snowballs through fresh snow, sliding on ice, and stacking your snowman in the right order.
-- [Counterlift](https://apportico.com/apps/counterlift/): When one elevator goes up, the other goes down. Plan the order of stops and deliver each passenger to the right floor.
 - [The Quiet Wild](https://apportico.com/apps/quiet-wild/): Place and rotate illustrated pieces with the Siri Remote. Complete each animal jigsaw and open its field notes to learn about the wildlife.
 - [The Great Cheese Heist](https://apportico.com/apps/the-great-cheese-heist/): Guide a mouse through guarded rooms, slip past patrolling cats, and stash the cheese in a hideout.
 - [Candle Gremlins: Haunted Manor](https://apportico.com/apps/candle-gremlins/): Aim household objects through haunted rooms and use their spectral powers in flight to scare the candle gremlins.
