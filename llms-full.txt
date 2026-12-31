@@ -1,0 +1,276 @@
+# Apportico
+
+> Apportico publishes 20 apps for iPhone, iPad, Apple Watch, and Apple TV. Each entry links to the app page on this site.
+
+This file includes the catalog details for each app: page URL, App Store link, platforms, description, features, what's free, tips, and support and privacy links.
+
+## Utilities
+
+### Dimensions Planner
+
+- URL: https://apportico.com/apps/dimensions-planner/
+- App Store: https://apps.apple.com/app/id6831661912
+- Platforms: iPhone, iPad
+- Description: Calculate dimensions, compare fit and crop, and keep your project sizes together.
+- Features:
+  - Calculate the missing side of an image at a chosen aspect ratio.
+  - Compare fit and crop before exporting a size for print or video.
+- Support: https://syymza.github.io/dimensions-planner-support/
+- Privacy: https://syymza.github.io/dimensions-planner-support/privacy.html
+
+### Spin Sprout
+
+- URL: https://apportico.com/apps/spin-sprout/
+- App Store: https://apps.apple.com/app/id6831902087
+- Platforms: iPhone, iPad, Apple TV
+- Description: Make a wheel, weight the choices, or run a group round without repeats. Give your next decision a spin.
+- Features:
+  - Enter names and draw a turn without repeats.
+  - Weight wheel options when they should have different chances.
+- Support: https://apportico.com/spin-sprout/support.html
+- Privacy: https://apportico.com/spin-sprout/privacy.html
+
+### Motoring Shelf
+
+- URL: https://apportico.com/apps/motoring-shelf/
+- App Store: https://apps.apple.com/app/id6832641002
+- Platforms: iPhone, iPad, Apple Watch
+- Description: Track fuel stops, maintenance and expenses for each vehicle. Attach receipt photos and export your records as a CSV or a service-history PDF.
+- Features:
+  - Record a service with its date and odometer reading.
+  - Keep fuel and running costs together for each vehicle.
+- Support: https://syymza.github.io/motoring-shelf/
+- Privacy: https://syymza.github.io/motoring-shelf/privacy.html
+
+### Job Offer Calculator
+
+- URL: https://apportico.com/apps/job-offer-calculator/
+- App Store: https://apps.apple.com/app/id6849520021
+- Platforms: iPhone, iPad
+- Description: Compare two job offers with different pay periods and recurring bonuses. See annual gross pay, then compare currencies and equity in Job Offer Calculator.
+- Features:
+  - Compare offers in different currencies on iPhone and iPad.
+  - See first-12-month gross cash separately from ongoing pay.
+- What's free:
+  - The app includes one saved comparison with one offer for free. An optional one-time purchase adds more offers and saved comparisons, and lets you save timing scenarios.
+  - Comparisons in the app stay on your device and are excluded from backups.
+- Look beyond the base salary:
+  - Combine base salary and recurring bonuses. A higher base salary does not always mean a higher total.
+  - For example, 6,000 monthly plus a 6,000 yearly bonus beats 76,000 annually by 2,000.
+  - Keep one-time signing bonuses separate from ongoing pay.
+- Support: https://apportico.com/job-offer-calculator/support.html
+- Privacy: https://apportico.com/job-offer-calculator/privacy.html
+
+## Games
+
+### Night Signal
+
+- URL: https://apportico.com/apps/night-signal/
+- App Store: https://apps.apple.com/app/id6834916645
+- Platforms: iPhone
+- Description: Plan routes and departure times on a railway after dark. Check the timetable, then send the trains and see whether your plan keeps them clear of one another.
+- Features:
+  - Set track switches so each train follows a safe route.
+  - Work out the sequence before trains meet at a crossing.
+- Support: https://apportico.com/night-signal/en/support.html
+- Privacy: https://apportico.com/night-signal/en/privacy.html
+
+### Snowball Yard
+
+- URL: https://apportico.com/apps/snowball-yard/
+- App Store: https://apps.apple.com/app/id6835101315
+- Platforms: iPhone, iPad
+- Description: Solve winter puzzles by rolling snowballs through fresh snow, sliding on ice, and stacking your snowman in the right order.
+- Features:
+  - Roll across fresh snow to grow each snowball.
+  - Plan your slide across ice and stack the snowballs by size.
+- Support: https://apportico.com/snowball-yard/en/support.html
+- Privacy: https://apportico.com/snowball-yard/en/privacy.html
+
+### Counterlift
+
+- URL: https://apportico.com/apps/counterlift/
+- App Store: https://apps.apple.com/app/id6834780119
+- Platforms: Apple TV
+- Description: When one elevator goes up, the other goes down. Plan the order of stops and deliver each passenger to the right floor.
+- Features:
+  - Move the linked elevators in opposite directions.
+  - Pick up passengers and plan a route to their floors.
+- Support: https://apportico.com/counterlift/support.html
+- Privacy: https://apportico.com/counterlift/privacy.html
+
+### The Quiet Wild
+
+- URL: https://apportico.com/apps/quiet-wild/
+- App Store: https://apps.apple.com/app/id6836061138
+- Platforms: Apple TV
+- Description: Place and rotate illustrated pieces with the Siri Remote. Complete each animal jigsaw and open its field notes to learn about the wildlife.
+- Features:
+  - Build an illustrated animal jigsaw on the big screen.
+  - Read field notes about the animal and its habitat after the puzzle.
+- Support: https://apportico.com/quiet-wild/en/support.html
+- Privacy: https://apportico.com/quiet-wild/en/privacy.html
+
+### The Great Cheese Heist
+
+- URL: https://apportico.com/apps/the-great-cheese-heist/
+- App Store: https://apps.apple.com/app/id6835823140
+- Platforms: Apple TV
+- Description: Guide a mouse through guarded rooms, slip past patrolling cats, and stash the cheese in a hideout.
+- Features:
+  - Watch the cats and choose a path through the room.
+  - Reach a hideout with the cheese before the cats catch up.
+- Support: https://apportico.com/the-great-cheese-heist/support.html
+- Privacy: https://apportico.com/the-great-cheese-heist/privacy.html
+
+### Candle Gremlins: Haunted Manor
+
+- URL: https://apportico.com/apps/candle-gremlins/
+- App Store: https://apps.apple.com/app/id6835648838
+- Platforms: Apple TV
+- Description: Aim household objects through haunted rooms and use their spectral powers in flight to scare the candle gremlins.
+- Features:
+  - Line up a trick shot using the trajectory guide.
+  - Trigger a prop’s ability in flight to reach a gremlin behind an obstacle.
+- Support: https://apportico.com/candle-gremlins/support.html
+- Privacy: https://apportico.com/candle-gremlins/privacy.html
+
+### Whiteout Courier
+
+- URL: https://apportico.com/apps/whiteout-courier/
+- App Store: https://apps.apple.com/app/id6835193290
+- Platforms: Apple TV
+- Description: Steer a courier sled through snow and ice, avoid hazards, and reach the finish on mountain delivery routes.
+- Features:
+  - Steer the sled through downhill bends and hazards.
+  - Replay a course to improve your time.
+- Support: https://apportico.com/whiteout-courier/support.html
+- Privacy: https://apportico.com/whiteout-courier/privacy.html
+
+### Tight Spot: Parking Simulator
+
+- URL: https://apportico.com/apps/tight-spot/
+- App Store: https://apps.apple.com/app/id6838362645
+- Platforms: iPhone, iPad
+- Description: Steer through short parking challenges, line up the vehicle, and reverse into tight spaces without hitting obstacles.
+- Features:
+  - Line up for a parallel parking challenge.
+  - Adjust your approach before backing into a marked bay.
+- Support: https://apportico.com/tight-spot/support.html
+- Privacy: https://apportico.com/tight-spot/privacy.html
+
+### Basketball Streaks
+
+- URL: https://apportico.com/apps/basketball-streaks/
+- App Store: https://apps.apple.com/app/id6838932033
+- Platforms: iPhone, iPad
+- Description: Aim with one thumb, swipe to shoot, and build a streak of consecutive baskets across six courts.
+- Support: https://apportico.com/basketball-streaks/support.html
+- Privacy: https://apportico.com/basketball-streaks/privacy.html
+
+### Flag Detective
+
+- URL: https://apportico.com/apps/flag-detective/
+- App Store: https://apps.apple.com/app/id6839762060
+- Platforms: iPhone, iPad
+- Description: Guess countries from their flags, outlines, or capitals and fill in a world atlas as you master each clue type.
+- Features:
+  - Play the five daily rounds.
+  - Study cards for 195 countries and practice recognizing their outlines.
+- Support: https://apportico.com/flag-detective/
+- Privacy: https://apportico.com/flag-detective/privacy.html
+
+### Every Cat: Color by Number
+
+- URL: https://apportico.com/apps/every-cat/
+- App Store: https://apps.apple.com/app/id6839476346
+- Platforms: iPhone, iPad
+- Description: Choose a numbered color and fill the matching shapes to reveal illustrations of cats and their surroundings.
+- Features:
+  - Resume an unfinished picture after a break.
+  - Share a finished picture or a replay of the coloring process.
+- Support: https://apportico.com/every-cat/
+- Privacy: https://apportico.com/every-cat/privacy.html
+
+### Dinosaur Field Notes
+
+- URL: https://apportico.com/apps/dinosaur-field-notes/
+- App Store: https://apps.apple.com/app/id6848778976
+- Platforms: iPhone, iPad
+- Description: Find ten differences between two illustrated dinosaur scenes. Play a new puzzle each day, revisit past puzzles, and explore a field guide to 60 dinosaur species.
+- Features:
+  - Tap either picture to mark a difference. Pinch to zoom both pictures together.
+  - Play a new puzzle each day or revisit past puzzles in the Archive.
+- What's free:
+  - Each day’s puzzle is free to play. Full Museum, a one-time in-app purchase, opens all 365 puzzles right away.
+- Tips for finding differences:
+  - Divide the scene into sections and compare one section at a time.
+  - Start with the background and work toward the foreground.
+  - Solve a species’ first puzzle to add it to your field guide collection.
+- Support: https://apportico.com/fossil-field-notes/
+- Privacy: https://apportico.com/fossil-field-notes/privacy.html
+
+### Horde Survival: Lanternfall
+
+- URL: https://apportico.com/apps/lanternfall/
+- App Store: https://apps.apple.com/app/id6835208171
+- Platforms: iPhone, iPad
+- Description: Survive until dawn in Lanternfall, a one-thumb roguelite. Upgrade your lantern with weapons and charms across ten nights. No ads, timers, or subscriptions.
+- Features:
+  - Drag anywhere to move. Collect embers to level up and grow your lantern.
+  - Combine weapons and charms to evolve your weapons across ten different nights.
+- What's free:
+  - The first night, two keepers, and four weapons are free. After your first dawn, your first run through the Fen is free too.
+  - One purchase unlocks the rest of the full game. There are no ads, timers, or subscriptions.
+- Tips for surviving until dawn:
+  - Match a weapon with the right charm and it evolves.
+  - Watch for each night’s rules. The Fen’s fog shrinks your light, and the Snowfield drains you away from fire.
+  - Try the daily night, which is the same for everyone, or raise the Darkness setting for bigger rewards.
+- Support: https://apportico.com/lanternfall/support.html
+- Privacy: https://apportico.com/lanternfall/privacy.html
+
+### Bottle: Spin the Bottle
+
+- URL: https://apportico.com/apps/bottle/
+- App Store: https://apps.apple.com/app/id6846670605
+- Platforms: iPhone, iPad
+- Description: Put your iPhone or iPad in the middle of the table and spin Bottle to decide who goes next. Four bottle styles are included, with 100 in the full collection.
+- Features:
+  - Flick the bottle or tap Spin.
+  - Choose who starts a board game, tells the next part of a story, or picks the next activity.
+- What's free:
+  - Four bottle styles are included for free. One purchase unlocks the rest of the 100-style collection.
+- Use it for turns and group games:
+  - Before spinning, agree on what the result decides.
+  - Make sure everyone can see the screen.
+  - Check that everyone knows which person sits in which direction.
+- Support: https://apportico.com/bottle/support.html
+- Privacy: https://apportico.com/bottle/privacy.html
+
+## Travel
+
+### Field Atlas: Travel Journal
+
+- URL: https://apportico.com/apps/field-atlas/
+- App Store: https://apps.apple.com/app/id6835041439
+- Platforms: iPhone, iPad
+- Description: Mark countries, cities, and UNESCO World Heritage sites on a personal map. Add photos and notes to remember each stop.
+- Features:
+  - Record a visit even when you only remember the month or year.
+  - Open your virtual passport for stamps from visited countries.
+- Support: https://apportico.com/field-atlas/support.html
+- Privacy: https://apportico.com/field-atlas/privacy.html
+
+## Productivity
+
+### Puppy Hours: Pomodoro Timer
+
+- URL: https://apportico.com/apps/puppy-hours/
+- App Store: https://apps.apple.com/app/id6837931761
+- Platforms: iPhone, iPad
+- Description: Work through timed or open-ended focus sessions with an illustrated puppy that naps while you work and plays during breaks.
+- Features:
+  - Choose a puppy and set up your room.
+  - Start a timed focus session or add a task to work on.
+- Support: https://apportico.com/puppy-hours/support.html
+- Privacy: https://apportico.com/puppy-hours/privacy.html
