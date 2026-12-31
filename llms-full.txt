@@ -1,8 +1,46 @@
 # Apportico
 
-> Apportico publishes 20 apps for iPhone, iPad, Apple Watch, and Apple TV. Each entry links to the app page on this site.
+> Apportico publishes 26 apps for iPhone, iPad, Apple Watch, Mac, and Apple TV. Each entry links to the app page on this site.
 
 This file includes the catalog details for each app: page URL, App Store link, platforms, description, features, what's free, tips, and support and privacy links.
+
+## Productivity
+
+### Whenlet
+
+- URL: https://apportico.com/apps/whenlet/
+- App Store: https://apps.apple.com/us/app/whenlet/id6831935705
+- Platforms: iPhone, iPad
+- Description: Keep track of the last time you did the everyday things. A simple history, gentle intervals, and no streaks to keep alive.
+- Features:
+  - Record the last time you did a recurring task.
+  - See how long it’s been before deciding whether to do it again.
+- Support: https://apportico.com/whenlet/support.html
+- Privacy: https://apportico.com/whenlet/privacy.html
+
+### Whisper Live
+
+- URL: https://apportico.com/apps/whisper-live/
+- App Store: https://apps.apple.com/us/app/whisper-live-voice-keyboard/id6833964231
+- Platforms: iPhone, iPad, Mac
+- Description: Dictate directly into your apps with a voice keyboard that runs on your device. Clean up filler words, use voice commands, and teach it the names you say most.
+- Features:
+  - Read live captions as speech is transcribed.
+  - Check the App Store for supported devices and languages.
+- Support: https://apportico.com/whisper-live/support.html
+- Privacy: https://apportico.com/whisper-live/privacy.html
+
+### Puppy Hours: Pomodoro Timer
+
+- URL: https://apportico.com/apps/puppy-hours/
+- App Store: https://apps.apple.com/app/id6837931761
+- Platforms: iPhone, iPad
+- Description: Work through timed or open-ended focus sessions with an illustrated puppy that naps while you work and plays during breaks.
+- Features:
+  - Choose a puppy and set up your room.
+  - Start a timed focus session or add a task to work on.
+- Support: https://apportico.com/puppy-hours/support.html
+- Privacy: https://apportico.com/puppy-hours/privacy.html
 
 ## Utilities
 
@@ -29,6 +67,18 @@ This file includes the catalog details for each app: page URL, App Store link, p
   - Weight wheel options when they should have different chances.
 - Support: https://apportico.com/spin-sprout/support.html
 - Privacy: https://apportico.com/spin-sprout/privacy.html
+
+### Daycue
+
+- URL: https://apportico.com/apps/daycue/
+- App Store: https://apps.apple.com/us/app/daycue-widget-cues/id6832012323
+- Platforms: iPhone, iPad
+- Description: Put personal cues on your Home Screen and Lock Screen, with a different message for each part of your day.
+- Features:
+  - Put a short cue on your Home or Lock Screen.
+  - Change the displayed text at different times of day.
+- Support: https://apportico.com/daycue/support.html
+- Privacy: https://apportico.com/daycue/privacy.html
 
 ### Motoring Shelf
 
@@ -62,6 +112,18 @@ This file includes the catalog details for each app: page URL, App Store link, p
 - Privacy: https://apportico.com/job-offer-calculator/privacy.html
 
 ## Games
+
+### Pivotile
+
+- URL: https://apportico.com/apps/pivotile/
+- App Store: https://apps.apple.com/us/app/pivotile/id6832112459
+- Platforms: iPhone, iPad
+- Description: Place blocks, clear lines, and earn pivots to turn a piece when you need it. A calm, offline puzzle with no ads.
+- Features:
+  - Place blocks and clear lines on the board.
+  - Earn a pivot and use it to rotate a piece that would otherwise miss.
+- Support: https://apportico.com/pivotile/support.html
+- Privacy: https://apportico.com/pivotile/privacy.html
 
 ### Night Signal
 
@@ -247,6 +309,34 @@ This file includes the catalog details for each app: page URL, App Store link, p
 - Support: https://apportico.com/bottle/support.html
 - Privacy: https://apportico.com/bottle/privacy.html
 
+## Games · Kids
+
+### Tumblepatch
+
+- URL: https://apportico.com/apps/tumblepatch/
+- App Store: https://apps.apple.com/us/app/tumblepatch/id6832247736
+- Platforms: iPhone, iPad
+- Description: Big pieces, little discoveries. Build cars, rockets, dinosaurs and more, then watch them move. Try a puzzle from every group free; unlock them all with one purchase. Offline, with no ads or subscriptions.
+- Features:
+  - Put together large pieces to build a car, rocket, or dinosaur.
+  - Watch the illustration move after the puzzle is complete.
+- Support: https://apportico.com/tumblepatch/support.html
+- Privacy: https://apportico.com/tumblepatch/privacy.html
+
+## Education · Kids
+
+### Drawbright
+
+- URL: https://apportico.com/apps/drawbright/
+- App Store: https://apps.apple.com/us/app/drawbright-learn-to-draw/id6835473298
+- Platforms: iPhone, iPad
+- Description: Follow Brighty the pencil, trace each step, then color in your own drawing. Explore 81 lessons in eight worlds, from dinosaurs to space.
+- Features:
+  - Trace each line of a drawing lesson, then color it in on the canvas.
+  - Practice writing numbers and letters with guided tracing.
+- Support: https://apportico.com/drawbright/support.html
+- Privacy: https://apportico.com/drawbright/privacy.html
+
 ## Travel
 
 ### Field Atlas: Travel Journal
@@ -260,17 +350,3 @@ This file includes the catalog details for each app: page URL, App Store link, p
   - Open your virtual passport for stamps from visited countries.
 - Support: https://apportico.com/field-atlas/support.html
 - Privacy: https://apportico.com/field-atlas/privacy.html
-
-## Productivity
-
-### Puppy Hours: Pomodoro Timer
-
-- URL: https://apportico.com/apps/puppy-hours/
-- App Store: https://apps.apple.com/app/id6837931761
-- Platforms: iPhone, iPad
-- Description: Work through timed or open-ended focus sessions with an illustrated puppy that naps while you work and plays during breaks.
-- Features:
-  - Choose a puppy and set up your room.
-  - Start a timed focus session or add a task to work on.
-- Support: https://apportico.com/puppy-hours/support.html
-- Privacy: https://apportico.com/puppy-hours/privacy.html

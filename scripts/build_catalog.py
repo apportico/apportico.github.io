@@ -246,20 +246,16 @@ def category_heading(category):
     return " · ".join(part.title() for part in category.split(" · "))
 
 
-def llms_apps():
-    return [app for app in APPS if not app.get("retired")]
-
-
 def catalog_groups():
     groups = {}
-    for app in llms_apps():
+    for app in APPS:
         groups.setdefault(app["category"], []).append(app)
     return groups
 
 
 def catalog_platforms():
     preferred = ("iPhone", "iPad", "Apple Watch", "Mac", "Apple TV")
-    present = {device for app in llms_apps() for device in app["devices"]}
+    present = {device for app in APPS for device in app["devices"]}
     devices = [device for device in preferred if device in present]
     devices.extend(sorted(present.difference(devices)))
     if len(devices) == 1:
@@ -271,7 +267,7 @@ def catalog_platforms():
 
 def llms_summary():
     return (
-        f"Apportico publishes {len(llms_apps())} apps for {catalog_platforms()}. "
+        f"Apportico publishes {len(APPS)} apps for {catalog_platforms()}. "
         "Each entry links to the app page on this site."
     )
 
