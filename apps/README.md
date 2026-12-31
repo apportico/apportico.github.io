@@ -33,7 +33,7 @@ public app features; see the App Store for current offers and availability.
 
 The catalog includes Drawbright and adds screenshot galleries to 17 app pages.
 The iPhone galleries and Candle Gremlins Apple TV gallery use official US
-App Store artwork. Counterlift and The Quiet Wild retain the Apple TV artwork
+App Store artwork. The Quiet Wild retains the Apple TV artwork
 from the showcase update. The Drawbright and Whisper Live marketing URLs
 forward to their catalog pages and retain direct support and privacy links.
 
