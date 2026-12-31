@@ -2,7 +2,6 @@ from csv import DictReader
 from html import escape
 import json
 from pathlib import Path
-import re
 import sys
 
 from build_flag_detective_support import read_copy as flag_support_copy
@@ -12,13 +11,11 @@ from build_game_privacy import page
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "apps"
 GAME_CENTER = "https://www.apple.com/legal/privacy/data/en/game-center/"
-MIGRATED = {"counterlift": "Counterlift"}
 NEW = {"flag-detective": "Flag Detective"}
-DISTINCT = {"es-MX", "fr-CA", "pt-BR", "pt-PT", "zh-Hans", "zh-Hant"}
 
 
 def labels_for(slug):
-    source = ASSETS / f"{slug}-policy-labels.json" if slug in MIGRATED else ROOT / slug / "support-labels.json"
+    source = ROOT / slug / "support-labels.json"
     labels = json.loads(source.read_text(encoding="utf-8"))["locales"]
     if slug == "flag-detective":
         names = flag_support_copy()
@@ -33,56 +30,6 @@ def read_tsv(path):
     if len(results) != len(rows) or any(not all(row.values()) for row in results.values()):
         raise ValueError(f"Duplicate locale or incomplete copy in {path.name}")
     return results
-
-
-def runtime_code(locale):
-    if locale == "no":
-        return "nb"
-    return locale if locale in DISTINCT else locale.split("-", 1)[0]
-
-
-def existing_body(html):
-    match = re.search(r"<main(?:\s[^>]*)?>(.*?)</main>", html, flags=re.S)
-    if not match:
-        raise ValueError("Missing source policy body")
-    body, count = re.subn(r"<h1[^>]*>[^<]+</h1>", "", match[1], count=1)
-    if count != 1:
-        raise ValueError("Unexpected source policy heading")
-    body, count = re.subn(r'<p>\s*<a href="support\.html"[^>]*>[^<]+</a>\s*</p>', "", body, count=1)
-    if count != 1:
-        raise ValueError("Unexpected source policy support link")
-    return body.strip()
-
-
-def migrated(slug, app, entry_sources):
-    labels = labels_for(slug)
-    directory = ROOT / slug
-    publish = "privacy.html"
-    config = {"app": app}
-    files = {}
-    expected_sources = {runtime_code(locale) for locale in labels}
-    if len(labels) != 50 or len(expected_sources) != 47:
-        raise ValueError("Expected 50 listing locales and 47 existing localized policies")
-    for locale in sorted(labels):
-        code = runtime_code(locale)
-        original_path = f"{code}/privacy.html"
-        if locale == code:
-            if not (directory / original_path).is_file():
-                raise ValueError(f"Missing source policy for {slug}/{locale}")
-            continue
-        original = entry_sources.get(original_path)
-        if original is None:
-            original = (directory / original_path).read_text(encoding="utf-8")
-        body = existing_body(original)
-        if not body or f'lang="{code}"' not in original:
-            raise ValueError(f"Missing localized policy for {slug}/{code}")
-        files[directory / locale / "privacy.html"] = page(slug, config, locale, labels, None, body=body,
-                                                        support_locale=code, default_policy_path=publish)
-    for entry, original in entry_sources.items():
-        body = existing_body(original)
-        files[directory / entry] = page(slug, config, "en-US", labels, None, entry=True, body=body,
-                                       support_locale="en", default_policy_path=publish, entry_path=entry)
-    return files
 
 
 def translated_body(slug, row, support, privacy_label):
@@ -120,8 +67,6 @@ def build(*, check=False):
     pages = {}
     for slug, name in NEW.items():
         pages.update(translated(slug, name, sources[slug], copy, contacts))
-    for slug, name in MIGRATED.items():
-        pages.update(migrated(slug, name, sources[slug]))
     for path, html in pages.items():
         if check:
             if not path.is_file() or path.read_text(encoding="utf-8") != html:
@@ -129,7 +74,7 @@ def build(*, check=False):
         else:
             path.parent.mkdir(exist_ok=True)
             path.write_text(html, encoding="utf-8")
-    print(f"Verified {len(pages)} generated policy pages and existing entry points for two apps.")
+    print(f"Verified {len(pages)} generated Flag Detective policy pages.")
 
 
 if __name__ == "__main__":

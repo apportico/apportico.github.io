@@ -1,6 +1,6 @@
 # Apportico
 
-> Apportico publishes 26 apps for iPhone, iPad, Apple Watch, Mac, and Apple TV. Each entry links to the app page on this site.
+> Apportico publishes 25 apps for iPhone, iPad, Apple Watch, Mac, and Apple TV. Each entry links to the app page on this site.
 
 This file includes the catalog details for each app: page URL, App Store link, platforms, description, features, what's free, tips, and support and privacy links.
 
@@ -148,18 +148,6 @@ This file includes the catalog details for each app: page URL, App Store link, p
   - Plan your slide across ice and stack the snowballs by size.
 - Support: https://apportico.com/snowball-yard/en/support.html
 - Privacy: https://apportico.com/snowball-yard/en/privacy.html
-
-### Counterlift
-
-- URL: https://apportico.com/apps/counterlift/
-- App Store: https://apps.apple.com/app/id6834780119
-- Platforms: Apple TV
-- Description: When one elevator goes up, the other goes down. Plan the order of stops and deliver each passenger to the right floor.
-- Features:
-  - Move the linked elevators in opposite directions.
-  - Pick up passengers and plan a route to their floors.
-- Support: https://apportico.com/counterlift/support.html
-- Privacy: https://apportico.com/counterlift/privacy.html
 
 ### The Quiet Wild
 
