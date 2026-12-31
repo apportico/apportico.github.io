@@ -69,3 +69,5 @@ Run `python scripts/build_puppy_hours_privacy.py` after editing the translation 
 Run `python scripts/build_field_and_cat_privacy.py` to regenerate the Stampbound and Every Cat privacy pages. Every Cat uses `apps/field-cat-policy-originals.json` and `apps/field-cat-policy-copy.tsv`. Use `--check` to verify all 50 locales for both apps and Every Cat’s original Spanish URL.
 
 Horse Coloring Book support and privacy pages use `horse-coloring/copy.json`, taken from the app. Run `python scripts/build_horse_coloring_pages.py --import <path to Localizable.xcstrings>` to refresh it, then run the script without options. Use `--check` to verify all 50 locale pairs.
+
+Bird Coloring Book support and privacy pages use `bird-coloring/copy.json`, taken from the app repository. Run `python scripts/build_bird_coloring_pages.py --import <path to Release/web-texts-translated.json>` to refresh it, then run the script without options. Use `--check` to verify all 50 locale pairs.
