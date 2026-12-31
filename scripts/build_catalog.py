@@ -115,6 +115,9 @@ def detail(app, index):
     device = escape(app["screenshot_device"])
     screenshot_layout = " detail-visual-tv" if app["screenshot_device"] == "Apple TV" else ""
     gallery = screenshot_gallery(app)
+    extras = extra_sections(app)
+    tool = SALARY_CALCULATOR if app.get("tool") == "salary-calculator" else ""
+    tool_script = SALARY_CALCULATOR_SCRIPT if app.get("tool") == "salary-calculator" else ""
     return f"""<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -145,12 +148,71 @@ def detail(app, index):
         <img class="detail-screen" src="{app["screenshot"]}" alt="{name} on {device}" width="600">
       </a><span class="screenshot-caption">Tap to view full size</span>
     </div>
-  </section>{gallery}
+  </section>{tool}{gallery}{extras}
   <section class="more-apps" aria-labelledby="more-heading"><div class="section-top">
     <h2 id="more-heading">Explore more apps</h2><a href="/#apps" class="details-link">All apps →</a>
   </div><div class="related-grid">{related_links(app)}</div></section>
-</main>{FOOTER}</body></html>
+</main>{FOOTER}{tool_script}</body></html>
 """
+
+
+SALARY_CALCULATOR = '''
+  <section class="detail-gallery" aria-labelledby="calc-title"><h2 id="calc-title">Compare two job offers</h2><div class="calc" aria-labelledby="calc-title" role="region">
+<p>Use the same currency and gross amounts for both offers.</p>
+<div class="offers">
+<fieldset><legend>Offer 1</legend>
+<label>Salary<input id="s1" type="number" min="0" step="any" value="6000"></label>
+<label>Salary period<select id="sp1"><option value="1">Yearly</option><option value="12" selected>Monthly</option><option value="26">Every two weeks</option><option value="52">Weekly</option></select></label>
+<label>Recurring bonus per payment<input id="b1" type="number" min="0" step="any" value="6000"></label>
+<label>Bonus period<select id="bp1"><option value="1" selected>Yearly</option><option value="12">Monthly</option><option value="26">Every two weeks</option><option value="52">Weekly</option></select></label>
+<p class="total" id="t1"></p></fieldset><fieldset><legend>Offer 2</legend>
+<label>Salary<input id="s2" type="number" min="0" step="any" value="76000"></label>
+<label>Salary period<select id="sp2"><option value="1" selected>Yearly</option><option value="12">Monthly</option><option value="26">Every two weeks</option><option value="52">Weekly</option></select></label>
+<label>Recurring bonus per payment<input id="b2" type="number" min="0" step="any" value="0"></label>
+<label>Bonus period<select id="bp2"><option value="1" selected>Yearly</option><option value="12">Monthly</option><option value="26">Every two weeks</option><option value="52">Weekly</option></select></label>
+<p class="total" id="t2"></p></fieldset></div><p id="difference" role="status" aria-live="polite"></p><p class="small">Gross annual pay only. Taxes, equity, benefits, and one-time bonuses are not included. Nothing you enter is sent or saved.</p></div></section>'''
+
+SALARY_CALCULATOR_SCRIPT = '''<script>
+(function(){
+ const $=id=>document.getElementById(id);
+ const fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
+ function update(){
+  const totals=[];
+  for(const n of [1,2]){
+   const a=$('s'+n).value,b=$('b'+n).value;
+   const salary=Number(a),bonus=b===''?0:Number(b);
+   if(a===''||!Number.isFinite(salary)||!Number.isFinite(bonus)||salary<0||bonus<0){totals.push(null);$('t'+n).textContent='Enter a salary and amounts of zero or more.';continue;}
+   const total=salary*Number($('sp'+n).value)+bonus*Number($('bp'+n).value);
+   totals.push(total);$('t'+n).textContent=fmt(total)+' per year';
+  }
+  if(totals.includes(null)){$('difference').textContent='';return;}
+  const d=totals[1]-totals[0];
+  $('difference').textContent=Math.abs(d)<0.005?'Both offers pay the same annual gross amount.':`Offer ${d>0?2:1} pays ${fmt(Math.abs(d))} more per year.`;
+ }
+ document.querySelectorAll('.calc input,.calc select').forEach(e=>e.addEventListener('input',update));
+ update();
+})();
+</script>'''
+
+
+def extra_sections(app):
+    chunks = []
+    if app.get("tips"):
+        heading = escape(app.get("tips_heading") or "Tips")
+        items = "".join(f"<li>{escape(tip)}</li>" for tip in app["tips"])
+        chunks.append(
+            '\n  <section class="detail-gallery" aria-labelledby="tips-heading">'
+            f'<h2 id="tips-heading">{heading}</h2>'
+            f'<ul class="detail-use-cases">{items}</ul></section>'
+        )
+    if app.get("free"):
+        heading = escape(app.get("free_heading") or "What's free")
+        paras = "".join(f'<p class="detail-description">{escape(paragraph)}</p>' for paragraph in app["free"])
+        chunks.append(
+            '\n  <section class="detail-gallery" aria-labelledby="free-heading">'
+            f'<h2 id="free-heading">{heading}</h2>{paras}</section>'
+        )
+    return "".join(chunks)
 
 
 def screenshot_gallery(app):

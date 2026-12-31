@@ -667,5 +667,180 @@
         "alt": "The focus timer in Puppy Hours"
       }
     ]
+  },
+  {
+    "slug": "job-offer-calculator",
+    "category": "UTILITIES",
+    "label": "Salary and bonus comparison",
+    "seo_title": "Salary and Bonus Calculator",
+    "headline": "Two offers.<br>One clear view.",
+    "description": "Compare two job offers with different pay periods and recurring bonuses. See annual gross pay, then compare currencies and equity in Job Offer Calculator.",
+    "use_cases": [
+      "Compare offers in different currencies on iPhone and iPad.",
+      "See first-12-month gross cash separately from ongoing pay."
+    ],
+    "support": "/job-offer-calculator/support.html",
+    "privacy": "/job-offer-calculator/privacy.html",
+    "name": "Job Offer Calculator",
+    "icon": "/apps/assets/6849520021.jpg",
+    "screenshot": "/apps/assets/6849520021-screen.jpg",
+    "store": "https://apps.apple.com/app/id6849520021",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6849520021-screen-2.jpg",
+        "alt": "Job Offer Calculator on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6849520021-screen-3.jpg",
+        "alt": "Job Offer Calculator on iPhone, screenshot 3"
+      }
+    ],
+    "tool": "salary-calculator",
+    "tips_heading": "Look beyond the base salary",
+    "tips": [
+      "Combine base salary and recurring bonuses. A higher base salary does not always mean a higher total.",
+      "For example, 6,000 monthly plus a 6,000 yearly bonus beats 76,000 annually by 2,000.",
+      "Keep one-time signing bonuses separate from ongoing pay."
+    ],
+    "free": [
+      "The app includes one saved comparison with one offer for free. An optional one-time purchase adds more offers and saved comparisons, and lets you save timing scenarios.",
+      "Comparisons in the app stay on your device and are excluded from backups."
+    ]
+  },
+  {
+    "slug": "dinosaur-field-notes",
+    "category": "GAMES",
+    "label": "Daily find the difference",
+    "seo_title": "Daily Find the Difference Puzzles",
+    "headline": "Look closer.<br>Find all ten.",
+    "description": "Find ten differences between two illustrated dinosaur scenes. Play a new puzzle each day, revisit past puzzles, and explore a field guide to 60 dinosaur species.",
+    "use_cases": [
+      "Tap either picture to mark a difference. Pinch to zoom both pictures together.",
+      "Play a new puzzle each day or revisit past puzzles in the Archive."
+    ],
+    "support": "/fossil-field-notes/",
+    "privacy": "/fossil-field-notes/privacy.html",
+    "name": "Dinosaur Field Notes",
+    "icon": "/apps/assets/6848778976.jpg",
+    "screenshot": "/apps/assets/6848778976-screen.jpg",
+    "store": "https://apps.apple.com/app/id6848778976",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6848778976-screen-2.jpg",
+        "alt": "Dinosaur Field Notes on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6848778976-screen-3.jpg",
+        "alt": "Dinosaur Field Notes on iPhone, screenshot 3"
+      }
+    ],
+    "tips_heading": "Tips for finding differences",
+    "tips": [
+      "Divide the scene into sections and compare one section at a time.",
+      "Start with the background and work toward the foreground.",
+      "Solve a species’ first puzzle to add it to your field guide collection."
+    ],
+    "free": [
+      "Each day’s puzzle is free to play. Full Museum, a one-time in-app purchase, opens all 365 puzzles right away."
+    ]
+  },
+  {
+    "slug": "lanternfall",
+    "category": "GAMES",
+    "label": "One-thumb survival",
+    "seo_title": "One-Thumb Roguelite",
+    "headline": "One lantern.<br>Until dawn.",
+    "description": "Survive until dawn in Lanternfall, a one-thumb roguelite. Upgrade your lantern with weapons and charms across ten nights. No ads, timers, or subscriptions.",
+    "use_cases": [
+      "Drag anywhere to move. Collect embers to level up and grow your lantern.",
+      "Combine weapons and charms to evolve your weapons across ten different nights."
+    ],
+    "support": "/lanternfall/support.html",
+    "privacy": "/lanternfall/privacy.html",
+    "name": "Horde Survival: Lanternfall",
+    "icon": "/apps/assets/6835208171.jpg",
+    "screenshot": "/apps/assets/6835208171-screen.jpg",
+    "store": "https://apps.apple.com/app/id6835208171",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6835208171-screen-2.jpg",
+        "alt": "Horde Survival: Lanternfall on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6835208171-screen-3.jpg",
+        "alt": "Horde Survival: Lanternfall on iPhone, screenshot 3"
+      }
+    ],
+    "tips_heading": "Tips for surviving until dawn",
+    "tips": [
+      "Match a weapon with the right charm and it evolves.",
+      "Watch for each night’s rules. The Fen’s fog shrinks your light, and the Snowfield drains you away from fire.",
+      "Try the daily night, which is the same for everyone, or raise the Darkness setting for bigger rewards."
+    ],
+    "free": [
+      "The first night, two keepers, and four weapons are free. After your first dawn, your first run through the Fen is free too.",
+      "One purchase unlocks the rest of the full game. There are no ads, timers, or subscriptions."
+    ]
+  },
+  {
+    "slug": "bottle",
+    "category": "GAMES",
+    "label": "Spin the bottle",
+    "seo_title": "Spin the Bottle and Random Picker Game",
+    "headline": "One spin.<br>Who goes next?",
+    "description": "Put your iPhone or iPad in the middle of the table and spin Bottle to decide who goes next. Four bottle styles are included, with 100 in the full collection.",
+    "use_cases": [
+      "Flick the bottle or tap Spin.",
+      "Choose who starts a board game, tells the next part of a story, or picks the next activity."
+    ],
+    "support": "/bottle/support.html",
+    "privacy": "/bottle/privacy.html",
+    "name": "Bottle: Spin the Bottle",
+    "icon": "/apps/assets/6846670605.jpg",
+    "screenshot": "/apps/assets/6846670605-screen.jpg",
+    "store": "https://apps.apple.com/app/id6846670605",
+    "publisher": "Daniele Zanni",
+    "screenshot_device": "iPhone",
+    "devices": [
+      "iPhone",
+      "iPad"
+    ],
+    "gallery": [
+      {
+        "src": "/apps/assets/6846670605-screen-2.jpg",
+        "alt": "Bottle: Spin the Bottle on iPhone, screenshot 2"
+      },
+      {
+        "src": "/apps/assets/6846670605-screen-3.jpg",
+        "alt": "Bottle: Spin the Bottle on iPhone, screenshot 3"
+      }
+    ],
+    "tips_heading": "Use it for turns and group games",
+    "tips": [
+      "Before spinning, agree on what the result decides.",
+      "Make sure everyone can see the screen.",
+      "Check that everyone knows which person sits in which direction."
+    ],
+    "free": [
+      "Four bottle styles are included for free. One purchase unlocks the rest of the 100-style collection."
+    ]
   }
 ]
