@@ -49,3 +49,12 @@ listings. Each page uses the official 512-pixel icon and the first three iPhone
 screenshots from Apple’s public Lookup API. Device labels reflect the verified
 public platforms. The homepage also links to the existing Basketball Streaks
 page, which the generator preserves.
+
+## Released portfolio · 31 December 2026
+
+Added Job Offer Calculator, Dinosaur Field Notes, Horde Survival: Lanternfall,
+and Bottle: Spin the Bottle from their live U.S. App Store listings. Each page
+uses the official 512-pixel icon and the first three iPhone screenshots from
+Apple’s public Lookup API. Dinosaur Field Notes support and privacy stay at the
+existing `/fossil-field-notes/` addresses. Job Offer Calculator includes a
+gross-pay comparison tool on its catalog page.

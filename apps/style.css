@@ -52,3 +52,21 @@
 .storefront-picker .card-store{min-height:44px;color:var(--lime)}
 .storefront-picker-status{font-size:12px;margin:8px 0 0}
 .storefront-picker-status:empty{display:none}
+
+.product-22 .card-art,.product-22 .detail-visual{background:#d5e4c8}
+.product-23 .card-art,.product-23 .detail-visual{background:#e7d3b0}
+.product-24 .card-art,.product-24 .detail-visual{background:#d4c4a8}
+.product-25 .card-art,.product-25 .detail-visual{background:#c9b496}
+
+/* Salary comparison tool for Job Offer Calculator. */
+.calc{background:#191b1e;border:1px solid var(--line);padding:24px;border-radius:16px;line-height:1.5}
+.calc p{margin:0 0 16px;color:#c2c3c9}
+.offers{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.offers fieldset{border:1px solid var(--line);border-radius:10px;min-width:0;padding:16px}
+.calc label{display:block;font-size:14px;margin:14px 0}
+.calc input,.calc select{display:block;width:100%;margin-top:6px;padding:10px;background:var(--bg);color:var(--fg);border:1px solid #555;border-radius:6px;font:inherit}
+.calc .total,#difference{font-weight:700;color:var(--lime)}
+.calc .total{margin:14px 0 0}
+.calc #difference{margin-top:16px}
+.calc .small{font-size:13px;margin:0}
+@media(max-width:650px){.offers{grid-template-columns:1fr}.calc{padding:16px}}
