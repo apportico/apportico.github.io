@@ -1,0 +1,49 @@
+# Apportico
+
+> Apportico publishes 26 apps for iPhone, iPad, Apple Watch, Mac, and Apple TV. Each entry links to the app page on this site.
+
+The complete catalog text for each app is in [llms-full.txt](https://apportico.com/llms-full.txt).
+
+## Productivity
+
+- [Whenlet](https://apportico.com/apps/whenlet/): Keep track of the last time you did the everyday things. A simple history, gentle intervals, and no streaks to keep alive.
+- [Whisper Live](https://apportico.com/apps/whisper-live/): Dictate directly into your apps with a voice keyboard that runs on your device. Clean up filler words, use voice commands, and teach it the names you say most.
+- [Puppy Hours: Pomodoro Timer](https://apportico.com/apps/puppy-hours/): Work through timed or open-ended focus sessions with an illustrated puppy that naps while you work and plays during breaks.
+
+## Utilities
+
+- [Dimensions Planner](https://apportico.com/apps/dimensions-planner/): Calculate dimensions, compare fit and crop, and keep your project sizes together.
+- [Spin Sprout](https://apportico.com/apps/spin-sprout/): Make a wheel, weight the choices, or run a group round without repeats. Give your next decision a spin.
+- [Daycue](https://apportico.com/apps/daycue/): Put personal cues on your Home Screen and Lock Screen, with a different message for each part of your day.
+- [Motoring Shelf](https://apportico.com/apps/motoring-shelf/): Track fuel stops, maintenance and expenses for each vehicle. Attach receipt photos and export your records as a CSV or a service-history PDF.
+- [Job Offer Calculator](https://apportico.com/apps/job-offer-calculator/): Compare two job offers with different pay periods and recurring bonuses. See annual gross pay, then compare currencies and equity in Job Offer Calculator.
+
+## Games
+
+- [Pivotile](https://apportico.com/apps/pivotile/): Place blocks, clear lines, and earn pivots to turn a piece when you need it. A calm, offline puzzle with no ads.
+- [Night Signal](https://apportico.com/apps/night-signal/): Plan routes and departure times on a railway after dark. Check the timetable, then send the trains and see whether your plan keeps them clear of one another.
+- [Snowball Yard](https://apportico.com/apps/snowball-yard/): Solve winter puzzles by rolling snowballs through fresh snow, sliding on ice, and stacking your snowman in the right order.
+- [Counterlift](https://apportico.com/apps/counterlift/): When one elevator goes up, the other goes down. Plan the order of stops and deliver each passenger to the right floor.
+- [The Quiet Wild](https://apportico.com/apps/quiet-wild/): Place and rotate illustrated pieces with the Siri Remote. Complete each animal jigsaw and open its field notes to learn about the wildlife.
+- [The Great Cheese Heist](https://apportico.com/apps/the-great-cheese-heist/): Guide a mouse through guarded rooms, slip past patrolling cats, and stash the cheese in a hideout.
+- [Candle Gremlins: Haunted Manor](https://apportico.com/apps/candle-gremlins/): Aim household objects through haunted rooms and use their spectral powers in flight to scare the candle gremlins.
+- [Whiteout Courier](https://apportico.com/apps/whiteout-courier/): Steer a courier sled through snow and ice, avoid hazards, and reach the finish on mountain delivery routes.
+- [Tight Spot: Parking Simulator](https://apportico.com/apps/tight-spot/): Steer through short parking challenges, line up the vehicle, and reverse into tight spaces without hitting obstacles.
+- [Basketball Streaks](https://apportico.com/apps/basketball-streaks/): Aim with one thumb, swipe to shoot, and build a streak of consecutive baskets across six courts.
+- [Flag Detective](https://apportico.com/apps/flag-detective/): Guess countries from their flags, outlines, or capitals and fill in a world atlas as you master each clue type.
+- [Every Cat: Color by Number](https://apportico.com/apps/every-cat/): Choose a numbered color and fill the matching shapes to reveal illustrations of cats and their surroundings.
+- [Dinosaur Field Notes](https://apportico.com/apps/dinosaur-field-notes/): Find ten differences between two illustrated dinosaur scenes. Play a new puzzle each day, revisit past puzzles, and explore a field guide to 60 dinosaur species.
+- [Horde Survival: Lanternfall](https://apportico.com/apps/lanternfall/): Survive until dawn in Lanternfall, a one-thumb roguelite. Upgrade your lantern with weapons and charms across ten nights. No ads, timers, or subscriptions.
+- [Bottle: Spin the Bottle](https://apportico.com/apps/bottle/): Put your iPhone or iPad in the middle of the table and spin Bottle to decide who goes next. Four bottle styles are included, with 100 in the full collection.
+
+## Games · Kids
+
+- [Tumblepatch](https://apportico.com/apps/tumblepatch/): Big pieces, little discoveries. Build cars, rockets, dinosaurs and more, then watch them move. Try a puzzle from every group free; unlock them all with one purchase. Offline, with no ads or subscriptions.
+
+## Education · Kids
+
+- [Drawbright](https://apportico.com/apps/drawbright/): Follow Brighty the pencil, trace each step, then color in your own drawing. Explore 81 lessons in eight worlds, from dinosaurs to space.
+
+## Travel
+
+- [Field Atlas: Travel Journal](https://apportico.com/apps/field-atlas/): Mark countries, cities, and UNESCO World Heritage sites on a personal map. Add photos and notes to remember each stop.

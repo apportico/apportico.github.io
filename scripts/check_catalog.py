@@ -5,7 +5,7 @@ from xml.etree import ElementTree
 import json
 import re
 
-from build_catalog import APPS as apps, ROOT as root, SITE, STANDALONE_APP_PAGES, STOREFRONTS, route, sitemap_paths
+from build_catalog import APPS as apps, ROOT as root, SITE, STANDALONE_APP_PAGES, STOREFRONTS, llms_document, llms_full_document, route, sitemap_paths
 class Check(HTMLParser):
  def __init__(self): super().__init__(); self.links=[];self.ids=[];self.h1=0
  def handle_starttag(self,tag,attrs):
@@ -81,4 +81,12 @@ for path, store in STANDALONE_APP_PAGES.items():
  assert schema['url']==canonical
 assert (root/'CNAME').read_text().strip()=='apportico.com'
 assert 'window.location.replace' in (root/'apps/index.html').read_text()
-print(f'PASS: {len(expected)-1} app routes, local links and assets, canonical URLs, sitemap, structured data, CNAME and legacy redirect')
+llms=(root/'llms.txt').read_text(encoding='utf-8')
+llms_full=(root/'llms-full.txt').read_text(encoding='utf-8')
+assert llms==llms_document() and llms.startswith('# Apportico\n') and '\n> ' in llms
+assert llms_full==llms_full_document() and llms_full.startswith('# Apportico\n')
+for a in apps:
+ url=SITE+route(a)
+ assert f'[{a["name"]}]({url})' in llms, a['slug']
+ assert a['name'] in llms_full and url in llms_full, a['slug']
+print(f'PASS: {len(expected)-1} app routes, local links and assets, canonical URLs, sitemap, structured data, CNAME, legacy redirect, llms.txt and llms-full.txt')

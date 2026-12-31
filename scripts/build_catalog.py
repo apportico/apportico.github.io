@@ -26,11 +26,19 @@ def sitemap_paths():
     return list(dict.fromkeys(("/", *(route(app) for app in APPS), *STANDALONE_APP_PAGES)))
 
 
+def info_href(app, key):
+    default = f'/{app["slug"]}/{key}.html'
+    return app.get(key) or (default if (ROOT / default.lstrip("/")).is_file() else None)
+
+
+def absolute_href(href):
+    return SITE + href if href.startswith("/") else href
+
+
 def support_links(app):
     links = []
     for key, label in (("support", "Support"), ("privacy", "Privacy")):
-        default = f'/{app["slug"]}/{key}.html'
-        href = app.get(key) or (default if (ROOT / default.lstrip("/")).is_file() else None)
+        href = info_href(app, key)
         if href:
             links.append(f'<a href="{escape(href)}">{label}</a>')
     return f'<nav class="support-links" aria-label="App information">{"".join(links)}</nav>' if links else ""
@@ -234,6 +242,97 @@ def screenshot_gallery(app):
     )
 
 
+def category_heading(category):
+    return " · ".join(part.title() for part in category.split(" · "))
+
+
+def catalog_groups():
+    groups = {}
+    for app in APPS:
+        groups.setdefault(app["category"], []).append(app)
+    return groups
+
+
+def catalog_platforms():
+    preferred = ("iPhone", "iPad", "Apple Watch", "Mac", "Apple TV")
+    present = {device for app in APPS for device in app["devices"]}
+    devices = [device for device in preferred if device in present]
+    devices.extend(sorted(present.difference(devices)))
+    if len(devices) == 1:
+        return devices[0]
+    if len(devices) == 2:
+        return f"{devices[0]} and {devices[1]}"
+    return ", ".join(devices[:-1]) + f", and {devices[-1]}"
+
+
+def llms_summary():
+    return (
+        f"Apportico publishes {len(APPS)} apps for {catalog_platforms()}. "
+        "Each entry links to the app page on this site."
+    )
+
+
+def llms_document():
+    lines = [
+        "# Apportico",
+        "",
+        f"> {llms_summary()}",
+        "",
+        f"The complete catalog text for each app is in [llms-full.txt]({SITE}/llms-full.txt).",
+        "",
+    ]
+    for category, apps in catalog_groups().items():
+        lines.append(f"## {category_heading(category)}")
+        lines.append("")
+        for app in apps:
+            lines.append(f"- [{app['name']}]({SITE}{route(app)}): {app['description']}")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def llms_full_document():
+    lines = [
+        "# Apportico",
+        "",
+        f"> {llms_summary()}",
+        "",
+        "This file includes the catalog details for each app: page URL, App Store link, platforms, description, features, what's free, tips, and support and privacy links.",
+        "",
+    ]
+    for category, apps in catalog_groups().items():
+        lines.append(f"## {category_heading(category)}")
+        lines.append("")
+        for app in apps:
+            lines.append(f"### {app['name']}")
+            lines.append("")
+            lines.append(f"- URL: {SITE}{route(app)}")
+            lines.append(f"- App Store: {app['store']}")
+            lines.append(f"- Platforms: {', '.join(app['devices'])}")
+            lines.append(f"- Description: {app['description']}")
+            if app.get("use_cases"):
+                lines.append("- Features:")
+                for use in app["use_cases"]:
+                    lines.append(f"  - {use}")
+            if app.get("free"):
+                heading = app.get("free_heading") or "What's free"
+                lines.append(f"- {heading}:")
+                for paragraph in app["free"]:
+                    lines.append(f"  - {paragraph}")
+            if app.get("tips"):
+                heading = app.get("tips_heading") or "Tips"
+                lines.append(f"- {heading}:")
+                for tip in app["tips"]:
+                    lines.append(f"  - {tip}")
+            support = info_href(app, "support")
+            privacy = info_href(app, "privacy")
+            if support:
+                lines.append(f"- Support: {absolute_href(support)}")
+            if privacy:
+                lines.append(f"- Privacy: {absolute_href(privacy)}")
+            lines.append("")
+    return "\n".join(lines)
+
+
 def write_discovery_files():
     sitemap = ElementTree.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     for path in sitemap_paths():
@@ -242,6 +341,8 @@ def write_discovery_files():
     ElementTree.indent(sitemap)
     ElementTree.ElementTree(sitemap).write(ROOT / "sitemap.xml", encoding="utf-8", xml_declaration=True)
     (ROOT / "robots.txt").write_text(f"User-agent: *\nDisallow:\n\nSitemap: {SITE}/sitemap.xml\n")
+    (ROOT / "llms.txt").write_text(llms_document(), encoding="utf-8")
+    (ROOT / "llms-full.txt").write_text(llms_full_document(), encoding="utf-8")
 
 
 def main():
@@ -258,7 +359,7 @@ def main():
     home = home.replace("THE COLLECTION / 01—06", f"THE COLLECTION / {len(APPS):02} APPS")
     (ROOT / "index.html").write_text(home + "\n")
     write_discovery_files()
-    print(f"Generated homepage with {len(APPS)} app cards and sitemap with {len(sitemap_paths())-1} app pages")
+    print(f"Generated homepage with {len(APPS)} app cards, sitemap with {len(sitemap_paths())-1} app pages, llms.txt and llms-full.txt")
 
 
 if __name__ == "__main__":
