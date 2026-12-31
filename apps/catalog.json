@@ -1,7 +1,6 @@
 [
   {
     "slug": "whenlet",
-    "retired": true,
     "name": "Whenlet",
     "category": "PRODUCTIVITY",
     "icon": "/apps/assets/6831935705.jpg",
@@ -97,7 +96,6 @@
   },
   {
     "slug": "daycue",
-    "retired": true,
     "name": "Daycue",
     "category": "UTILITIES",
     "icon": "/apps/assets/6832012323.jpg",
@@ -130,7 +128,6 @@
   },
   {
     "slug": "pivotile",
-    "retired": true,
     "name": "Pivotile",
     "category": "GAMES",
     "icon": "/apps/assets/6832112459.jpg",
@@ -163,7 +160,6 @@
   },
   {
     "slug": "tumblepatch",
-    "retired": true,
     "name": "Tumblepatch",
     "category": "GAMES · KIDS",
     "icon": "/apps/assets/6832247736.jpg",
@@ -196,7 +192,6 @@
   },
   {
     "slug": "whisper-live",
-    "retired": true,
     "name": "Whisper Live",
     "category": "PRODUCTIVITY",
     "icon": "/apps/assets/6833964231.jpg",
@@ -492,7 +487,6 @@
   },
   {
     "slug": "drawbright",
-    "retired": true,
     "name": "Drawbright",
     "category": "EDUCATION · KIDS",
     "icon": "/apps/assets/6835473298.jpg",

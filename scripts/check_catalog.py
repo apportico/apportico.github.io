@@ -86,12 +86,7 @@ llms_full=(root/'llms-full.txt').read_text(encoding='utf-8')
 assert llms==llms_document() and llms.startswith('# Apportico\n') and '\n> ' in llms
 assert llms_full==llms_full_document() and llms_full.startswith('# Apportico\n')
 for a in apps:
- assert 'retired' not in a or a['retired'] is True, a['slug']
  url=SITE+route(a)
- listed=f'[{a["name"]}]({url})' in llms
- if a.get('retired'):
-  assert not listed and url not in llms and f'### {a["name"]}' not in llms_full and url not in llms_full, a['slug']
- else:
-  assert listed, a['slug']
-  assert a['name'] in llms_full and url in llms_full, a['slug']
+ assert f'[{a["name"]}]({url})' in llms, a['slug']
+ assert a['name'] in llms_full and url in llms_full, a['slug']
 print(f'PASS: {len(expected)-1} app routes, local links and assets, canonical URLs, sitemap, structured data, CNAME, legacy redirect, llms.txt and llms-full.txt')
