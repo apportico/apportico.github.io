@@ -72,4 +72,6 @@ Horse Coloring Book support and privacy pages use `horse-coloring/copy.json`, ta
 
 Bird Coloring Book support and privacy pages use `bird-coloring/copy.json`, taken from the app repository. Run `python scripts/build_bird_coloring_pages.py --import <path to Release/web-texts-translated.json>` to refresh it, then run the script without options. Use `--check` to verify all 50 locale pairs.
 
+Inner Stoic support and privacy pages use `four-turnings/copy.json`, taken from the reviewed translations in the app repository. Run `python scripts/build_inner_stoic_pages.py` after editing it. Use `--check` to verify all 50 locale pairs.
+
 Dinosaur Coloring by Number support and privacy pages use `dinosaur-coloring/copy.json`, taken from the app repository. Run `python scripts/build_dinosaur_coloring_pages.py --import <path to Release/web-texts-translated.json>` to refresh it, then run the script without options. Use `--check` to verify all 50 locale pairs.
