@@ -11,7 +11,7 @@ DIRECTORY = Path(__file__).resolve().parents[1] / "puppy-hours"
 ENGLISH = {"en-US", "en-AU", "en-CA", "en-GB"}
 LOCALE_FIELDS = (
     "overview", "local", "permissions", "cloudHeading", "backup", "sync", "roomHeading", "room",
-    "screen", "healthHeading", "health", "game", "purchaseHeading", "purchase", "contact",
+    "screen", "healthHeading", "health", "game", "purchaseHeading", "purchase", "contact", "age",
 )
 APPLE_PRIVACY = "https://www.apple.com/legal/privacy/"
 CONTACT = "mailto:daniele@duck.com?subject=Puppy%20Hours%20privacy"
@@ -27,7 +27,7 @@ def localized_body(row, label):
     apple_link = f' <a href="{APPLE_PRIVACY}">Apple · {escape(label["privacy"])}</a>'
     contact_link = f' <a href="{CONTACT}">{escape(label["contact"])}</a>'
     return "\n".join((
-        paragraph("overview"),
+        paragraph("overview"), paragraph("age"),
         f'<h2>{escape(label["data"])}</h2>',
         paragraph("local"), paragraph("permissions"),
         heading("cloudHeading"), paragraph("backup"), paragraph("sync"),
