@@ -2,6 +2,7 @@
   "app": "Puppy Hours",
   "englishPolicy": [
     "<p>Puppy Hours is published by Daniele Zanni. You can use the focus timer without creating an account. The app has no advertising, tracking, or developer-operated analytics.</p>",
+    "<p>For iPhone and iPad, starting with version 1.1.2 (build 66): On supported devices, versions of Puppy Hours with age assurance check the age range provided by Apple on your device when required. The app does not ask for your date of birth, save the age range, or share it with the developer, nearby rooms, iCloud or other devices.</p>",
     "<h2>Data on your device</h2>",
     "<p>Puppy Hours saves your puppy names, tasks, focus history, rewards, preferences, and optional room photos and greetings on your device. The widget and Watch app use focus information to show your timer. You can export a copy of your focus data or clear local focus history and tasks in Settings under Local data.</p>",
     "<p>Notifications run on your device. Calendar and Reminders access is optional. The app uses the items you choose to import and writes sessions to Calendar only when you choose to export them.</p>",
